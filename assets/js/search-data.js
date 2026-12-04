@@ -3,60 +3,60 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-sobre-mim",
-    title: "sobre mim",
+    id: "nav-about-me",
+    title: "about me",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-pesquisa",
-          title: "pesquisa",
+  },{id: "nav-research",
+          title: "research",
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/pesquisa/";
+            window.location.href = "/en/research/";
           },
-        },{id: "nav-meus-textos",
-          title: "meus textos",
+        },{id: "nav-my-writing",
+          title: "my writing",
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/meustextos/";
+            window.location.href = "/en/writings/";
           },
-        },{id: "nav-utilidades",
-          title: "utilidades",
+        },{id: "nav-resources",
+          title: "resources",
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/qw/";
+            window.location.href = "/en/resources/";
           },
-        },{id: "dropdown-about-me",
-              title: "about me",
+        },{id: "dropdown-sobre-mim",
+              title: "sobre mim",
               description: "",
               section: "Dropdown",
               handler: () => {
-                window.location.href = "/en/";
+                window.location.href = "/pt/";
               },
-            },{id: "dropdown-research",
-              title: "research",
+            },{id: "dropdown-pesquisa",
+              title: "pesquisa",
               description: "",
               section: "Dropdown",
               handler: () => {
-                window.location.href = "/en/research/";
+                window.location.href = "/pesquisa/";
               },
-            },{id: "dropdown-my-writing",
-              title: "my writing",
+            },{id: "dropdown-meus-textos",
+              title: "meus textos",
               description: "",
               section: "Dropdown",
               handler: () => {
-                window.location.href = "/en/writings/";
+                window.location.href = "/meustextos/";
               },
-            },{id: "dropdown-resources",
-              title: "resources",
+            },{id: "dropdown-utilidades",
+              title: "utilidades",
               description: "",
               section: "Dropdown",
               handler: () => {
-                window.location.href = "/en/resources/";
+                window.location.href = "/qw/";
               },
             },{id: "post-a-post-with-plotly-js",
         
