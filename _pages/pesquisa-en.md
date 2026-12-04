@@ -2,12 +2,12 @@
 layout: page
 permalink: /en/research/
 title: research
-lang: en
-nav: false
+nav: true
+nav_order: 2
 pagination: true
 ---
 
-[about me](/en/) · **research** · [my writing](/en/writings/) · [resources](/en/resources/) · [português](/pesquisa/)
+[about me](/) · **research** · [my writing](/en/writings/) · [resources](/en/resources/) · [português](/pesquisa/)
 
 Here you can find my research papers.
 

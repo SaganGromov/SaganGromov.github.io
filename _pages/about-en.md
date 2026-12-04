@@ -1,8 +1,7 @@
 ---
 layout: about
-title: English
-permalink: /en/
-lang: en
+title: about me
+permalink: /
 subtitle: <a href='#'>
 
 profile:
@@ -15,18 +14,6 @@ news: false
 selected_papers: false
 social: true
 pagination: true
-nav: true
-nav_order: 5
-dropdown: true
-children:
-  - title: about me
-    permalink: /en/
-  - title: research
-    permalink: /en/research/
-  - title: my writing
-    permalink: /en/writings/
-  - title: resources
-    permalink: /en/resources/
 ---
 
 Hello! Welcome to my personal page.
@@ -37,4 +24,4 @@ My CV is available [in English](https://sagangromov.github.io/assets/pdf/en/CV_M
 
 I really like StackExchange! [My main account is on Mathematics Stack Exchange.](https://math.stackexchange.com/users/508844/matheus-andrade?tab=profile)
 
-[Português](/)
+[Português](/pt/)

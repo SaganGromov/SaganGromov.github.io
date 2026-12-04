@@ -2,7 +2,8 @@
 layout: page
 permalink: /pesquisa/
 title: pesquisa
-nav: true
+lang: pt-BR
+nav: false
 nav_order: 2
 pagination: true
 ---

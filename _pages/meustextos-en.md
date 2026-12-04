@@ -2,12 +2,12 @@
 layout: page
 permalink: /en/writings/
 title: my writing
-lang: en
-nav: false
+nav: true
+nav_order: 3
 pagination: true
 ---
 
-[about me](/en/) · [research](/en/research/) · **my writing** · [resources](/en/resources/) · [português](/meustextos/)
+[about me](/) · [research](/en/research/) · **my writing** · [resources](/en/resources/) · [português](/meustextos/)
 
 Here you can find some texts I have written. I hope they are useful! :)
 

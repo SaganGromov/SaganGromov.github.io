@@ -3,7 +3,8 @@ layout: page
 permalink: /qw/
 title: utilidades
 description:
-nav: true
+lang: pt-BR
+nav: false
 nav_order: 4
 pagination: true
 ---

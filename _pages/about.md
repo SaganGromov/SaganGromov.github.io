@@ -1,7 +1,8 @@
 ---
 layout: about
-title: sobre mim
-permalink: /
+title: Português
+permalink: /pt/
+lang: pt-BR
 subtitle: <a href='#'>
 
 profile:
@@ -14,6 +15,18 @@ news: false # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 pagination: true
+nav: true
+nav_order: 5
+dropdown: true
+children:
+  - title: sobre mim
+    permalink: /pt/
+  - title: pesquisa
+    permalink: /pesquisa/
+  - title: meus textos
+    permalink: /meustextos/
+  - title: utilidades
+    permalink: /qw/
 ---
 
 Olá! Seja bem-vindo(a) à minha página pessoal.

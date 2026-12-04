@@ -3,6 +3,7 @@ layout: page
 permalink: /reminders/
 title: reminders
 description:
+lang: pt-BR
 nav: false
 nav_order: 4
 pagination: true

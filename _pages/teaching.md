@@ -3,6 +3,7 @@ layout: page
 permalink: /teaching/
 title: meus textos
 description: Aqui você encontra alguns textos que eu escrevi. Espero que sejam úteis :) Caso você encontre erros, por favor me avise (meu e-mail é "matheus.andrade5488@gmail.com", sem as aspas).
+lang: pt-BR
 nav: false
 nav_order: 2
 pagination: true

@@ -2,12 +2,12 @@
 layout: page
 permalink: /en/resources/
 title: resources
-lang: en
-nav: false
+nav: true
+nav_order: 4
 pagination: true
 ---
 
-[about me](/en/) · [research](/en/research/) · [my writing](/en/writings/) · **resources** · [português](/qw/)
+[about me](/) · [research](/en/research/) · [my writing](/en/writings/) · **resources** · [português](/qw/)
 
 <div class="doc-groups" markdown="1">
 
