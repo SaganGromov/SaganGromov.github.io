@@ -1,0 +1,50 @@
+{%- comment -%}
+  Cards for the Mathematics Stack Exchange and MathOverflow profiles.
+  Usage: include this file with lang="en"; any other value renders Portuguese.
+  The figures below are the fallback; assets/js/forum-stats.js refreshes every
+  data-stat element from the public Stack Exchange API when it answers.
+{%- endcomment -%}
+{%- if include.lang == 'en' %}
+  {%- assign t_rep = 'reputation' %}{% assign t_gold = 'gold badges' %}{% assign t_silver = 'silver badges' %}{% assign t_bronze = 'bronze badges' %}
+  {%- assign t_answer = 'answer' %}{% assign t_answers = 'answers' %}{% assign t_question = 'question' %}{% assign t_questions = 'questions' %}
+  {%- assign t_since = 'member since' %}{% assign mse_rep = '7,255' %}
+{%- else -%}
+  {%- assign t_rep = 'reputação' %}{% assign t_gold = 'medalhas de ouro' %}{% assign t_silver = 'medalhas de prata' %}{% assign t_bronze = 'medalhas de bronze' %}
+  {%- assign t_answer = 'resposta' %}{% assign t_answers = 'respostas' %}{% assign t_question = 'pergunta' %}{% assign t_questions = 'perguntas' %}
+  {%- assign t_since = 'membro desde' %}{% assign mse_rep = '7.255' %}
+{%- endif -%}
+<ul class="forum-cards">
+  <li class="forum-card" data-site="math" data-user="508844">
+    <p class="forum-name"><img src="{{ '/assets/img/forum-math.png' | relative_url }}" alt="" width="158" height="158"><a href="https://math.stackexchange.com/users/508844/matheus-hor%c3%a1cio">Mathematics Stack Exchange</a></p>
+    <p class="forum-figures">
+      <span class="forum-stat forum-reputation"><strong data-stat="reputation">{{ mse_rep }}</strong> <span>{{ t_rep }}</span></span>
+      <span class="forum-badges">
+        <span class="forum-badge gold" title="{{ t_gold }}"><span class="sr-only">{{ t_gold }}: </span><span data-stat="gold">2</span></span>
+        <span class="forum-badge silver" title="{{ t_silver }}"><span class="sr-only">{{ t_silver }}: </span><span data-stat="silver">18</span></span>
+        <span class="forum-badge bronze" title="{{ t_bronze }}"><span class="sr-only">{{ t_bronze }}: </span><span data-stat="bronze">46</span></span>
+      </span>
+    </p>
+    <p class="forum-activity">
+      <span class="forum-stat"><strong data-stat="answer_count">145</strong> <span data-one="{{ t_answer }}" data-other="{{ t_answers }}">{{ t_answers }}</span></span>
+      <span class="forum-stat"><strong data-stat="question_count">226</strong> <span data-one="{{ t_question }}" data-other="{{ t_questions }}">{{ t_questions }}</span></span>
+      <span class="forum-stat label-first"><span>{{ t_since }}</span> <strong>2017</strong></span>
+    </p>
+  </li>
+  <li class="forum-card" data-site="mathoverflow.net" data-user="119418">
+    <p class="forum-name"><img src="{{ '/assets/img/forum-mathoverflow.png' | relative_url }}" alt="" width="158" height="158"><a href="https://mathoverflow.net/users/119418/matheus-hor%c3%a1cio">MathOverflow</a></p>
+    <p class="forum-figures">
+      <span class="forum-stat forum-reputation"><strong data-stat="reputation">981</strong> <span>{{ t_rep }}</span></span>
+      <span class="forum-badges">
+        <span class="forum-badge gold" title="{{ t_gold }}" hidden><span class="sr-only">{{ t_gold }}: </span><span data-stat="gold">0</span></span>
+        <span class="forum-badge silver" title="{{ t_silver }}"><span class="sr-only">{{ t_silver }}: </span><span data-stat="silver">4</span></span>
+        <span class="forum-badge bronze" title="{{ t_bronze }}"><span class="sr-only">{{ t_bronze }}: </span><span data-stat="bronze">15</span></span>
+      </span>
+    </p>
+    <p class="forum-activity">
+      <span class="forum-stat"><strong data-stat="answer_count">1</strong> <span data-one="{{ t_answer }}" data-other="{{ t_answers }}">{{ t_answer }}</span></span>
+      <span class="forum-stat"><strong data-stat="question_count">25</strong> <span data-one="{{ t_question }}" data-other="{{ t_questions }}">{{ t_questions }}</span></span>
+      <span class="forum-stat label-first"><span>{{ t_since }}</span> <strong>2018</strong></span>
+    </p>
+  </li>
+</ul>
+<script defer src="{{ '/assets/js/forum-stats.js' | relative_url | bust_file_cache }}" type="text/javascript"></script>

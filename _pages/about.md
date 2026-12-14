@@ -35,4 +35,8 @@ Sou bacharel e mestre em matemática pela Universidade de Brasília. Atualmente 
 
 Meu currículo está disponível [em português](https://sagangromov.github.io/assets/pdf/CV_Matheus_Horacio.pdf) e [em inglês](https://sagangromov.github.io/assets/pdf/en/CV_Matheus_Horacio.pdf).
 
-Eu gosto muito do StackExchange! [Minha conta principal é a de matemática.](https://math.stackexchange.com/users/508844/matheus-andrade?tab=profile)
+<section class="forum-section" aria-labelledby="forums">
+<h2 id="forums">impressão digital em fóruns de matemática</h2>
+<p>Eu gosto muito do StackExchange! <a href="https://math.stackexchange.com/users/508844/matheus-andrade?tab=profile">Minha conta principal é a de matemática.</a></p>
+{% include forum_fingerprint.liquid lang="pt" %}
+</section>
