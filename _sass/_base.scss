@@ -1483,20 +1483,35 @@ figure.cover {
   }
 }
 
-// Forum cards on the about pages (Mathematics Stack Exchange, MathOverflow)
-.forum-section {
-  // A formatting context of its own, so the heading rule and the cards stay beside the portrait.
-  display: flow-root;
-  margin-top: 2rem;
-  margin-bottom: 1.5rem;
+// Home page: the research, writing and forum sections follow the biography,
+// below the portrait. Their group headings sit one level under the section headings.
+.home-section {
+  clear: both;
+  margin-top: 3rem;
 }
 
-.forum-section h2 {
+.home-section > h2 {
+  margin-bottom: 1rem;
+}
+
+.home-section .doc-groups {
+  margin-top: 0;
+}
+
+.home-section .publications h3.bibliography,
+.home-section .doc-groups h3 {
   color: color-mix(in srgb, var(--global-text-color) 70%, transparent);
   border-top: 1px solid var(--global-divider-color);
-  padding-top: 1rem;
+  padding-top: 0.75rem;
+  margin-top: 1.75rem;
   margin-bottom: 1rem;
+  font-size: 1.5rem;
   text-align: right;
+}
+
+// Forum cards on the about pages (Mathematics Stack Exchange, MathOverflow)
+.forum-section {
+  margin-bottom: 1.5rem;
 }
 
 .forum-cards {
