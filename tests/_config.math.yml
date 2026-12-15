@@ -1,0 +1,3 @@
+# Adds the formula test page: jekyll build --config _config.yml,tests/_config.math.yml
+include: [_pages, .nojekyll, tests]
+exclude: [legacy/, scripts/, vendor/, Gemfile, Gemfile.lock, LICENSE, README.md, tests/before-redesign.json, tests/_config.math.yml]
