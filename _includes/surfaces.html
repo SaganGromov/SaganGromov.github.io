@@ -1,0 +1,2 @@
+{%- comment -%} Every surface of the banner; the style sheet shows the one drawn in the head. {%- endcomment -%}
+{% for id in site.data.surfaces %}{% capture file %}surfaces/{{ id }}.svg{% endcapture %}{% include {{ file }} ring=include.ring label=include.label %}{% endfor %}

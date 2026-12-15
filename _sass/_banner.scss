@@ -16,10 +16,19 @@
     height: 100%;
   }
 
-  .cigar {
+  .surface {
     position: absolute;
+    display: none;
+    top: calc(var(--axis) - 1.75 * var(--r));
+  }
+
+  .is-open {
     left: calc(var(--tip) - 0.1 * var(--r));
-    top: calc(var(--axis) - 1.6 * var(--r));
+  }
+
+  // Closed surfaces stand midway between the label and the number.
+  .is-closed {
+    left: calc((var(--tip) + 100% - var(--strip)) / 2 - 2.5 * var(--r));
   }
 
   p {
@@ -27,30 +36,48 @@
   }
 }
 
-// viewBox: 2400 x 270 units, r = 100 units.
-.cigar {
-  width: calc(24 * var(--r));
-  height: calc(2.7 * var(--r));
+// One surface at a time: the one drawn in the head, or the cigar without JavaScript.
+@each $id in cigar, ivey, bryant, koiso-cao {
+  :root[data-surface="#{$id}"] .band .surface-#{$id} {
+    display: block;
+  }
+}
+
+:root:not([data-surface]) .band .surface-cigar {
+  display: block;
+}
+
+// viewBox: 2400 or 500 by 335 units, r = 100 units.
+.surface {
+  height: calc(3.35 * var(--r));
   max-width: none;
+
+  &.is-open {
+    width: calc(24 * var(--r));
+  }
+
+  &.is-closed {
+    width: calc(5 * var(--r));
+  }
 
   path {
     vector-effect: non-scaling-stroke;
     stroke-width: 0.8px;
   }
 
-  .cigar-outline path {
+  .s-outline path {
     stroke-width: 1.1px;
   }
 
-  .cigar-back.is-marked {
+  .s-back.is-marked {
     stroke-width: 1.1px;
   }
 
-  .cigar-front.is-marked {
+  .s-front.is-marked {
     stroke-width: 2px;
   }
 
-  .cigar-label path {
+  .s-label path {
     stroke: none;
   }
 }
@@ -90,14 +117,15 @@ h1 {
   text-wrap: balance;
 }
 
-// Home: the same surface, unnumbered, as a slim strip above the profile.
+// Home: the same surfaces, unnumbered, above the profile.
 .frieze {
-  --h: 4rem;
-  --r: 1.25rem;
+  --h: 7rem;
+  --r: 2.35rem;
   --tip: 0.2rem;
+  --strip: 0%;
   --axis: 50%;
 
-  .cigar {
+  .surface {
     opacity: 0.85;
   }
 }
@@ -119,14 +147,15 @@ h1 {
     font-size: 2.5rem;
   }
 
-  .band .cigar-label {
+  .band .s-label {
     display: none;
   }
 
   .frieze {
-    --h: 3rem;
-    --r: 1rem;
+    --h: 4.75rem;
+    --r: 1.6rem;
     --tip: 0.2rem;
+    --strip: 0%;
   }
 
   .page-title h1 {

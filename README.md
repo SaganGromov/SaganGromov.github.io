@@ -1,8 +1,9 @@
 # sagangromov.github.io
 
 The bilingual academic website of Matheus Horácio: a small custom design on
-Jekyll, published on GitHub Pages. The banner is Hamilton's cigar soliton; each
-numbered section lights up a different level set of its potential.
+Jekyll, published on GitHub Pages. The banner is drawn at random, each time a
+page opens, from four gradient Ricci solitons; each numbered section lights up a
+different level set of the potential.
 
 ## Build and preview
 
@@ -14,7 +15,7 @@ With Ruby 3.3 and Bundler:
 Or exactly as the deploy workflow does, followed by the checks:
 
     JEKYLL_ENV=production bundle exec jekyll build
-    python3 scripts/make_cigar.py --check
+    python3 scripts/make_surfaces.py --check
     python3 scripts/check_site.py       # routes, fragments, links, downloads
     python3 scripts/serve.py            # serves _site with the real 404 page
 
@@ -60,8 +61,13 @@ Set `math: true` if it has formulas, written `$$...$$` both inline and displayed
 **Update the affiliation.** Edit `_data/profile.yml`, then the first sentence and
 the `description` of `_pages/home.md` and `_pages/pt/home.md`.
 
-**Redraw the banner.** Edit `scripts/make_cigar.py` and run it; it writes
-`_includes/cigar.svg`. It needs only Python, and the site build does not run it.
+**Redraw the banner.** Edit `scripts/make_surfaces.py` and run it; it writes
+`_includes/surfaces/*.svg`. It needs only Python, and the site build does not run it.
+
+**Choose the surfaces.** The draw uses the list in `_data/surfaces.yml`; delete a
+line to retire a surface. A new one needs a drawing in `make_surfaces.py`, a line
+in that list, its name in the `@each` of `_sass/_banner.scss`, and a paragraph in
+both `_pages/colophon.md` and `_pages/pt/colophon.md`.
 
 **Test formulas.** `tests/pages/math.md` is published only by
 `bundle exec jekyll build --config _config.yml,tests/_config.math.yml -d _site-math`.

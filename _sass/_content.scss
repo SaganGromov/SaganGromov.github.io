@@ -304,36 +304,21 @@ h2 {
   }
 }
 
-.figure-cigar {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1px;
-  margin: 0 0 1.75rem;
+// One surface, on the page that explains them.
+.figure-surface {
+  --r: 2.6rem;
+  margin: 1.25rem 0;
   overflow: hidden;
-  list-style: none;
+  background: linear-gradient(90deg, var(--ink), var(--ink-end));
+  color: #fff;
 
-  a {
-    --r: 1.9rem;
+  .surface {
     display: block;
-    overflow: hidden;
-    padding: 0.5rem 0 0.75rem 1.25rem;
-    background: linear-gradient(90deg, var(--ink), var(--ink-end));
-    color: #fff;
-    font: 1rem/1.3 var(--sans);
-    text-decoration: none;
+    margin-left: 1.5rem;
   }
 
-  a:focus-visible {
-    outline-offset: -4px;
-    outline-color: #fff;
-  }
-
-  .cigar {
-    display: block;
-  }
-
-  b {
-    margin-right: 0.35rem;
+  .is-closed {
+    margin-inline: auto;
   }
 }
 
@@ -363,7 +348,7 @@ main .katex-display {
     }
   }
 
-  .figure-cigar {
-    grid-template-columns: minmax(0, 1fr);
+  .figure-surface {
+    --r: 2rem;
   }
 }

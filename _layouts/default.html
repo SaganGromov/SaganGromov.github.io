@@ -26,6 +26,8 @@
 {% endif %}{% endif -%}
 <meta name="color-scheme" content="light dark">
 <script>try{var m=localStorage.getItem("theme");if(m==="light"||m==="dark")document.documentElement.dataset.theme=m}catch(e){}</script>
+{% if page.layout == "home" or page.layout == "page" %}<script>(function(){var l,k,s={{ site.data.surfaces | jsonify }};try{l=sessionStorage.getItem("surface")}catch(e){}s=s.filter(function(x){return x!==l});k=s[Math.floor(Math.random()*s.length)];document.documentElement.dataset.surface=k;try{sessionStorage.setItem("surface",k)}catch(e){}})()</script>
+{% endif -%}
 <link rel="icon" href="{{ '/assets/img/icon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="preload" href="{{ '/assets/fonts/lmroman10-regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ '/assets/fonts/lmroman12-bold.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>

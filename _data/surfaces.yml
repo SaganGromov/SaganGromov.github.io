@@ -1,0 +1,7 @@
+# The solitons of the banner. Each time a page opens, the browser draws one of them
+# at random, never the same twice in a row; without JavaScript the first is shown.
+# Drawings: _includes/surfaces/<id>.svg, written by scripts/make_surfaces.py.
+- cigar
+- ivey
+- bryant
+- koiso-cao

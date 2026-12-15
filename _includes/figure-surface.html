@@ -1,0 +1,2 @@
+{%- comment -%} One surface of the banner with a highlighted level set. {%- endcomment -%}
+<div class="figure-surface">{% capture file %}surfaces/{{ include.id }}.svg{% endcapture %}{% include {{ file }} ring=3 label=true id="figure" %}</div>
