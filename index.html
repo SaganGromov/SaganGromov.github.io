@@ -14,20 +14,22 @@
 <meta property="og:url" content="https://sagangromov.github.io/">
 <meta property="og:locale" content="en">
 <meta property="og:description" content="PhD student in mathematics at the University of Brasília, working in differential geometry and geometric analysis, mainly on gradient Ricci solitons.">
-<meta name="color-scheme" content="light dark">
-<script>try{var m=localStorage.getItem("theme");if(m==="light"||m==="dark")document.documentElement.dataset.theme=m}catch(e){}</script>
+<meta name="color-scheme" content="dark light">
+<script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
 <script>(function(){var l,k,s=["cigar","ivey","bryant","koiso-cao","fik","sphere","cylinder","gaussian"];try{l=sessionStorage.getItem("surface")}catch(e){}s=s.filter(function(x){return x!==l});k=s[Math.floor(Math.random()*s.length)];document.documentElement.dataset.surface=k;try{sessionStorage.setItem("surface",k)}catch(e){}})()</script>
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/lmroman10-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/lmroman12-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/main.css?v=1797374325">
-<script defer src="/assets/js/site.js?v=1797374325"></script>
+<link rel="preload" href="/assets/fonts/blackboard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/main.css?v=1797375888">
+<script defer src="/assets/js/site.js?v=1797375888"></script>
 </head>
 <body class="home-page">
 <a class="skip" href="#content">Skip to content</a>
 <header class="site-header">
 <div class="wrap">
-<a class="site-name" href="/" aria-current="page">Matheus Horácio</a>
+<a class="site-name" href="/" aria-current="page" aria-label="Matheus Horácio"><span class="name"><span class="initial">M</span>atheus&#32;<span class="initial">H</span>orácio</span>
+</a>
 <nav class="sections" aria-label="Main">
 <ul>
 <li><a href="/en/research/">Research</a></li>
@@ -40,7 +42,7 @@
 <li><a href="/assets/pdf/en/CV_Matheus_Horacio.pdf" title="Curriculum vitae in English (PDF)">CV</a></li>
 <li><a class="lang-switch" href="/pt/" hreflang="pt-BR" lang="pt-BR" title="Esta página em português">Português</a></li>
 <li class="needs-js" hidden><button type="button" class="icon" data-search-open aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" aria-label="Search" title="Search (Ctrl K)"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m12.7 12.7 4.8 4.8"/></svg></button></li>
-<li class="needs-js" hidden><button type="button" class="icon" data-theme-toggle data-label="Theme" data-system="system" data-light="light" data-dark="dark"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path class="half" d="M10 3a7 7 0 0 1 0 14Z"/></svg></button></li>
+<li class="needs-js" hidden><button type="button" class="icon" data-theme-toggle data-label="Theme" data-light="light" data-dark="dark"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path class="half" d="M10 3a7 7 0 0 1 0 14Z"/></svg></button></li>
 </ul>
 </div>
 </header>
@@ -115,7 +117,8 @@
 </div></div>
 <div class="wrap profile">
 <header>
-<h1>Matheus Horácio</h1>
+<h1 aria-label="Matheus Horácio"><span class="name"><span class="initial">M</span>atheus&#32;<span class="initial">H</span>orácio</span>
+</h1>
 <p class="role">PhD student in mathematics<br>University of Brasília (UnB)</p>
 </header>
 <picture class="portrait">
@@ -124,6 +127,8 @@
 </picture>
 <div class="bio">
 <p>I’m a PhD student in mathematics at the University of Brasília. I work in differential geometry and geometric analysis, mainly on gradient Ricci solitons. I’m particularly interested in how curvature conditions and the geometry of level sets constrain the global structure of a manifold.</p>
+
+<p>My main result is a proof of <a href="/en/research/#cao-conjecture">Cao’s conjecture</a> for Kähler–Ricci solitons in every dimension: if the scalar curvature is constant, a complete shrinking soliton is a quotient of the product of an Einstein manifold and a Euclidean space.</p>
 
 <ul class="contact">
 <li><a href="mailto:matheus.andrade5488@gmail.com">matheus.andrade5488@gmail.com</a></li>
@@ -137,15 +142,26 @@
 <h2 id="research">Selected papers</h2>
 <ul class="papers">
 <li class="paper">
-<h3 class="paper-title" lang="en"><a href="https://doi.org/10.1007/s12220-026-02507-9">Local structure of gradient almost Ricci solitons with harmonic Weyl tensor</a></h3>
-<p class="byline"><span>Valter Borges Sampaio Junior</span>, <span class="me">Matheus Horácio</span> and <span>João Paulo dos Santos</span></p>
-<p class="venue"><cite lang="en">The Journal of Geometric Analysis</cite> 36 (2026), no. 8, article 256</p>
-<div class="summary"><p>In dimension at least four, the Ricci tensor of a nontrivial gradient almost Ricci soliton with harmonic Weyl tensor has at most three distinct eigenvalues, and the metric is locally a multiply warped product with at most two fibers.</p>
+<h3 class="paper-title" lang="en"><a href="https://arxiv.org/abs/2609.29359">Rigidity of nonsteady gradient Kähler-Ricci solitons with constant scalar curvature</a></h3>
+<p class="byline"><span class="me">Matheus Horácio</span></p>
+<p class="venue">Preprint, 2026, submitted</p>
+<div class="summary"><p>Proves Cao’s conjecture for Kähler–Ricci solitons in every dimension: if the scalar curvature is constant, a complete shrinking soliton is rigid. The same holds for expanding solitons.</p>
 </div>
 <div class="links">
-<a href="https://doi.org/10.1007/s12220-026-02507-9" aria-label="Journal: Local structure of gradient almost Ricci solitons with harmonic Weyl tensor">Journal</a>
-<a href="https://arxiv.org/abs/2510.13057">arXiv:2510.13057</a>
-<a href="https://arxiv.org/pdf/2510.13057" aria-label="PDF: Local structure of gradient almost Ricci solitons with harmonic Weyl tensor">PDF (arXiv)</a>
+<a href="https://arxiv.org/abs/2609.29359">arXiv:2609.29359</a>
+<a href="https://arxiv.org/pdf/2609.29359" aria-label="PDF: Rigidity of nonsteady gradient Kähler-Ricci solitons with constant scalar curvature">PDF</a>
+</div>
+</li>
+
+<li class="paper">
+<h3 class="paper-title" lang="en"><a href="https://arxiv.org/abs/2610.11935">Rigidity of Kähler-Ricci Solitons with Constant Scalar Curvature</a></h3>
+<p class="byline"><span class="me">Matheus Horácio</span>, <span>Wenqi Li</span>, <span>Jianyu Ou</span>, <span>Guoqiang Wu</span> and <span>Detang Zhou</span></p>
+<p class="venue">Preprint, 2026, submitted</p>
+<div class="summary"><p>Complete nonsteady gradient Kähler–Ricci solitons with constant scalar curvature are rigid. The proof rests on a criterion for gradient Ricci solitons that assumes nothing about the scalar curvature.</p>
+</div>
+<div class="links">
+<a href="https://arxiv.org/abs/2610.11935">arXiv:2610.11935</a>
+<a href="https://arxiv.org/pdf/2610.11935" aria-label="PDF: Rigidity of Kähler-Ricci Solitons with Constant Scalar Curvature">PDF</a>
 </div>
 </li>
 
@@ -162,14 +178,15 @@
 </li>
 
 <li class="paper">
-<h3 class="paper-title" lang="en"><a href="https://arxiv.org/abs/2610.11935">Rigidity of Kähler-Ricci Solitons with Constant Scalar Curvature</a></h3>
-<p class="byline"><span class="me">Matheus Horácio</span>, <span>Wenqi Li</span>, <span>Jianyu Ou</span>, <span>Guoqiang Wu</span> and <span>Detang Zhou</span></p>
-<p class="venue">Preprint, 2026, submitted</p>
-<div class="summary"><p>Complete nonsteady gradient Kähler–Ricci solitons with constant scalar curvature are rigid. The proof rests on a criterion for gradient Ricci solitons that assumes nothing about the scalar curvature.</p>
+<h3 class="paper-title" lang="en"><a href="https://doi.org/10.1007/s12220-026-02507-9">Local structure of gradient almost Ricci solitons with harmonic Weyl tensor</a></h3>
+<p class="byline"><span>Valter Borges Sampaio Junior</span>, <span class="me">Matheus Horácio</span> and <span>João Paulo dos Santos</span></p>
+<p class="venue"><cite lang="en">The Journal of Geometric Analysis</cite> 36 (2026), no. 8, article 256</p>
+<div class="summary"><p>In dimension at least four, the Ricci tensor of a nontrivial gradient almost Ricci soliton with harmonic Weyl tensor has at most three distinct eigenvalues, and the metric is locally a multiply warped product with at most two fibers.</p>
 </div>
 <div class="links">
-<a href="https://arxiv.org/abs/2610.11935">arXiv:2610.11935</a>
-<a href="https://arxiv.org/pdf/2610.11935" aria-label="PDF: Rigidity of Kähler-Ricci Solitons with Constant Scalar Curvature">PDF</a>
+<a href="https://doi.org/10.1007/s12220-026-02507-9" aria-label="Journal: Local structure of gradient almost Ricci solitons with harmonic Weyl tensor">Journal</a>
+<a href="https://arxiv.org/abs/2510.13057">arXiv:2510.13057</a>
+<a href="https://arxiv.org/pdf/2510.13057" aria-label="PDF: Local structure of gradient almost Ricci solitons with harmonic Weyl tensor">PDF (arXiv)</a>
 </div>
 </li>
 

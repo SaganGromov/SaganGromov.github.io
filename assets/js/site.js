@@ -3,23 +3,21 @@
   const root = document.documentElement;
   document.querySelectorAll(".needs-js").forEach((el) => (el.hidden = false));
 
-  // Theme: system -> light -> dark. The choice is applied in <head> on load.
+  // Theme: dark unless the reader chose light. The choice is applied in <head>.
   const toggle = document.querySelector("[data-theme-toggle]");
-  const modes = ["system", "light", "dark"];
-  let mode = root.dataset.theme || "system";
-  const showMode = () => {
-    const text = `${toggle.dataset.label}: ${toggle.dataset[mode]}`;
-    toggle.setAttribute("aria-label", text);
-    toggle.title = text;
-  };
   if (toggle) {
+    const mode = () => (root.dataset.theme === "light" ? "light" : "dark");
+    const showMode = () => {
+      const text = `${toggle.dataset.label}: ${toggle.dataset[mode()]}`;
+      toggle.setAttribute("aria-label", text);
+      toggle.title = text;
+    };
     showMode();
     toggle.addEventListener("click", () => {
-      mode = modes[(modes.indexOf(mode) + 1) % modes.length];
-      if (mode === "system") delete root.dataset.theme;
-      else root.dataset.theme = mode;
+      if (mode() === "dark") root.dataset.theme = "light";
+      else delete root.dataset.theme;
       try {
-        localStorage.setItem("theme", mode);
+        localStorage.setItem("theme", mode());
       } catch {
         // Private browsing: the choice lasts for this page only.
       }
@@ -121,6 +119,26 @@
         ],
         throwOnError: false,
       });
+    // No line starts with the comma or period that follows a formula.
+    document.querySelectorAll("main .katex").forEach((el) => {
+      let formula = el;
+      while (!formula.nextSibling && formula.parentNode.matches("span")) formula = formula.parentNode;
+      const next = formula.nextSibling;
+      const text = next?.nodeType === Node.ELEMENT_NODE ? next.firstChild : next;
+      const mark = text?.nodeType === Node.TEXT_NODE && text.data.match(/^[,.;:)]+/)?.[0];
+      if (!mark || el.closest(".katex-display")) return;
+      // Drawn in the last unbreakable piece of the formula; the text stays for
+      // screen readers.
+      const drawn = document.createElement("span");
+      drawn.className = "mark";
+      drawn.textContent = mark;
+      [...el.querySelectorAll(".base")].pop().append(drawn);
+      const spoken = document.createElement("span");
+      spoken.className = "visually-hidden";
+      spoken.textContent = mark;
+      text.data = text.data.slice(mark.length);
+      formula.after(spoken);
+    });
     // A formula wider than the screen scrolls; let the keyboard reach it.
     const reach = () => document.querySelectorAll(".katex-display").forEach((el) => {
       if (el.scrollWidth > el.clientWidth) el.tabIndex = 0;
