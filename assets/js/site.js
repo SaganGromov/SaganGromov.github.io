@@ -122,9 +122,11 @@
         throwOnError: false,
       });
     // A formula wider than the screen scrolls; let the keyboard reach it.
-    document.querySelectorAll(".katex-display").forEach((el) => {
+    const reach = () => document.querySelectorAll(".katex-display").forEach((el) => {
       if (el.scrollWidth > el.clientWidth) el.tabIndex = 0;
     });
+    reach();
+    document.fonts?.ready.then(reach);
     // The formulas may have moved the target of the address bar's fragment.
     const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (target) target.scrollIntoView();
