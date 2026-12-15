@@ -44,9 +44,9 @@ Um sóliton de Kähler–Ricci encolhedor, com $$\lambda>0$$, na variedade compa
 
 {% include figure-surface.html id="fik" %}
 
-Um sóliton de Kähler–Ricci encolhedor e completo no *blow-up* de $$\mathbb{C}^2$$ na origem, isto é, com a origem trocada por uma cópia de $$\mathbb{CP}^1$$. A menos de escala, o desenho é uma fibra da sua projeção sobre $$\mathbb{CP}^1$$, o plano com a métrica
+Um sóliton de Kähler–Ricci encolhedor e completo no *blow-up* de $$\mathbb{C}^2$$ na origem, isto é, com a origem trocada por uma cópia de $$\mathbb{CP}^1$$. A menos de escala, o desenho é uma fibra da sua projeção sobre $$\mathbb{CP}^1$$, o plano com a métrica $$\tfrac{1}{4}\varphi^{-1}dx^2+\varphi\,d\theta^2$$, com
 
-$$\frac{dx^2}{4\varphi}+\varphi\,d\theta^2,\quad \varphi(x)=\frac{(x-1)(x+\sqrt{2}-1)}{\sqrt{2}\,x},$$
+$$\varphi(x)=\frac{(x-1)(x+\sqrt{2}-1)}{\sqrt{2}\,x},$$
 
 onde $$x\geq1$$ e $$f=\sqrt{2}\,x$$, mergulhado isometricamente. A ponta, em $$x=1$$, está sobre esse $$\mathbb{CP}^1$$. Longe dela, a fibra se aproxima de um cone cujas retas fazem um ângulo de 45° com o eixo.
 

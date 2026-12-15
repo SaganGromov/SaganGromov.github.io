@@ -44,9 +44,9 @@ A shrinking Kähler–Ricci soliton, with $$\lambda>0$$, on the compact manifold
 
 {% include figure-surface.html id="fik" %}
 
-A complete shrinking Kähler–Ricci soliton on $$\mathbb{C}^2$$ blown up at the origin, that is, with the origin replaced by a copy of $$\mathbb{CP}^1$$. Up to scale, the drawing is a fiber of its projection onto $$\mathbb{CP}^1$$, the plane with the metric
+A complete shrinking Kähler–Ricci soliton on $$\mathbb{C}^2$$ blown up at the origin, that is, with the origin replaced by a copy of $$\mathbb{CP}^1$$. Up to scale, the drawing is a fiber of its projection onto $$\mathbb{CP}^1$$, the plane with the metric $$\tfrac{1}{4}\varphi^{-1}dx^2+\varphi\,d\theta^2$$, with
 
-$$\frac{dx^2}{4\varphi}+\varphi\,d\theta^2,\quad \varphi(x)=\frac{(x-1)(x+\sqrt{2}-1)}{\sqrt{2}\,x},$$
+$$\varphi(x)=\frac{(x-1)(x+\sqrt{2}-1)}{\sqrt{2}\,x},$$
 
 where $$x\geq1$$ and $$f=\sqrt{2}\,x$$, embedded isometrically. The tip, at $$x=1$$, lies on that $$\mathbb{CP}^1$$. Far away the fiber approaches a cone, whose lines make an angle of 45° with the axis.
 
