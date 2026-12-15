@@ -37,7 +37,7 @@
 }
 
 // One surface at a time: the one drawn in the head, or the cigar without JavaScript.
-@each $id in cigar, ivey, bryant, koiso-cao {
+@each $id in cigar, ivey, bryant, koiso-cao, fik, sphere, cylinder, gaussian {
   :root[data-surface="#{$id}"] .band .surface-#{$id} {
     display: block;
   }
@@ -60,12 +60,14 @@
     width: calc(5 * var(--r));
   }
 
-  path {
+  path,
+  circle {
     vector-effect: non-scaling-stroke;
     stroke-width: 0.8px;
   }
 
-  .s-outline path {
+  .s-outline path,
+  .s-outline circle {
     stroke-width: 1.1px;
   }
 

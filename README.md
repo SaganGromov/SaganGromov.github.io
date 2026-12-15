@@ -2,7 +2,7 @@
 
 The bilingual academic website of Matheus Horácio: a small custom design on
 Jekyll, published on GitHub Pages. The banner is drawn at random, each time a
-page opens, from four gradient Ricci solitons; each numbered section lights up a
+page opens, from eight solitons; each numbered section lights up a
 different level set of the potential.
 
 ## Build and preview
@@ -74,13 +74,15 @@ both `_pages/colophon.md` and `_pages/pt/colophon.md`.
 
 ## Going back
 
-The previous al-folio site is commit `4ef0a59`. To restore it once this design
-is on `main`, undo every commit since then and push:
+The previous al-folio site is the tag `before-redesign`. To put it back on `main`
+without rewriting history, commit its exact tree on top of the current one:
 
-    git revert --no-edit 4ef0a59..HEAD
+    git fetch origin --tags
+    git switch main && git pull --ff-only
+    git tag redesign-$(date +%Y%m%d%H%M)
+    git rm -rq . && git checkout before-redesign -- . && git commit -m "Restore the previous site"
+    git push origin main --tags
 
-If the branch came in through a merge commit, revert that commit instead:
-`git revert -m 1 <merge commit>`.
 Its files are also kept, unpublished, in `legacy/al-folio/`; the folder can be
 deleted once nobody needs it.
 

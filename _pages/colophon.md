@@ -3,10 +3,10 @@ ref: colophon
 lang: en
 permalink: /en/colophon/
 title: About the figures
-description: The surfaces on this site are drawn from four gradient Ricci solitons; the level set that lights up belongs to the potential.
+description: The surfaces on this site are drawn from gradient Ricci solitons; the level set that lights up belongs to the potential.
 math: true
 ---
-Each time a page opens, the surface at the top is drawn at random from four gradient Ricci solitons, that is, manifolds with a function $$f$$ and a constant $$\lambda$$ such that
+Each time a page opens, the surface at the top is drawn at random from eight examples. All but one are gradient Ricci solitons, that is, Riemannian manifolds with a function $$f$$ and a constant $$\lambda$$ such that
 
 $$\mathrm{Ric}+\nabla^2 f=\lambda g.$$
 
@@ -39,6 +39,34 @@ A rotationally symmetric steady soliton, here on $$\mathbb{R}^4$$, with $$g=dt^2
 {% include figure-surface.html id="koiso-cao" %}
 
 A shrinking Kähler–Ricci soliton, with $$\lambda>0$$, on the compact manifold $$\mathbb{CP}^2\#\overline{\mathbb{CP}}{}^2$$. The drawing is a fiber of its projection onto $$\mathbb{CP}^1,$$ a totally geodesic sphere, embedded isometrically. It is slightly egg-shaped: its two poles are not alike.
+
+## The Feldman–Ilmanen–Knopf soliton {#fik}
+
+{% include figure-surface.html id="fik" %}
+
+A complete shrinking Kähler–Ricci soliton on $$\mathbb{C}^2$$ blown up at the origin, that is, with the origin replaced by a copy of $$\mathbb{CP}^1$$. Up to scale, the drawing is a fiber of its projection onto $$\mathbb{CP}^1$$, the plane with the metric
+
+$$\frac{dx^2}{4\varphi}+\varphi\,d\theta^2,\quad \varphi(x)=\frac{(x-1)(x+\sqrt{2}-1)}{\sqrt{2}\,x},$$
+
+where $$x\geq1$$ and $$f=\sqrt{2}\,x$$, embedded isometrically. The tip, at $$x=1$$, lies on that $$\mathbb{CP}^1$$. Far away the fiber approaches a cone, whose lines make an angle of 45° with the axis.
+
+## The round sphere {#sphere}
+
+{% include figure-surface.html id="sphere" %}
+
+The exception. The round sphere is Einstein, so it is a soliton with $$f$$ constant, and then there are no level sets to draw. Here $$f$$ is the height, and the unit sphere $$\mathbb{S}^n$$ is a gradient *almost* Ricci soliton: the same equation holds, but $$\lambda=n-1-f$$ is a function.
+
+## The round cylinder {#cylinder}
+
+{% include figure-surface.html id="cylinder" %}
+
+The product $$\mathbb{S}^{n-1}\times\mathbb{R}$$, a shrinking soliton with $$f=\lambda t^2/2$$, where $$t$$ is the coordinate of the line. It is the simplest rigid soliton that is neither compact nor flat. Each level set has two components, which light up together. The drawing is a great circle times the line.
+
+## The Gaussian soliton {#gaussian}
+
+{% include figure-surface.html id="gaussian" %}
+
+Euclidean space with $$f=\lambda\lvert x\rvert^2/2$$, here a plane seen at an angle. The level sets are concentric spheres.
 
 ## Colophon {#colophon}
 

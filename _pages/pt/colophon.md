@@ -3,10 +3,10 @@ ref: colophon
 lang: pt
 permalink: /sobre-a-figura/
 title: Sobre as figuras
-description: As superfícies deste site vêm de quatro sólitons de Ricci gradientes; o conjunto em destaque é um nível do potencial.
+description: As superfícies deste site vêm de sólitons de Ricci gradientes; o conjunto em destaque é um nível do potencial.
 math: true
 ---
-Cada vez que uma página é aberta, a superfície do topo é sorteada entre quatro sólitons de Ricci gradientes, isto é, variedades com uma função $$f$$ e uma constante $$\lambda$$ tais que
+Cada vez que uma página é aberta, a superfície do topo é sorteada entre oito exemplos. Todos, menos um, são sólitons de Ricci gradientes, isto é, variedades Riemannianas com uma função $$f$$ e uma constante $$\lambda$$ tais que
 
 $$\mathrm{Ric}+\nabla^2 f=\lambda g.$$
 
@@ -39,6 +39,34 @@ Um sóliton *steady* rotacionalmente simétrico, aqui em $$\mathbb{R}^4$$, com $
 {% include figure-surface.html id="koiso-cao" %}
 
 Um sóliton de Kähler–Ricci encolhedor, com $$\lambda>0$$, na variedade compacta $$\mathbb{CP}^2\#\overline{\mathbb{CP}}{}^2$$. O desenho é uma fibra da sua projeção sobre $$\mathbb{CP}^1,$$ uma esfera totalmente geodésica, mergulhada isometricamente. Ela tem uma leve forma de ovo: os dois polos não são iguais.
+
+## O sóliton de Feldman–Ilmanen–Knopf {#fik}
+
+{% include figure-surface.html id="fik" %}
+
+Um sóliton de Kähler–Ricci encolhedor e completo no *blow-up* de $$\mathbb{C}^2$$ na origem, isto é, com a origem trocada por uma cópia de $$\mathbb{CP}^1$$. A menos de escala, o desenho é uma fibra da sua projeção sobre $$\mathbb{CP}^1$$, o plano com a métrica
+
+$$\frac{dx^2}{4\varphi}+\varphi\,d\theta^2,\quad \varphi(x)=\frac{(x-1)(x+\sqrt{2}-1)}{\sqrt{2}\,x},$$
+
+onde $$x\geq1$$ e $$f=\sqrt{2}\,x$$, mergulhado isometricamente. A ponta, em $$x=1$$, está sobre esse $$\mathbb{CP}^1$$. Longe dela, a fibra se aproxima de um cone cujas retas fazem um ângulo de 45° com o eixo.
+
+## A esfera redonda {#sphere}
+
+{% include figure-surface.html id="sphere" %}
+
+A exceção. A esfera redonda é Einstein, logo é um sóliton com $$f$$ constante, e nesse caso não há conjuntos de nível para desenhar. Aqui $$f$$ é a altura, e a esfera unitária $$\mathbb{S}^n$$ é um *quase* sóliton de Ricci gradiente: vale a mesma equação, mas $$\lambda=n-1-f$$ é uma função.
+
+## O cilindro redondo {#cylinder}
+
+{% include figure-surface.html id="cylinder" %}
+
+O produto $$\mathbb{S}^{n-1}\times\mathbb{R}$$, um sóliton encolhedor com $$f=\lambda t^2/2$$, em que $$t$$ é a coordenada da reta. É o sóliton rígido mais simples que não é compacto nem plano. Cada conjunto de nível tem duas componentes, que aparecem em destaque juntas. O desenho é um círculo máximo vezes a reta.
+
+## O sóliton gaussiano {#gaussian}
+
+{% include figure-surface.html id="gaussian" %}
+
+O espaço euclidiano com $$f=\lambda\lvert x\rvert^2/2$$, aqui um plano visto em perspectiva. Os conjuntos de nível são esferas concêntricas.
 
 ## Colofão {#colophon}
 
