@@ -68,8 +68,13 @@ the `description` of `_pages/home.md` and `_pages/pt/home.md`.
 
 ## Going back
 
-The previous al-folio site is commit `4ef0a59`. To restore it after this design
-has been merged, revert the merge (`git revert -m 1 <merge commit>`) and push.
+The previous al-folio site is commit `4ef0a59`. To restore it once this design
+is on `main`, undo every commit since then and push:
+
+    git revert --no-edit 4ef0a59..HEAD
+
+If the branch came in through a merge commit, revert that commit instead:
+`git revert -m 1 <merge commit>`.
 Its files are also kept, unpublished, in `legacy/al-folio/`; the folder can be
 deleted once nobody needs it.
 
