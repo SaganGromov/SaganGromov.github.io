@@ -6,7 +6,7 @@
 #   status    published | preprint
 #   title     exactly as on arXiv or in the journal
 #   authors   in the printed order; "me" marks my own name
-#   featured  1, 2, 3: position on the home page (leave out otherwise)
+#   featured  1, 2, 3, 4: position on the home page (leave out otherwise)
 #   bib       fields that only BibTeX needs
 #   summary   one sentence per language; note: optional remark
 
@@ -24,7 +24,7 @@
   article: 256
   doi: 10.1007/s12220-026-02507-9
   arxiv: "2510.13057"
-  featured: 1
+  featured: 4
   bib:
     author: "Borges, V. and Hor{\\'a}cio, M. A. R. M. and dos Santos, J. P."
   summary:
@@ -61,7 +61,7 @@
   year: 2026
   arxiv: "2611.02740"
   submitted: true
-  featured: 2
+  featured: 3
   summary:
     en: >-
       The focal set of a complete gradient shrinking Ricci soliton with constant scalar
@@ -84,7 +84,7 @@
   year: 2026
   arxiv: "2610.11935"
   submitted: true
-  featured: 3
+  featured: 2
   bib:
     author: "Hor{\\'a}cio, Matheus and Li, Wenqi and Ou, Jianyu and Wu, Guoqiang and Zhou, Detang"
     title: "Rigidity of K{\\\"a}hler-Ricci Solitons with Constant Scalar Curvature"
@@ -122,15 +122,18 @@
   year: 2026
   arxiv: "2609.29359"
   submitted: true
+  featured: 1
   bib:
     title: "Rigidity of nonsteady gradient K{\\\"a}hler-Ricci solitons with constant scalar curvature"
   summary:
     en: >-
-      A short proof that every complete nonsteady gradient Kähler–Ricci soliton with constant
-      scalar curvature is rigid.
+      Proves Cao’s conjecture for Kähler–Ricci solitons in every dimension: if the scalar
+      curvature is constant, a complete shrinking soliton is rigid. The same holds for
+      expanding solitons.
     pt: >-
-      Uma prova curta de que todo sóliton de Kähler–Ricci gradiente completo, encolhedor
-      ou expansor, com curvatura escalar constante é rígido.
+      Prova a conjectura de Cao para sólitons de Kähler–Ricci em todas as dimensões: se a
+      curvatura escalar é constante, um sóliton completo e encolhedor é rígido. O mesmo vale
+      para sólitons expansores.
   note:
     en: The rigidity criterion is strengthened in the [joint paper](#kahler-ricci-solitons-joint).
     pt: O critério de rigidez é fortalecido no [artigo em colaboração](#kahler-ricci-solitons-joint).

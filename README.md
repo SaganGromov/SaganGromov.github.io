@@ -45,7 +45,7 @@ and fill in both summaries. Both research pages, the home pages, the search and
 the BibTeX files follow. When a preprint is published, set `status: published`
 and add `journal`, `volume`, `number`, `article` and `doi`; leave the `id` alone.
 
-**Change the featured papers.** Set `featured: 1`, `2`, `3` in the order wanted
+**Change the featured papers.** Set `featured: 1`, `2`, `3`, `4` in the order wanted
 and remove the field from the others. For the notes on the home page, use `home`
 in `_data/documents.yml`.
 
