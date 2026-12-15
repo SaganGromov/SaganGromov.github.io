@@ -1,0 +1,6 @@
+{%- comment -%} The full list of one status: include papers.html status="preprint". {%- endcomment -%}
+{%- assign lang = page.lang -%}{%- assign t = site.data.i18n[lang] -%}
+{%- assign list = site.data.publications | where: "status", include.status -%}
+<ol class="papers">
+{% for item in list %}{% include paper.html paper=item h="h3" summary=true full=true %}
+{% endfor %}</ol>

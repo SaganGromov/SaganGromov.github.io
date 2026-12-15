@@ -1,0 +1,76 @@
+{%- assign lang = page.lang | default: site.lang -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign me = site.data.profile -%}
+{%- assign en_page = site.pages | where: "ref", page.ref | where: "lang", "en" | first -%}
+{%- assign pt_page = site.pages | where: "ref", page.ref | where: "lang", "pt" | first -%}
+{%- if lang == "pt" %}{% assign other = en_page %}{% assign home = "/pt/" %}{% else %}{% assign other = pt_page %}{% assign home = "/" %}{% endif -%}
+<!doctype html>
+<html lang="{{ t.code }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.ref == "home" %}{{ me.name }} · {{ me.role[lang] }}, {{ me.affiliation[lang] }}{% else %}{{ page.title }} · {{ me.name }}{% endif %}</title>
+{% if page.description %}<meta name="description" content="{{ page.description | strip_html | normalize_whitespace | escape }}">
+{% endif -%}
+{% if page.noindex %}<meta name="robots" content="noindex">
+{% else %}<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% endif -%}
+{% if page.ref and en_page and pt_page %}<link rel="alternate" hreflang="en" href="{{ en_page.url | absolute_url }}">
+<link rel="alternate" hreflang="pt-BR" href="{{ pt_page.url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ en_page.url | absolute_url }}">
+<meta property="og:title" content="{% if page.ref == 'home' %}{{ me.name }}{% else %}{{ page.title }} · {{ me.name }}{% endif %}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:locale" content="{% if lang == 'pt' %}pt_BR{% else %}en{% endif %}">
+{% if page.description %}<meta property="og:description" content="{{ page.description | strip_html | normalize_whitespace | escape }}">
+{% endif %}{% endif -%}
+<meta name="color-scheme" content="light dark">
+<script>try{var m=localStorage.getItem("theme");if(m==="light"||m==="dark")document.documentElement.dataset.theme=m}catch(e){}</script>
+<link rel="icon" href="{{ '/assets/img/icon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/lmroman10-regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/lmroman12-bold.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+{% if page.math %}<link rel="stylesheet" href="{{ '/assets/vendor/katex/katex.min.css' | relative_url }}">
+<script defer src="{{ '/assets/vendor/katex/katex.min.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/vendor/katex/auto-render.min.js' | relative_url }}"></script>
+{% endif -%}
+<script defer src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</head>
+<body class="{{ page.layout }}-page">
+<a class="skip" href="#content">{{ t.skip }}</a>
+<header class="site-header">
+<div class="wrap">
+<a class="site-name" href="{{ home | relative_url }}"{% if page.ref == "home" %} aria-current="page"{% endif %}>{{ me.name }}</a>
+<nav class="sections" aria-label="{{ t.menu }}">
+<ul>
+{% for s in site.data.nav %}<li><a href="{{ s[lang].url | relative_url }}"{% if page.ref == s.ref %} aria-current="page"{% endif %}>{{ s[lang].label }}</a></li>
+{% endfor %}</ul>
+</nav>
+<ul class="utilities" aria-label="{{ t.utilities }}">
+<li><a href="{{ me.cv[lang] | relative_url }}" title="{{ t.cv_hint }}">{{ t.cv }}</a></li>
+{% if other %}<li><a class="lang-switch" href="{{ other.url | relative_url }}" hreflang="{% if lang == 'pt' %}en{% else %}pt-BR{% endif %}" lang="{% if lang == 'pt' %}en{% else %}pt-BR{% endif %}" title="{{ t.other_language_hint }}">{{ t.other_language }}</a></li>
+{% endif %}<li class="needs-js" hidden><button type="button" class="icon" data-search-open aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" aria-label="{{ t.search }}" title="{{ t.search }} (Ctrl K)"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m12.7 12.7 4.8 4.8"/></svg></button></li>
+<li class="needs-js" hidden><button type="button" class="icon" data-theme-toggle data-label="{{ t.theme }}" data-system="{{ t.theme_system }}" data-light="{{ t.theme_light }}" data-dark="{{ t.theme_dark }}"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path class="half" d="M10 3a7 7 0 0 1 0 14Z"/></svg></button></li>
+</ul>
+</div>
+</header>
+<main id="content" tabindex="-1">
+{{ content }}
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<p><a href="mailto:{{ me.email }}">{{ me.email }}</a></p>
+{% assign colophon = site.pages | where: "ref", "colophon" | where: "lang", lang | first %}{% if colophon %}<p><a href="{{ colophon.url | relative_url }}">{{ t.figure_link }}</a></p>{% endif %}
+</div>
+</footer>
+<dialog class="search" data-index="{{ '/assets/search/' | append: lang | append: '.json' | relative_url }}" aria-label="{{ t.search }}">
+<form method="dialog" role="search">
+<label class="visually-hidden" for="search-input">{{ t.search_hint }}</label>
+<input id="search-input" type="text" enterkeyhint="search" autocomplete="off" spellcheck="false" placeholder="{{ t.search_hint }}">
+<button type="submit" value="close">{{ t.search_close }}</button>
+</form>
+<ul class="results"></ul>
+<p class="search-status" role="status" data-none="{{ t.search_none }}"></p>
+</dialog>
+</body>
+</html>

@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{%- assign lang = page.lang | default: site.lang -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- assign section = site.data.nav | where: "ref", page.ref | first -%}
+{%- if section %}
+<div class="band">
+<div class="wrap">
+{% include cigar.svg ring=section.ring label=true %}
+<p><span class="band-label">{{ t.section }}</span> <span class="band-number">{{ section.number }}</span></p>
+</div>
+</div>
+{% endif %}
+<header class="page-title"><div class="wrap"><h1>{{ page.title }}</h1></div></header>
+<div class="wrap page-body">
+{{ content }}
+</div>

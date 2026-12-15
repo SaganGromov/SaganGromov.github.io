@@ -1,0 +1,5 @@
+{%- comment -%} The four section figures side by side, for the page about the figure. {%- endcomment -%}
+{%- assign lang = page.lang -%}
+<ol class="figure-cigar">
+{% for s in site.data.nav %}{% assign fid = "fig" | append: s.number %}<li><a href="{{ s[lang].url | relative_url }}">{% include cigar.svg ring=s.ring label=true id=fid %}<span><b>{{ s.number }}</b> {{ s[lang].label }}</span></a></li>
+{% endfor %}</ol>

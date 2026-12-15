@@ -1,0 +1,22 @@
+{%- comment -%}
+  BibTeX entry of include.paper, built from the same fields as the page. The
+  double braces around the title keep its capitals.
+{%- endcomment -%}
+{%- assign p = include.paper -%}
+@{% if p.journal %}article{% else %}misc{% endif %}{% raw %}{{% endraw %}horacio:{{ p.id }},
+  author  = {% raw %}{{% endraw %}{{ p.bib.author | default: site.data.profile.bibtex_author }}{% raw %}}{% endraw %},
+  title   = {% raw %}{{{% endraw %}{{ p.bib.title | default: p.title }}{% raw %}}}{% endraw %},
+{%- if p.journal %}
+  journal = {% raw %}{{% endraw %}{{ p.journal }}{% raw %}}{% endraw %},
+  volume  = {% raw %}{{% endraw %}{{ p.volume }}{% raw %}}{% endraw %},
+  number  = {% raw %}{{% endraw %}{{ p.number }}{% raw %}}{% endraw %},
+  pages   = {% raw %}{Paper No. {% endraw %}{{ p.article }}{% raw %}}{% endraw %},
+{%- endif %}
+  year    = {% raw %}{{% endraw %}{{ p.year }}{% raw %}}{% endraw %},
+{%- if p.doi %}
+  doi     = {% raw %}{{% endraw %}{{ p.doi }}{% raw %}}{% endraw %},
+{%- endif %}
+  eprint  = {% raw %}{{% endraw %}{{ p.arxiv }}{% raw %}}{% endraw %},
+  archivePrefix = {% raw %}{arXiv}{% endraw %},
+  primaryClass  = {% raw %}{math.DG}{% endraw %}
+{% raw %}}{% endraw %}

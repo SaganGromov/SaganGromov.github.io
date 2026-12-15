@@ -1,0 +1,71 @@
+# The resources page. A label or title may be one string for both languages or
+# an {en, pt} pair. Set `listed: false` on an entry to take it off the page
+# without touching its file.
+
+productivity:
+  - label:
+      en: Gilles Castel’s post on taking LaTeX lecture notes in real time
+      pt: O post de Gilles Castel sobre anotar aulas em LaTeX em tempo real
+    url: https://castel.dev/post/lecture-notes-1/
+  - label:
+      en: An adaptation of Castel’s setup for VS Code
+      pt: Uma adaptação do trabalho de Castel para o VS Code
+    url: https://github.com/sleepymalc/VSCode-LaTeX-Inkscape
+  - label: How to Take Smart Notes
+    by: Sönke Ahrens
+    url: /assets/pdf/smart_notes.pdf
+
+links:
+  - label: Mathematics Stack Exchange
+    url: https://math.stackexchange.com/
+  - label: MathOverflow
+    url: https://mathoverflow.net/
+  - label: sci-hub
+    url: https://sci-hub.ru/
+  - label: libgen
+    url: https://libgen.li/
+  - label:
+      en: Telegram bot for downloading from Z-Library
+      pt: Bot do Telegram para baixar da Z-Library
+    url: https://t.me/zlibrary2bot
+
+books:
+  - {label: Topology, by: James R. Munkres, url: /assets/pdf/munkrest.pdf}
+  - {label: Introduction to Topological Manifolds, by: John M. Lee, url: /assets/pdf/TopLee.pdf}
+  - {label: An Introduction to Manifolds, by: Loring W. Tu, url: /assets/pdf/ManTu.pdf}
+  - {label: Introduction to Smooth Manifolds, by: John M. Lee, url: /assets/pdf/SmoothLee.pdf}
+  - {label: Introduction to Riemannian Manifolds, by: John M. Lee, url: /assets/pdf/RiemLee.pdf}
+  - label: Geometria Riemanniana
+    by: Manfredo P. do Carmo
+    url: /assets/pdf/Manfredo.pdf
+    lang: pt-BR
+  - {label: Riemannian Geometry, by: Peter Petersen, url: /assets/pdf/PetR.pdf}
+  - label: A Panoramic View of Riemannian Geometry
+    by: Marcel Berger
+    url: /assets/pdf/BERGER_PANORAMIC_VIEW.pdf
+    transcription: /assets/pdf/Berger_Panoramic_View_LaTeX.pdf
+  - label: A Comprehensive Introduction to Differential Geometry, Volume 1
+    by: Michael Spivak
+    url: /assets/pdf/Spivak_Vol1_3ed.pdf
+    transcription: /assets/pdf/SpivakVol1_LaTeX.pdf
+  - label: A Comprehensive Introduction to Differential Geometry, Volume 2
+    by: Michael Spivak
+    url: /assets/pdf/SpivakVol2.pdf
+    transcription: /assets/pdf/SpivakVol2_LaTeX.pdf
+  - label: A Comprehensive Introduction to Differential Geometry, Volume 3
+    by: Michael Spivak
+    url: /assets/pdf/SpivakVol3.pdf
+    transcription: /assets/pdf/SpivakVol3_LaTeX.pdf
+  - label: A Comprehensive Introduction to Differential Geometry, Volume 4
+    by: Michael Spivak
+    url: /assets/pdf/SpivakVol4.pdf
+    transcription: /assets/pdf/SpivakVol4_LaTeX.pdf
+  - label: A Comprehensive Introduction to Differential Geometry, Volume 5
+    by: Michael Spivak
+    url: /assets/pdf/SpivakVol5.pdf
+    transcription: /assets/pdf/SpivakVol5_LaTeX.pdf
+  - label: Foundations of Differential Geometry, Volume 1
+    by: {en: Shoshichi Kobayashi and Katsumi Nomizu, pt: Shoshichi Kobayashi e Katsumi Nomizu}
+    url: https://horatiomarm.com/utilidades/FOUNDATIONS_VOL1.pdf
+  - {label: Introduction to Complex Manifolds, by: John M. Lee, url: /assets/pdf/ComplexLee.pdf}
+  - {label: Geometry with an Introduction to Cosmic Topology, by: Michael P. Hitchman, url: /assets/pdf/GCTscreen.pdf}

@@ -1,0 +1,3 @@
+{%- comment -%} Empty targets that keep old #fragments working. ids: a list, or names separated by commas. {%- endcomment -%}
+{%- assign anchor_ids = include.ids -%}{%- if anchor_ids contains "," %}{% assign anchor_ids = include.ids | split: "," %}{% endif -%}
+{%- for a in anchor_ids %}<span class="anchor" id="{{ a }}"></span>{% endfor -%}

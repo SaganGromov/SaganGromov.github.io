@@ -1,0 +1,247 @@
+# My notes, dissertation, coursework and talks. The writing and talks pages, the
+# home page shortlist and the search index are generated from this list.
+#
+#   group     expository | degree | coursework | talk | course
+#             (talk and course appear on the talks page and, as links, on the
+#             writing page)
+#   pt / en   title and file in each language. `original` names the language
+#             of the authoritative version; the other one is a translation.
+#   pages     page count of each file
+#   home      1, 2, 3...: position in the home page shortlist
+
+- id: historical-journey
+  group: expository
+  original: pt
+  home: 4
+  pt:
+    title: "Um passeio histórico: de Eratóstenes a Perelman e a topologia do Universo"
+    file: /assets/pdf/passeio.pdf
+    pages: 16
+  en:
+    title: "A historical journey: from Eratosthenes to Perelman and the topology of the Universe"
+    file: /assets/pdf/en/passeio.pdf
+    pages: 16
+
+- id: one-chart
+  group: expository
+  original: pt
+  home: 1
+  pt:
+    title: One chart to rule them all!
+    about: O que significa, exatamente, dizer que tensores são livres de coordenadas.
+    file: /assets/pdf/OneChart.pdf
+    pages: 3
+  en:
+    title: One chart to rule them all!
+    about: What it means, exactly, to say that tensors are coordinate-free.
+    file: /assets/pdf/en/OneChart.pdf
+    pages: 3
+
+- id: warped-products
+  group: expository
+  original: pt
+  home: 2
+  pt:
+    title: Produtos warped
+    file: /assets/pdf/ProdutosWarped.pdf
+    pages: 18
+  en:
+    title: Warped products
+    file: /assets/pdf/en/ProdutosWarped.pdf
+    pages: 18
+
+- id: geodesic-frames
+  group: expository
+  original: pt
+  home: 3
+  pt:
+    title: Referenciais geodésicos
+    about: Uma prova de que eles existem.
+    file: /assets/pdf/RefGeodesico.pdf
+    pages: 2
+  en:
+    title: Geodesic frames
+    about: A proof that they exist.
+    file: /assets/pdf/en/RefGeodesico.pdf
+    pages: 2
+
+- id: masters-dissertation
+  group: degree
+  original: pt
+  home: 5
+  pt:
+    title: Minha dissertação de mestrado
+    about: "*Estimativas de curvatura para sólitons de Ricci gradiente quadridimensionais*, UnB, 2023. Orientador: João Paulo dos Santos."
+    file: /assets/pdf/MinhaDissertacao.pdf
+    pages: 151
+  en:
+    title: My master’s dissertation
+    about: "*Curvature estimates for four-dimensional gradient Ricci solitons*, UnB, 2023. Advisor: João Paulo dos Santos."
+    file: /assets/pdf/en/MinhaDissertacao.pdf
+    pages: 150
+
+- id: qualifying-exam
+  group: degree
+  original: pt
+  pt:
+    title: Preparatório para o exame de qualificação em Análise Funcional e EDP do doutorado (segunda área)
+    file: /assets/pdf/preparatorio_exame.pdf
+    pages: 72
+  en:
+    title: Preparation for the PhD qualifying exam in Functional Analysis and PDE (second area)
+    file: /assets/pdf/en/preparatorio_exame.pdf
+    pages: 71
+
+- id: differential-forms-problems
+  group: coursework
+  original: pt
+  pt:
+    title: Listas resolvidas da disciplina Geometria das Formas Diferenciais
+    file: /assets/pdf/listasGeoFormas.pdf
+    pages: 17
+  en:
+    title: Solved problem sets for Geometry of Differential Forms
+    file: /assets/pdf/en/listasGeoFormas.pdf
+    pages: 17
+
+- id: sturm-liouville
+  group: coursework
+  original: pt
+  pt:
+    title: Texto de apoio ao trabalho final da disciplina IMCEDO
+    about: "*Uma breve introdução aos problemas de Sturm–Liouville*, para Introdução a Métodos Computacionais em EDO, 2025."
+    file: /assets/pdf/IMCEDO_TRABALHO.pdf
+    pages: 33
+  en:
+    title: Supporting text for the final project in IMCEDO
+    about: "*A brief introduction to Sturm–Liouville problems*, for Introduction to Computational Methods in ODEs, 2025."
+    file: /assets/pdf/en/IMCEDO_TRABALHO.pdf
+    pages: 33
+
+- id: general-topology
+  group: coursework
+  original: pt
+  pt:
+    title: Soluções de exercícios de topologia geral do verão de 2019 da UnB
+    about: O arquivo inclui também notas de aula e listas do professor da disciplina.
+    file: /assets/pdf/questoesTopologia.pdf
+    pages: 33
+  en:
+    title: Solutions to exercises from UnB’s 2019 summer course in general topology
+    about: The file also includes the instructor’s lecture notes and problem lists, which remain in Portuguese.
+    file: /assets/pdf/en/questoesTopologia.pdf
+    pages: 33
+
+# Talks and courses. `when` and `where` come from my CV and from the documents
+# themselves; leave them out when neither settles them.
+
+- id: structure-and-rigidity
+  group: talk
+  original: en
+  when: {en: 21 October 2026, pt: 21 de outubro de 2026}
+  where:
+    en: Geometry Seminar, Department of Mathematics, University of Brasília
+    pt: Seminário de Geometria, Departamento de Matemática, Universidade de Brasília
+  pt:
+    title: Structure and Rigidity of Gradient Ricci Solitons
+  en:
+    title: Structure and Rigidity of Gradient Ricci Solitons
+    file: /seminario.pdf
+    pages: 72
+  kind: slides
+
+- id: almost-solitons-seminar
+  group: talk
+  original: pt
+  when: {en: 3 June 2026, pt: 3 de junho de 2026}
+  where:
+    en: Geometry Seminar, Department of Mathematics, University of Brasília
+    pt: Seminário de Geometria, Departamento de Matemática, Universidade de Brasília
+  pt:
+    title: Estrutura local de quase-sólitons de Ricci com curvatura de Weyl harmônica
+    file: /assets/pdf/seminario0306.pdf
+    pages: 316
+  en:
+    title: Local structure of almost Ricci solitons with harmonic Weyl curvature
+    file: /assets/pdf/en/seminario0306.pdf
+    pages: 316
+  kind: slides
+
+- id: topological-classifications
+  group: talk
+  original: pt
+  when: {en: 27 May 2026, pt: 27 de maio de 2026}
+  where:
+    en: Geometry Seminar, Department of Mathematics, University of Brasília. Also given on 3 August 2022.
+    pt: Seminário de Geometria, Departamento de Matemática, Universidade de Brasília. Também apresentado em 3 de agosto de 2022.
+  pt:
+    title: Classificações topológicas reveladas pelo fluxo de Ricci
+    file: /assets/pdf/Seminário03do08.pdf
+    pages: 168
+  en:
+    title: Topological classifications revealed by the Ricci flow
+    file: /assets/pdf/en/seminario2705.pdf
+    pages: 168
+  kind: slides
+
+- id: enapetmat-2019
+  group: talk
+  original: pt
+  when: {en: November 2019, pt: novembro de 2019}
+  where:
+    en: XI ENAPETMAT, national meeting of the PET mathematics groups. With João Paulo dos Santos.
+    pt: XI ENAPETMAT, Encontro Nacional dos grupos PET de Matemática. Com João Paulo dos Santos.
+  pt:
+    title: Uma introdução ao fluxo de Ricci e variedades de Einstein
+    file: /assets/pdf/TrabalhoENAPETMAT.pdf
+    pages: 7
+  en:
+    title: An introduction to the Ricci flow and Einstein manifolds
+    file: /assets/pdf/en/TrabalhoENAPETMAT.pdf
+    pages: 7
+  kind: paper
+
+- id: tensors-seminar
+  group: talk
+  original: pt
+  where:
+    en: Seminar for the course “Differential forms and applications”. Handwritten in the original.
+    pt: Seminário da disciplina “Formas diferenciais e aplicações”. Notas manuscritas.
+  pt:
+    title: Tensores
+    file: /assets/pdf/Tensores1104.pdf
+    pages: 21
+  en:
+    title: Tensors on Riemannian manifolds
+    file: /assets/pdf/en/Tensores1104.pdf
+    pages: 12
+  kind: notes
+
+- id: petmat-manifolds
+  group: course
+  original: pt
+  when: {en: December 2020, pt: dezembro de 2020}
+  where:
+    en: PET-Matemática, University of Brasília
+    pt: PET-Matemática, Universidade de Brasília
+  pt:
+    title: Uma breve introdução às variedades diferenciáveis
+    file: /assets/pdf/MinicursoPETMAT.pdf
+    pages: 37
+  en:
+    title: A brief introduction to differentiable manifolds
+    file: /assets/pdf/en/MinicursoPETMAT.pdf
+    pages: 37
+  kind: notes
+
+- id: latex-course
+  group: course
+  original: pt
+  when: {en: "2019", pt: "2019"}
+  where:
+    en: Extension course, University of Brasília. With M. S. Luiz and G. D. Couto.
+    pt: Curso de extensão, Universidade de Brasília. Com M. S. Luiz e G. D. Couto.
+  pt:
+    title: Introdução ao LaTeX
+  en:
+    title: Introduction to LaTeX

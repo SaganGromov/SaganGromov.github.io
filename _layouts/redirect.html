@@ -1,0 +1,16 @@
+---
+---
+<!doctype html>
+<html lang="{% if page.lang == 'pt' %}pt-BR{% else %}en{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} · {{ site.title }}</title>
+<link rel="canonical" href="{{ page.target | absolute_url }}">
+<meta http-equiv="refresh" content="0; url={{ page.target | relative_url }}">
+<style>body{font:1.1rem/1.5 serif;max-width:34rem;margin:4rem auto;padding:0 1.25rem}</style>
+</head>
+<body>
+<p>{{ page.message }} <a href="{{ page.target | relative_url }}">{{ page.target | absolute_url }}</a></p>
+</body>
+</html>

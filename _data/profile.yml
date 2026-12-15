@@ -1,0 +1,15 @@
+# Who I am. Update the affiliation here and, if the sentence changes, in
+# _pages/home.md and _pages/pt/home.md.
+name: Matheus Horácio
+email: matheus.andrade5488@gmail.com
+role:
+  en: PhD student in mathematics
+  pt: Doutorando em Matemática
+affiliation:
+  en: University of Brasília (UnB)
+  pt: Universidade de Brasília (UnB)
+cv:
+  en: /assets/pdf/en/CV_Matheus_Horacio.pdf
+  pt: /assets/pdf/CV_Matheus_Horacio.pdf
+orcid: 0009-0001-5658-7467
+bibtex_author: "Hor{\\'a}cio, Matheus Andrade Ribeiro de Moura"

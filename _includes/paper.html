@@ -1,0 +1,23 @@
+{%- comment -%}
+  One entry of a paper list. Parameters: paper; h, the heading level of the
+  title; summary (true to print it); full (true for BibTeX, anchor and notes).
+{%- endcomment -%}
+{%- assign p = include.paper -%}
+{%- if p.doi %}{% capture main_url %}https://doi.org/{{ p.doi }}{% endcapture %}{% else %}{% capture main_url %}https://arxiv.org/abs/{{ p.arxiv }}{% endcapture %}{% endif -%}
+<li class="paper"{% if include.full %} id="{{ p.id }}"{% endif %}>
+<{{ include.h }} class="paper-title" lang="en"><a href="{{ main_url }}">{{ p.title }}</a></{{ include.h }}>
+<p class="byline">{% include authors.html paper=p %}</p>
+<p class="venue">{% if p.journal %}<cite lang="en">{{ p.journal }}</cite> {{ p.volume }} ({{ p.year }}), {{ t.number }} {{ p.number }}, {{ t.article }} {{ p.article }}{% else %}{{ t.preprint }}, {{ p.year }}{% if p.version %}, {{ p.version[lang] }}{% endif %}{% if p.submitted %}, {{ t.submitted }}{% endif %}{% endif %}</p>
+{% if include.summary and p.summary %}<div class="summary">{{ p.summary[lang] | markdownify }}</div>
+{% endif -%}
+{% if include.full and p.note %}<div class="note">{{ p.note[lang] | markdownify }}</div>
+{% endif -%}
+<div class="links">
+{% if p.doi %}<a href="https://doi.org/{{ p.doi }}" aria-label="{{ t.journal }}: {{ p.title }}">{{ t.journal }}</a>
+{% endif %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>
+<a href="https://arxiv.org/pdf/{{ p.arxiv }}" aria-label="PDF: {{ p.title }}">PDF{% if p.doi %} (arXiv){% endif %}</a>
+{% if include.full %}<details class="bibtex"><summary aria-label="BibTeX: {{ p.title }}">BibTeX</summary>
+<pre tabindex="0"><code>{% include bibtex.html paper=p %}</code></pre>
+</details>
+{% endif %}</div>
+</li>

@@ -1,0 +1,18 @@
+# Fallback figures (14 December 2026); assets/js/site.js refreshes them from the
+# public Stack Exchange API when it answers.
+- name: Mathematics Stack Exchange
+  url: https://math.stackexchange.com/users/508844/matheus-hor%c3%a1cio
+  site: math
+  user: 508844
+  reputation: 7255
+  answers: 145
+  questions: 226
+  since: 2017
+- name: MathOverflow
+  url: https://mathoverflow.net/users/119418/matheus-hor%c3%a1cio
+  site: mathoverflow.net
+  user: 119418
+  reputation: 981
+  answers: 1
+  questions: 25
+  since: 2018

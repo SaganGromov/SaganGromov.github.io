@@ -1,0 +1,17 @@
+{%- comment -%}
+  One entry of a document list. Parameters: doc; compact (title and files only).
+  The title links to the version in the page's language when there is one.
+{%- endcomment -%}
+{%- assign d = include.doc -%}
+{%- assign here = d[lang] -%}
+{%- if lang == "pt" %}{% assign there = d.en %}{% assign there_code = "en" %}{% else %}{% assign there = d.pt %}{% assign there_code = "pt-BR" %}{% endif -%}
+{%- assign file = here.file -%}{%- assign pages = here.pages -%}{%- assign file_lang = t.code -%}
+{%- unless file %}{% assign file = there.file %}{% assign pages = there.pages %}{% assign file_lang = there_code %}{% endunless -%}
+{%- assign tlang = t.code -%}{%- if d.id == "one-chart" or d.id == "structure-and-rigidity" %}{% assign tlang = "en" %}{% endif -%}
+<li class="document"{% unless include.compact %} id="{{ d.id }}"{% endunless %}>
+<p class="document-title"{% if tlang != t.code %} lang="{{ tlang }}"{% endif %}>{% if file %}<a href="{{ file | relative_url }}" hreflang="{{ file_lang }}">{{ here.title }}</a>{% else %}{{ here.title }}{% endif %}</p>
+{% unless include.compact %}{% if d.when or d.where %}<p class="occasion">{% if d.when %}<span class="when">{{ d.when[lang] }}</span>{% if d.where %}. {% endif %}{% endif %}{{ d.where[lang] }}</p>
+{% endif %}{% if here.about %}<div class="summary">{{ here.about | markdownify }}</div>
+{% endif %}{% endunless %}{% if file %}<p class="files"><span>PDF{% if d.kind and d.kind != "paper" %}, {{ t[d.kind] }}{% endif %}, {{ pages }} {{ t.pages }}</span>
+{% if d.original != "en" and there.file and here.file %}<a href="{{ there.file | relative_url }}" hreflang="{{ there_code }}" aria-label="{% if lang == 'pt' %}{{ t.translation }}{% else %}{{ t.original }}{% endif %}: {{ here.title }}">{% if lang == "pt" %}{{ t.translation }}{% else %}{{ t.original }}{% endif %}</a>{% elsif lang == "pt" and file_lang == "en" %}<span>{{ t.in_english }}</span>{% endif %}</p>{% endif %}
+</li>

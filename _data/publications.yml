@@ -1,0 +1,178 @@
+# Every paper, once. The research pages, the home pages, the search index and
+# the BibTeX files are all generated from this list. Order here = order on the
+# page (newest first within each status).
+#
+#   id        stable anchor and BibTeX file name; never change it
+#   status    published | preprint
+#   title     exactly as on arXiv or in the journal
+#   authors   in the printed order; "me" marks my own name
+#   featured  1, 2, 3: position on the home page (leave out otherwise)
+#   bib       fields that only BibTeX needs
+#   summary   one sentence per language; note: optional remark
+
+- id: almost-solitons-harmonic-weyl
+  status: published
+  title: "Local structure of gradient almost Ricci solitons with harmonic Weyl tensor"
+  authors:
+    - Valter Borges Sampaio Junior
+    - me
+    - João Paulo dos Santos
+  year: 2026
+  journal: The Journal of Geometric Analysis
+  volume: 36
+  number: 8
+  article: 256
+  doi: 10.1007/s12220-026-02507-9
+  arxiv: "2510.13057"
+  featured: 1
+  bib:
+    author: "Borges, V. and Hor{\\'a}cio, M. A. R. M. and dos Santos, J. P."
+  summary:
+    en: >-
+      In dimension at least four, the Ricci tensor of a nontrivial gradient almost Ricci
+      soliton with harmonic Weyl tensor has at most three distinct eigenvalues, and the
+      metric is locally a multiply warped product with at most two fibers.
+    pt: >-
+      Em dimensão maior ou igual a quatro, o tensor de Ricci de um quase sóliton de Ricci
+      gradiente não trivial com tensor de Weyl harmônico tem no máximo três autovalores
+      distintos, e a métrica é localmente um produto warped múltiplo com no máximo duas fibras.
+
+- id: quasi-einstein-focal-sets
+  status: preprint
+  title: "Rigidity of compact quasi-Einstein manifolds with boundary and low-dimensional focal sets"
+  authors: [me]
+  year: 2026
+  arxiv: "2611.16314"
+  submitted: true
+  summary:
+    en: >-
+      A nontrivial compact *m*-quasi-Einstein manifold with boundary, *m* > 1 and constant
+      scalar curvature is rigid whenever the critical set of its potential has dimension two
+      or three.
+    pt: >-
+      Uma variedade *m*-quasi-Einstein compacta não trivial com bordo, *m* > 1 e curvatura
+      escalar constante é rígida sempre que o conjunto crítico do seu potencial tem dimensão
+      dois ou três.
+
+- id: shrinkers-focal-sets
+  status: preprint
+  title: "Rigidity of shrinking Ricci solitons with low-dimensional focal sets"
+  authors: [me]
+  year: 2026
+  arxiv: "2611.02740"
+  submitted: true
+  featured: 2
+  summary:
+    en: >-
+      The focal set of a complete gradient shrinking Ricci soliton with constant scalar
+      curvature, where the potential attains its minimum, is totally geodesic whenever it has
+      dimension two or three.
+    pt: >-
+      O conjunto focal de um sóliton de Ricci gradiente completo e encolhedor com curvatura
+      escalar constante, onde o potencial atinge seu mínimo, é totalmente geodésico sempre que
+      tem dimensão dois ou três.
+
+- id: kahler-ricci-solitons-joint
+  status: preprint
+  title: "Rigidity of Kähler-Ricci Solitons with Constant Scalar Curvature"
+  authors:
+    - me
+    - Wenqi Li
+    - Jianyu Ou
+    - Guoqiang Wu
+    - Detang Zhou
+  year: 2026
+  arxiv: "2610.11935"
+  submitted: true
+  featured: 3
+  bib:
+    author: "Hor{\\'a}cio, Matheus and Li, Wenqi and Ou, Jianyu and Wu, Guoqiang and Zhou, Detang"
+    title: "Rigidity of K{\\\"a}hler-Ricci Solitons with Constant Scalar Curvature"
+  summary:
+    en: >-
+      Complete nonsteady gradient Kähler–Ricci solitons with constant scalar curvature are
+      rigid. The proof rests on a criterion for gradient Ricci solitons that assumes nothing
+      about the scalar curvature.
+    pt: >-
+      Sólitons de Kähler–Ricci gradiente completos, encolhedores ou expansores, com curvatura
+      escalar constante são rígidos. A prova se apoia em um critério para sólitons de Ricci
+      gradiente que nada supõe sobre a curvatura escalar.
+
+- id: parallel-second-fundamental-form
+  status: preprint
+  title: "On Ricci solitons whose level hypersurfaces have parallel second fundamental form"
+  authors: [me]
+  year: 2026
+  arxiv: "2610.11209"
+  submitted: true
+  summary:
+    en: >-
+      If the level hypersurfaces of the potential have parallel second fundamental form, the
+      soliton is locally a multiply warped product of a one-dimensional base and Einstein
+      fibers.
+    pt: >-
+      Se as hipersuperfícies de nível do potencial têm segunda forma fundamental paralela, o
+      sóliton é localmente um produto warped múltiplo com base unidimensional e fibras de
+      Einstein.
+
+- id: kahler-ricci-solitons-solo
+  status: preprint
+  title: "Rigidity of nonsteady gradient Kähler-Ricci solitons with constant scalar curvature"
+  authors: [me]
+  year: 2026
+  arxiv: "2609.29359"
+  submitted: true
+  bib:
+    title: "Rigidity of nonsteady gradient K{\\\"a}hler-Ricci solitons with constant scalar curvature"
+  summary:
+    en: >-
+      A short proof that every complete nonsteady gradient Kähler–Ricci soliton with constant
+      scalar curvature is rigid.
+    pt: >-
+      Uma prova curta de que todo sóliton de Kähler–Ricci gradiente completo, encolhedor
+      ou expansor, com curvatura escalar constante é rígido.
+  note:
+    en: The rigidity criterion is strengthened in the [joint paper](#kahler-ricci-solitons-joint).
+    pt: O critério de rigidez é fortalecido no [artigo em colaboração](#kahler-ricci-solitons-joint).
+
+- id: warped-products-harmonic-weyl
+  status: preprint
+  title: "Multiply warped products with harmonic Weyl tensor and zero radial Weyl curvature"
+  authors: [me]
+  year: 2026
+  arxiv: "2609.09759"
+  submitted: true
+  bib:
+    author: "Hor{\\'a}cio, M. A. R. M."
+  summary:
+    en: >-
+      Multiply warped products over an interval with harmonic Weyl tensor and zero radial
+      Weyl curvature have at most three fibers, and the bound is sharp.
+    pt: >-
+      Produtos warped múltiplos sobre um intervalo com tensor de Weyl harmônico e curvatura
+      de Weyl radial nula têm no máximo três fibras, e essa cota é ótima.
+
+- id: ricci-tensor-harmonic-weyl
+  status: preprint
+  title: "The Ricci tensor of a gradient Ricci soliton with harmonic Weyl tensor"
+  authors:
+    - Valter Borges Sampaio Junior
+    - me
+    - João Paulo dos Santos
+  year: 2025
+  arxiv: "2510.11939"
+  version:
+    en: revised October 2026 (v2)
+    pt: revisado em outubro de 2026 (v2)
+  submitted: true
+  bib:
+    author: "Borges, Valter and Hor{\\'a}cio, Matheus Andrade Ribeiro de Moura and dos Santos, Jo{\\~a}o Paulo"
+  summary:
+    en: >-
+      Equivalent conditions, in terms of the Ricci eigendistributions and the level sets of
+      the potential, for a soliton with harmonic Weyl tensor to be locally a multiply warped
+      product.
+    pt: >-
+      Condições equivalentes, em termos das autodistribuições de Ricci e dos conjuntos de
+      nível do potencial, para que um sóliton com tensor de Weyl harmônico seja localmente um
+      produto warped múltiplo.

@@ -1,0 +1,47 @@
+@media print {
+  :root,
+  :root[data-theme="dark"] {
+    --surface: #fff;
+    --text: #000;
+    --heading: #00076f;
+    --link: #00076f;
+    --cite: #0b5c68;
+    --muted: #4d5c73;
+    --rule: #b8c5d8;
+    --title-rule: #00076f;
+    color-scheme: light;
+  }
+
+  body {
+    font-size: 11pt;
+  }
+
+  .site-header nav,
+  .utilities,
+  .skip,
+  .more,
+  .frieze,
+  dialog {
+    display: none !important;
+  }
+
+  .band {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .paper,
+  .document {
+    break-inside: avoid;
+  }
+
+  h2 {
+    break-after: avoid;
+  }
+
+  .paper-title a,
+  .document-title a {
+    color: inherit;
+    text-decoration: none;
+  }
+}

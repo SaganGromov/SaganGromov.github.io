@@ -1,0 +1,6 @@
+# The numbered sections. `ring` is the level set of the cigar that lights up on
+# the section's pages; as in my thesis, section k highlights ring k + 1.
+- {number: 1, ring: 2, ref: research, en: {label: Research, url: /en/research/}, pt: {label: Pesquisa, url: /pesquisa/}}
+- {number: 2, ring: 3, ref: writing, en: {label: Writing, url: /en/writings/}, pt: {label: Textos, url: /meustextos/}}
+- {number: 3, ring: 4, ref: talks, en: {label: Talks, url: /en/talks/}, pt: {label: Palestras, url: /palestras/}}
+- {number: 4, ring: 5, ref: resources, en: {label: Resources, url: /en/resources/}, pt: {label: Recursos, url: /qw/}}

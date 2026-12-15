@@ -1,0 +1,6 @@
+{%- comment -%} All documents of one group: include documents.html group="expository" compact=false. {%- endcomment -%}
+{%- assign lang = page.lang -%}{%- assign t = site.data.i18n[lang] -%}
+{%- assign list = site.data.documents | where: "group", include.group -%}
+<ul class="documents{% if include.compact %} compact{% endif %}">
+{% for item in list %}{% if include.compact %}{% unless item.pt.file or item.en.file %}{% continue %}{% endunless %}{% endif %}{% include document.html doc=item compact=include.compact %}
+{% endfor %}</ul>

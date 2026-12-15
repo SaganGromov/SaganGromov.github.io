@@ -1,0 +1,369 @@
+.page-body {
+  padding-top: 1.75rem;
+
+  > p,
+  > ul:not([class]),
+  > details {
+    max-width: var(--prose);
+  }
+}
+
+// Run-in questions, set like the statement names of the thesis.
+.page-body > p > strong:first-child {
+  color: var(--heading);
+}
+
+h2 {
+  margin: 2.75rem 0 1rem;
+  color: var(--heading);
+  font: 700 1.5rem/1.25 var(--title);
+}
+
+.anchor {
+  position: absolute;
+}
+
+.count,
+.note,
+.venue,
+.occasion {
+  color: var(--muted);
+}
+
+// Papers: title first, everything else subordinate.
+.papers {
+  margin: 0;
+  list-style: none;
+}
+
+.paper {
+  max-width: 44rem;
+
+  & + & {
+    margin-top: 1.9rem;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.paper-title {
+  margin: 0 0 0.15rem;
+  font: 700 1.1875rem/1.35 var(--serif);
+  text-wrap: pretty;
+
+  a {
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
+
+.byline span {
+  white-space: nowrap;
+}
+
+.summary {
+  margin-top: 0.35rem;
+  max-width: var(--prose);
+
+  p {
+    margin: 0;
+  }
+}
+
+.links,
+.files {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 1.25rem;
+  font: 1rem/1.4 var(--sans);
+
+  a,
+  summary {
+    padding-block: 0.4rem;
+    color: var(--cite);
+  }
+}
+
+.links {
+  margin-top: 0.15rem;
+}
+
+.bibtex {
+  summary {
+    cursor: pointer;
+  }
+
+  &[open] {
+    flex-basis: 100%;
+  }
+
+  pre {
+    margin: 0.25rem 0 0.5rem;
+    padding: 0.9rem 1rem;
+    overflow-x: auto;
+    background: var(--paper);
+    color: var(--text);
+    font: 0.875rem/1.5 var(--mono);
+  }
+
+  code {
+    font: inherit;
+  }
+}
+
+// Notes, talks and resources.
+.documents {
+  margin: 0;
+  list-style: none;
+
+  p {
+    margin: 0;
+  }
+}
+
+.document {
+  max-width: 44rem;
+  padding-block: 0.7rem;
+  border-top: 1px solid var(--rule);
+
+  &:last-child {
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .documents + .documents & {
+    &:first-child {
+      border-top: 0;
+    }
+  }
+}
+
+.document-title {
+  font-size: 1.125rem;
+  line-height: 1.4;
+  text-wrap: pretty;
+
+  a {
+    display: inline-block;
+    padding-block: 0.15rem;
+  }
+}
+
+.by,
+.format {
+  color: var(--muted);
+}
+
+.format {
+  margin-left: 0.35rem;
+  font: 0.9375rem/1 var(--sans);
+}
+
+.resources .document {
+  padding-block: 0.4rem;
+}
+
+.files {
+  color: var(--muted);
+
+  span {
+    padding-block: 0.4rem;
+  }
+}
+
+.translation-note {
+  margin: 1.25rem 0;
+  padding-left: 1rem;
+  border-left: 1px solid var(--rule);
+
+  summary {
+    padding-block: 0.5rem;
+    color: var(--link);
+    font-family: var(--sans);
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  p {
+    margin: 0.25rem 0 0.5rem;
+  }
+}
+
+// Links to the lists further down a long page.
+.jump {
+  font-family: var(--sans);
+
+  a {
+    display: inline-block;
+    margin-right: 1.25rem;
+    padding-block: 0.35rem;
+  }
+}
+
+.more {
+  margin-top: 1.5rem;
+
+  a {
+    display: inline-block;
+    padding-block: 0.3rem;
+  }
+}
+
+.forums {
+  margin: 0;
+  list-style: none;
+
+  li {
+    padding-block: 0.3rem;
+  }
+
+  .figures {
+    display: block;
+    color: var(--muted);
+  }
+
+  .figures > span {
+    white-space: nowrap;
+  }
+}
+
+// Home.
+.profile {
+  display: grid;
+  grid-template: "name portrait" auto "bio portrait" 1fr / minmax(0, 1fr) 10.75rem;
+  column-gap: 3.5rem;
+  padding-top: 2rem;
+
+  header {
+    grid-area: name;
+  }
+
+  h1 {
+    margin: 0;
+  }
+
+  .role {
+    margin: 0.35rem 0 1.1rem;
+    color: var(--muted);
+  }
+
+  .bio {
+    grid-area: bio;
+
+    > p {
+      margin-bottom: 0.9rem;
+    }
+  }
+}
+
+.portrait {
+  grid-area: portrait;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin: 0;
+  list-style: none;
+
+  a {
+    display: inline-block;
+    padding-block: 0.35rem;
+  }
+}
+
+.home-sections section {
+  position: relative;
+
+  > p {
+    max-width: var(--prose);
+  }
+}
+
+@media (min-width: 60rem) {
+  .home-sections {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 17.5rem;
+    column-gap: 3.5rem;
+
+    .document {
+      padding-block: 0.5rem;
+    }
+  }
+}
+
+.figure-cigar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin: 0 0 1.75rem;
+  overflow: hidden;
+  list-style: none;
+
+  a {
+    --r: 1.9rem;
+    display: block;
+    overflow: hidden;
+    padding: 0.5rem 0 0.75rem 1.25rem;
+    background: linear-gradient(90deg, var(--ink), var(--ink-end));
+    color: #fff;
+    font: 1rem/1.3 var(--sans);
+    text-decoration: none;
+  }
+
+  a:focus-visible {
+    outline-offset: -4px;
+    outline-color: #fff;
+  }
+
+  .cigar {
+    display: block;
+  }
+
+  b {
+    margin-right: 0.35rem;
+  }
+}
+
+main .katex {
+  font-size: 1.04em; // KaTeX and Latin Modern share their proportions
+}
+
+main .katex-display {
+  max-width: var(--prose);
+  margin: 1.1em 0;
+  padding-block: 0.2em;
+  overflow: auto hidden;
+}
+
+@media (max-width: 44rem) {
+  .profile {
+    grid-template: "name portrait" auto "bio bio" auto / minmax(0, 1fr) 6.5rem;
+    column-gap: 1.25rem;
+    padding-top: 1.5rem;
+
+    .role {
+      margin-bottom: 0;
+    }
+
+    .bio {
+      margin-top: 1.1rem;
+    }
+  }
+
+  .figure-cigar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

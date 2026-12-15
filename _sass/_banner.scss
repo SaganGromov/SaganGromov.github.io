@@ -1,0 +1,139 @@
+// The chapter opening of the thesis. One length, --r (the radius of the
+// cylinder), scales the whole drawing, so the surface is never distorted.
+.band {
+  --h: 8.25rem;
+  --r: 2.6rem;
+  --tip: 21.7%;
+  --strip: 17.5%;
+  --axis: 54%;
+  height: var(--h);
+  overflow: hidden;
+  background: linear-gradient(90deg, var(--ink), var(--ink-end));
+  color: #fff;
+
+  .wrap {
+    position: relative;
+    height: 100%;
+  }
+
+  .cigar {
+    position: absolute;
+    left: calc(var(--tip) - 0.1 * var(--r));
+    top: calc(var(--axis) - 1.6 * var(--r));
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+// viewBox: 2400 x 270 units, r = 100 units.
+.cigar {
+  width: calc(24 * var(--r));
+  height: calc(2.7 * var(--r));
+  max-width: none;
+
+  path {
+    vector-effect: non-scaling-stroke;
+    stroke-width: 0.8px;
+  }
+
+  .cigar-outline path {
+    stroke-width: 1.1px;
+  }
+
+  .cigar-back.is-marked {
+    stroke-width: 1.1px;
+  }
+
+  .cigar-front.is-marked {
+    stroke-width: 2px;
+  }
+
+  .cigar-label path {
+    stroke: none;
+  }
+}
+
+.band-label {
+  position: absolute;
+  left: 0;
+  top: var(--axis);
+  transform: translateY(-50%);
+  font: 0.8125rem/1 var(--sans);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.band-number {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: var(--strip);
+  display: grid;
+  place-items: center;
+  background: var(--gal);
+  font: 3.5rem/1 var(--sans);
+}
+
+.page-title {
+  border-bottom: 1px solid var(--title-rule);
+
+  h1 {
+    margin: 0;
+    padding: 2.1rem 0 1.35rem;
+  }
+}
+
+h1 {
+  color: var(--heading);
+  font: 700 2.4rem/1.15 var(--title);
+  text-wrap: balance;
+}
+
+// Home: the same surface, unnumbered, as a slim strip above the profile.
+.frieze {
+  --h: 4rem;
+  --r: 1.25rem;
+  --tip: 0.2rem;
+  --axis: 50%;
+
+  .cigar {
+    opacity: 0.85;
+  }
+}
+
+@media (max-width: 44rem) {
+  .band {
+    --h: 5.5rem;
+    --r: 1.7rem;
+    --tip: 5rem;
+    --strip: 3.75rem;
+  }
+
+  .band-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+  }
+
+  .band-number {
+    font-size: 2.5rem;
+  }
+
+  .band .cigar-label {
+    display: none;
+  }
+
+  .frieze {
+    --h: 3rem;
+    --r: 1rem;
+    --tip: 0.2rem;
+  }
+
+  .page-title h1 {
+    padding: 1.5rem 0 1rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}

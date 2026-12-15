@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /en/
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Redirecting to {{ site.url }}/</title>
+    <link rel="canonical" href="{{ site.url }}/">
+    <meta http-equiv="refresh" content="0; url={{ '/' | relative_url }}">
+    <meta name="robots" content="noindex">
+  </head>
+  <body>
+    <p>The English page is now the home page: <a href="{{ '/' | relative_url }}">{{ site.url }}/</a>.</p>
+  </body>
+</html>

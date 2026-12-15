@@ -1,0 +1,6 @@
+{%- comment -%} Byline of include.paper, in the printed order. {%- endcomment -%}
+{%- assign last = include.paper.authors | size | minus: 1 -%}
+{%- for a in include.paper.authors -%}
+{%- if forloop.index0 > 0 %}{% if forloop.index0 == last %} {{ t.and }} {% else %}, {% endif %}{% endif -%}
+{%- if a == "me" %}<span class="me">{{ site.data.profile.name }}</span>{% else %}<span>{{ a }}</span>{% endif -%}
+{%- endfor -%}

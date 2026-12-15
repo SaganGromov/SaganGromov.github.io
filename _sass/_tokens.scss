@@ -1,0 +1,56 @@
+// The palette of the thesis (light) and a contrast-tested dark counterpart.
+// The banner keeps its colors in both themes.
+:root {
+  --ink: #121b30;
+  --ink-end: #0f173b; // 82% ink, 18% GAL, in sRGB
+  --gal: #00076f;
+
+  --serif: "LM Web Serif", "Latin Modern Roman", "Source Serif 4", Georgia, serif;
+  --title: "LM Web Title", "LM Web Serif", Georgia, serif;
+  --sans: "LM Web Sans", "Latin Modern Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "LM Web Mono", "Latin Modern Mono", ui-monospace, monospace;
+
+  --column: 56rem; // the reading column; the banner aligns to it
+  --prose: 38rem; // about 70 characters
+  --gutter: clamp(1rem, 5vw, 2rem);
+}
+
+@mixin light {
+  color-scheme: light;
+  --surface: #fff;
+  --text: #121b30;
+  --heading: #00076f;
+  --link: #00076f;
+  --cite: #0b5c68;
+  --muted: #4d5c73;
+  --rule: #b8c5d8;
+  --title-rule: #00076f;
+  --paper: #f2f5fc;
+}
+
+@mixin dark {
+  color-scheme: dark;
+  --surface: #0b1120;
+  --text: #e3e8f2;
+  --heading: #b3bdff;
+  --link: #b3bdff;
+  --cite: #7fcbd6;
+  --muted: #a5b2c8;
+  --rule: #34425c;
+  --title-rule: #6470c9;
+  --paper: #141d33;
+}
+
+:root {
+  @include light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    @include dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  @include dark;
+}

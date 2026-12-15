@@ -1,0 +1,5 @@
+---
+lang: en
+sitemap: false
+---
+{% include search-index.json %}

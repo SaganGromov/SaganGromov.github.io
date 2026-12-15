@@ -1,0 +1,11 @@
+{%- assign shortlist = site.data.documents | where_exp: "d", "d.home" | sort: "home" -%}
+{%- assign writing = site.data.nav | where: "ref", "writing" | first -%}
+{%- assign talks = site.data.nav | where: "ref", "talks" | first -%}
+<section aria-labelledby="writing">
+{% include anchors.html ids=page.legacy_anchors %}
+<h2 id="writing">{{ t.notes_title }}</h2>
+<ul class="documents compact">
+{% for item in shortlist %}{% include document.html doc=item compact=true %}
+{% endfor %}</ul>
+<p class="more"><a href="{{ writing[lang].url | relative_url }}">{{ t.all_notes }}</a><br><a href="{{ talks[lang].url | relative_url }}">{{ t.all_talks }}</a></p>
+</section>

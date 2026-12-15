@@ -1,0 +1,117 @@
+# Interface strings. Page prose lives in _pages/ (English) and _pages/pt/.
+en:
+  code: en
+  home: Home
+  skip: Skip to content
+  menu: Main
+  utilities: Utilities
+  section: Section
+  other_language: Português
+  other_language_hint: Esta página em português
+  search: Search
+  search_hint: Search papers, notes and pages
+  search_none: Nothing found.
+  search_close: Close
+  theme: "Theme"
+  theme_system: system
+  theme_light: light
+  theme_dark: dark
+  cv: CV
+  cv_long: CV
+  cv_hint: Curriculum vitae in English (PDF)
+  email: Email
+  published: Published
+  preprints: Preprints
+  and: and
+  submitted: submitted
+  preprint: Preprint
+  article: article
+  number: "no."
+  journal: Journal
+  copy: Copy
+  copied: Copied
+  about_paper: for
+  translation: English translation
+  original: Portuguese original
+  original_here: Original
+  in_english: in English
+  pages: pp.
+  slides: slides
+  notes: notes
+  paper: paper
+  transcription: LaTeX transcription, draft
+  reputation: reputation
+  answer: answer
+  answers: answers
+  question: question
+  questions: questions
+  since: since
+  figure_link: About the figure
+  updated: Last updated
+  portrait: Portrait of Matheus Horácio
+  selected_papers: Selected papers
+  all_papers: "All papers"
+  all_papers_count: "%p published, %q preprints"
+  notes_title: Notes
+  all_notes: "All notes, dissertation and coursework"
+  all_talks: "Slides and short courses"
+  forums_title: On the forums
+  forums_intro: I really like Stack Exchange. These are my accounts.
+pt:
+  code: pt-BR
+  home: Início
+  skip: Ir para o conteúdo
+  menu: Principal
+  utilities: Utilidades do site
+  section: Seção
+  other_language: English
+  other_language_hint: This page in English
+  search: Buscar
+  search_hint: Buscar artigos, notas e páginas
+  search_none: Nada encontrado.
+  search_close: Fechar
+  theme: "Tema"
+  theme_system: do sistema
+  theme_light: claro
+  theme_dark: escuro
+  cv: CV
+  cv_long: Currículo
+  cv_hint: Curriculum vitae em português (PDF)
+  email: E-mail
+  published: Artigos publicados
+  preprints: Preprints
+  and: e
+  submitted: submetido
+  preprint: Preprint
+  article: artigo
+  number: "n."
+  journal: Periódico
+  copy: Copiar
+  copied: Copiado
+  about_paper: de
+  translation: Tradução para o inglês
+  original: Original em português
+  original_here: Original
+  in_english: em inglês
+  pages: p.
+  slides: slides
+  notes: notas
+  paper: trabalho
+  transcription: transcrição em LaTeX, versão preliminar
+  reputation: de reputação
+  answer: resposta
+  answers: respostas
+  question: pergunta
+  questions: perguntas
+  since: desde
+  figure_link: Sobre a figura
+  updated: Última atualização
+  portrait: Retrato de Matheus Horácio
+  selected_papers: Trabalhos selecionados
+  all_papers: "Todos os trabalhos"
+  all_papers_count: "%p publicado, %q preprints"
+  notes_title: Textos
+  all_notes: "Todos os textos, dissertação e disciplinas"
+  all_talks: "Slides e minicursos"
+  forums_title: Nos fóruns
+  forums_intro: Eu gosto muito do Stack Exchange. Estas são as minhas contas.

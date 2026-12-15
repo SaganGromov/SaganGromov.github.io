@@ -1,0 +1,12 @@
+{%- comment -%}
+  Mathematics Stack Exchange and MathOverflow. The figures come from
+  _data/forums.yml and are refreshed by assets/js/site.js when the API answers.
+{%- endcomment -%}
+<section aria-labelledby="forums">
+<h2 id="forums">{{ t.forums_title }}</h2>
+<p>{{ t.forums_intro }}</p>
+<ul class="forums">
+{% for f in site.data.forums %}{% capture rep %}{{ f.reputation }}{% endcapture %}{% if f.reputation > 999 %}{% assign low = f.reputation | modulo: 1000 | prepend: "000" | slice: -3, 3 %}{% assign sep = "," %}{% if lang == "pt" %}{% assign sep = "." %}{% endif %}{% capture rep %}{{ f.reputation | divided_by: 1000 }}{{ sep }}{{ low }}{% endcapture %}{% endif %}<li data-forum="{{ f.site }}" data-user="{{ f.user }}"><a href="{{ f.url }}">{{ f.name }}</a>
+<span class="figures"><span><span data-stat="reputation">{{ rep }}</span> {{ t.reputation }}</span>, <span><span data-stat="answer_count">{{ f.answers }}</span> <span data-one="{{ t.answer }}" data-other="{{ t.answers }}">{% if f.answers == 1 %}{{ t.answer }}{% else %}{{ t.answers }}{% endif %}</span></span>, <span><span data-stat="question_count">{{ f.questions }}</span> <span data-one="{{ t.question }}" data-other="{{ t.questions }}">{% if f.questions == 1 %}{{ t.question }}{% else %}{{ t.questions }}{% endif %}</span></span>, {{ t.since }} {{ f.since }}</span></li>
+{% endfor %}</ul>
+</section>
