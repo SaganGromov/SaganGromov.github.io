@@ -8,9 +8,22 @@
   }
 }
 
-// Run-in questions, set like the statement names of the thesis.
-.page-body > p > strong:first-child {
+// Conjectures and theorems, set as in the thesis.
+.page-body > .statement {
+  max-width: 41rem;
+  margin: 1.5rem 0;
+  padding: 1rem 1.5rem 1.1rem;
+  background: var(--paper);
+
+  > strong {
+    color: var(--heading);
+  }
+}
+
+.page-body > h3 {
+  margin: 2rem 0 0.75rem;
   color: var(--heading);
+  font: 700 1.1875rem/1.35 var(--serif);
 }
 
 h2 {
@@ -81,7 +94,7 @@ h2 {
   flex-wrap: wrap;
   align-items: baseline;
   column-gap: 1.25rem;
-  font: 1rem/1.4 var(--sans);
+  font: 1rem/1.4 var(--serif);
 
   a,
   summary {
@@ -161,7 +174,7 @@ h2 {
 
 .format {
   margin-left: 0.35rem;
-  font: 0.9375rem/1 var(--sans);
+  font: 0.9375rem/1 var(--serif);
 }
 
 .resources .document {
@@ -184,7 +197,7 @@ h2 {
   summary {
     padding-block: 0.5rem;
     color: var(--link);
-    font-family: var(--sans);
+    font-family: var(--serif);
     font-size: 1rem;
     cursor: pointer;
   }
@@ -196,7 +209,7 @@ h2 {
 
 // Links to the lists further down a long page.
 .jump {
-  font-family: var(--sans);
+  font-family: var(--serif);
 
   a {
     display: inline-block;

@@ -1,0 +1,3 @@
+{%- comment -%} My name with its blackboard-bold initials; the letters stay M and H for copying and searching. {%- endcomment -%}
+{%- assign words = site.data.profile.name | split: " " -%}
+<span class="name">{% for w in words %}{% unless forloop.first %}&#32;{% endunless %}<span class="initial">{{ w | slice: 0 }}</span>{{ w | slice: 1, 40 }}{% endfor %}</span>

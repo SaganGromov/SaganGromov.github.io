@@ -7,7 +7,7 @@ layout: default
 <div class="band frieze" aria-hidden="true"><div class="wrap">{% include surfaces.html ring=1 %}</div></div>
 <div class="wrap profile">
 <header>
-<h1>{{ me.name }}</h1>
+<h1 aria-label="{{ me.name }}">{% include name.html %}</h1>
 <p class="role">{{ me.role[lang] }}<br>{{ me.affiliation[lang] }}</p>
 </header>
 <picture class="portrait">

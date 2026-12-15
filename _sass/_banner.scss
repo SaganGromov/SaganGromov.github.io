@@ -89,7 +89,7 @@
   left: 0;
   top: var(--axis);
   transform: translateY(-50%);
-  font: 0.8125rem/1 var(--sans);
+  font: 0.8125rem/1 var(--serif);
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
@@ -101,7 +101,7 @@
   display: grid;
   place-items: center;
   background: var(--gal);
-  font: 3.5rem/1 var(--sans);
+  font: 3.5rem/1 var(--serif);
 }
 
 .page-title {

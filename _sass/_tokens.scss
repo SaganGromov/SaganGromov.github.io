@@ -1,4 +1,4 @@
-// The palette of the thesis (light) and a contrast-tested dark counterpart.
+// A dark palette, the default, and the palette of the thesis (light).
 // The banner keeps its colors in both themes.
 :root {
   --ink: #121b30;
@@ -7,7 +7,6 @@
 
   --serif: "LM Web Serif", "Latin Modern Roman", "Source Serif 4", Georgia, serif;
   --title: "LM Web Title", "LM Web Serif", Georgia, serif;
-  --sans: "LM Web Sans", "Latin Modern Sans", "Helvetica Neue", Arial, sans-serif;
   --mono: "LM Web Mono", "Latin Modern Mono", ui-monospace, monospace;
 
   --column: 56rem; // the reading column; the banner aligns to it
@@ -41,16 +40,11 @@
   --paper: #141d33;
 }
 
+// The site is dark unless the reader asks for the light theme.
 :root {
-  @include light;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    @include dark;
-  }
-}
-
-:root[data-theme="dark"] {
   @include dark;
+}
+
+:root[data-theme="light"] {
+  @include light;
 }

@@ -13,6 +13,6 @@
 @include face("LM Web Serif", "lmroman10-italic", 400, italic);
 @include face("LM Web Serif", "lmroman10-bold", 700);
 @include face("LM Web Title", "lmroman12-bold", 700);
-@include face("LM Web Sans", "lmsans10-regular");
-@include face("LM Web Sans", "lmsans10-bold", 700);
 @include face("LM Web Mono", "lmmono10-regular");
+// Only M and H, for the initials of my name.
+@include face("Initials", "blackboard", 400 700);

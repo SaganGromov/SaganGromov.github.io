@@ -24,13 +24,14 @@
 <meta property="og:locale" content="{% if lang == 'pt' %}pt_BR{% else %}en{% endif %}">
 {% if page.description %}<meta property="og:description" content="{{ page.description | strip_html | normalize_whitespace | escape }}">
 {% endif %}{% endif -%}
-<meta name="color-scheme" content="light dark">
-<script>try{var m=localStorage.getItem("theme");if(m==="light"||m==="dark")document.documentElement.dataset.theme=m}catch(e){}</script>
+<meta name="color-scheme" content="dark light">
+<script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
 {% if page.layout == "home" or page.layout == "page" %}<script>(function(){var l,k,s={{ site.data.surfaces | jsonify }};try{l=sessionStorage.getItem("surface")}catch(e){}s=s.filter(function(x){return x!==l});k=s[Math.floor(Math.random()*s.length)];document.documentElement.dataset.surface=k;try{sessionStorage.setItem("surface",k)}catch(e){}})()</script>
 {% endif -%}
 <link rel="icon" href="{{ '/assets/img/icon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="preload" href="{{ '/assets/fonts/lmroman10-regular.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ '/assets/fonts/lmroman12-bold.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/blackboard.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% if page.math %}<link rel="stylesheet" href="{{ '/assets/vendor/katex/katex.min.css' | relative_url }}">
 <script defer src="{{ '/assets/vendor/katex/katex.min.js' | relative_url }}"></script>
@@ -42,7 +43,7 @@
 <a class="skip" href="#content">{{ t.skip }}</a>
 <header class="site-header">
 <div class="wrap">
-<a class="site-name" href="{{ home | relative_url }}"{% if page.ref == "home" %} aria-current="page"{% endif %}>{{ me.name }}</a>
+<a class="site-name" href="{{ home | relative_url }}"{% if page.ref == "home" %} aria-current="page"{% endif %} aria-label="{{ me.name }}">{% include name.html %}</a>
 <nav class="sections" aria-label="{{ t.menu }}">
 <ul>
 {% for s in site.data.nav %}<li><a href="{{ s[lang].url | relative_url }}"{% if page.ref == s.ref %} aria-current="page"{% endif %}>{{ s[lang].label }}</a></li>
@@ -52,7 +53,7 @@
 <li><a href="{{ me.cv[lang] | relative_url }}" title="{{ t.cv_hint }}">{{ t.cv }}</a></li>
 {% if other %}<li><a class="lang-switch" href="{{ other.url | relative_url }}" hreflang="{% if lang == 'pt' %}en{% else %}pt-BR{% endif %}" lang="{% if lang == 'pt' %}en{% else %}pt-BR{% endif %}" title="{{ t.other_language_hint }}">{{ t.other_language }}</a></li>
 {% endif %}<li class="needs-js" hidden><button type="button" class="icon" data-search-open aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" aria-label="{{ t.search }}" title="{{ t.search }} (Ctrl K)"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m12.7 12.7 4.8 4.8"/></svg></button></li>
-<li class="needs-js" hidden><button type="button" class="icon" data-theme-toggle data-label="{{ t.theme }}" data-system="{{ t.theme_system }}" data-light="{{ t.theme_light }}" data-dark="{{ t.theme_dark }}"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path class="half" d="M10 3a7 7 0 0 1 0 14Z"/></svg></button></li>
+<li class="needs-js" hidden><button type="button" class="icon" data-theme-toggle data-label="{{ t.theme }}" data-light="{{ t.theme_light }}" data-dark="{{ t.theme_dark }}"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path class="half" d="M10 3a7 7 0 0 1 0 14Z"/></svg></button></li>
 </ul>
 </div>
 </header>

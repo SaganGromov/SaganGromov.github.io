@@ -76,7 +76,7 @@ ol {
   z-index: 10;
   padding: 0.6rem 1rem;
   background: var(--surface);
-  font-family: var(--sans);
+  font-family: var(--serif);
 
   &:focus {
     top: 0.5rem;
@@ -85,7 +85,7 @@ ol {
 
 // Header: name, sections, utilities, on one line when there is room.
 .site-header {
-  font: 1rem/1.3 var(--sans);
+  font: 1rem/1.3 var(--serif);
 
   .wrap {
     display: flex;
@@ -126,6 +126,15 @@ ol {
 
 .site-name {
   font-weight: 700;
+  font-size: 1.125rem;
+}
+
+// The blackboard-bold initials of my name; see _includes/name.html.
+.initial {
+  font-family: "Initials", var(--serif);
+  font-weight: 400;
+  font-size: 1.06em;
+  line-height: 1;
 }
 
 .sections ul {
@@ -185,7 +194,7 @@ button.icon {
 .site-footer {
   margin-top: 4rem;
   border-top: 1px solid var(--rule);
-  font: 0.95rem/1.4 var(--sans);
+  font: 0.95rem/1.4 var(--serif);
 
   .wrap {
     display: flex;
@@ -215,7 +224,7 @@ dialog.search {
   border: 1px solid var(--rule);
   background: var(--surface);
   color: var(--text);
-  font-family: var(--sans);
+  font-family: var(--serif);
 
   &::backdrop {
     background: rgb(18 27 48 / 0.55);
