@@ -21,11 +21,11 @@
 <link rel="preload" href="/assets/fonts/lmroman10-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/lmroman12-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/blackboard.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/main.css?v=1797375888">
+<link rel="stylesheet" href="/assets/css/main.css?v=1797389138">
 <link rel="stylesheet" href="/assets/vendor/katex/katex.min.css">
 <script defer src="/assets/vendor/katex/katex.min.js"></script>
 <script defer src="/assets/vendor/katex/auto-render.min.js"></script>
-<script defer src="/assets/js/site.js?v=1797375888"></script>
+<script defer src="/assets/js/site.js?v=1797389138"></script>
 </head>
 <body class="page-page">
 <a class="skip" href="#content">Ir para o conteúdo</a>
@@ -72,7 +72,15 @@
 </svg>
 </div>
 
-<p>O plano com a métrica \(g=ds^2+\tanh^2(s)\,d\theta^2\) e \(f(s)=-2\log\cosh(s)\). É um sóliton <em>steady</em> (estacionário), isto é, \(\lambda=0\), e o desenho é isométrico.</p>
+<p>O plano com a métrica</p>
+
+\[g=\mathrm{d}s^2+\tanh^2(s)\,\mathrm{d}\theta^2\]
+
+<p>e o potencial</p>
+
+\[f(s)=-2\log(\cosh(s)).\]
+
+<p>É um sóliton <em>steady</em> (estacionário), isto é, \(\lambda=0\), e o desenho é isométrico.</p>
 
 <h2 id="ivey">O sóliton de Ivey</h2>
 
@@ -87,7 +95,7 @@
 
 <p>Um sóliton <em>steady</em> em \(\mathbb{R}^3\times\mathbb{S}^3\), com a métrica duplamente <em>warped</em></p>
 
-\[g=dt^2+a^2(t)\,g_{\mathbb{S}^2}+b^2(t)\,g_{\mathbb{S}^3}.\]
+\[g=\mathrm{d}t^2+a^2(t)\,g_{\mathbb{S}^2}+b^2(t)\,g_{\mathbb{S}^3}.\]
 
 <p>O desenho é esquemático, não um mergulho. Cada conjunto de nível \(\mathbb{S}^2\times\mathbb{S}^3\) aparece como um toro cujos raios estão na razão \(a/b\), cortado para mostrar os que estão dentro dele; os raios nos cortes são linhas de gradiente. O círculo central é a esfera \(\mathbb{S}^3\) que resta em \(t=0\), onde \(\mathbb{S}^2\) colapsa.</p>
 
@@ -104,7 +112,11 @@
 </svg>
 </div>
 
-<p>Um sóliton <em>steady</em> rotacionalmente simétrico, aqui em \(\mathbb{R}^4\), com \(g=dt^2+a^2(t)\,g_{\mathbb{S}^3}\). O desenho é um plano totalmente geodésico pela origem, mergulhado isometricamente. Como \(a(t)\) cresce como \(\sqrt{t}\), ele se abre como um paraboloide, enquanto o charuto se aproxima de um cilindro.</p>
+<p>Um sóliton <em>steady</em> rotacionalmente simétrico, aqui em \(\mathbb{R}^4\), com a métrica</p>
+
+\[g=\mathrm{d}t^2+a^2(t)\,g_{\mathbb{S}^3}.\]
+
+<p>O desenho é um plano totalmente geodésico pela origem, mergulhado isometricamente. Como \(a(t)\) cresce como \(\sqrt{t}\), ele se abre como um paraboloide, enquanto o charuto se aproxima de um cilindro.</p>
 
 <h2 id="koiso-cao">O sóliton de Koiso–Cao</h2>
 
@@ -132,11 +144,19 @@
 </svg>
 </div>
 
-<p>Um sóliton de Kähler–Ricci encolhedor e completo no <em>blow-up</em> de \(\mathbb{C}^2\) na origem, isto é, com a origem trocada por uma cópia de \(\mathbb{CP}^1\). A menos de escala, o desenho é uma fibra da sua projeção sobre \(\mathbb{CP}^1\), o plano com a métrica \(\tfrac{1}{4}\varphi^{-1}dx^2+\varphi\,d\theta^2\), com</p>
+<p>Um sóliton de Kähler–Ricci encolhedor e completo no <em>blow-up</em> de \(\mathbb{C}^2\) na origem, isto é, com a origem trocada por uma cópia de \(\mathbb{CP}^1\). A menos de escala, o desenho é uma fibra da sua projeção sobre \(\mathbb{CP}^1\), mergulhada isometricamente. Ela é o plano com a métrica</p>
 
-\[\varphi(x)=\frac{(x-1)(x+\sqrt{2}-1)}{\sqrt{2}\,x},\]
+\[\frac{1}{4\varphi(x)}\,\mathrm{d}x^2+\varphi(x)\,\mathrm{d}\theta^2,\]
 
-<p>onde \(x\geq1\) e \(f=\sqrt{2}\,x\), mergulhado isometricamente. A ponta, em \(x=1\), está sobre esse \(\mathbb{CP}^1\). Longe dela, a fibra se aproxima de um cone cujas retas fazem um ângulo de 45° com o eixo.</p>
+<p>em que</p>
+
+\[\varphi(x)=\frac{(x-1)\left(x+\sqrt{2}-1\right)}{\sqrt{2}\,x}\]
+
+<p>e \(x\geq 1\). O potencial é</p>
+
+\[f(x)=\sqrt{2}\,x.\]
+
+<p>A ponta, em \(x=1\), está sobre esse \(\mathbb{CP}^1\). Longe dela, a fibra se aproxima de um cone cujas retas fazem um ângulo de 45° com o eixo.</p>
 
 <h2 id="sphere">A esfera redonda</h2>
 
@@ -150,7 +170,11 @@
 </svg>
 </div>
 
-<p>A exceção. A esfera redonda é Einstein, logo é um sóliton com \(f\) constante, e nesse caso não há conjuntos de nível para desenhar. Aqui \(f\) é a altura, e a esfera unitária \(\mathbb{S}^n\) é um <em>quase</em> sóliton de Ricci gradiente: vale a mesma equação, mas \(\lambda=n-1-f\) é uma função.</p>
+<p>A exceção. A esfera redonda é Einstein, logo é um sóliton com \(f\) constante, e nesse caso não há conjuntos de nível para desenhar. Aqui \(f\) é a altura, e a esfera unitária \(\mathbb{S}^n\) é um <em>quase</em> sóliton de Ricci gradiente, pois</p>
+
+\[\mathrm{Ric}+\nabla^2 f=(n-1-f)g,\]
+
+<p>isto é, vale a mesma equação com a função \(\lambda=n-1-f\) no lugar de uma constante.</p>
 
 <h2 id="cylinder">O cilindro redondo</h2>
 
@@ -165,7 +189,11 @@
 </svg>
 </div>
 
-<p>O produto \(\mathbb{S}^{n-1}\times\mathbb{R}\), um sóliton encolhedor com \(f=\lambda t^2/2\), em que \(t\) é a coordenada da reta. É o sóliton rígido mais simples que não é compacto nem plano. Cada conjunto de nível tem duas componentes, que aparecem em destaque juntas. O desenho é um círculo máximo vezes a reta.</p>
+<p>O produto \(\mathbb{S}^{n-1}\times\mathbb{R}\), um sóliton encolhedor com o potencial</p>
+
+\[f(t)=\frac{\lambda}{2}t^2,\]
+
+<p>em que \(t\) é a coordenada da reta. É o sóliton rígido mais simples que não é compacto nem plano. Cada conjunto de nível tem duas componentes, que aparecem em destaque juntas. O desenho é um círculo máximo vezes a reta.</p>
 
 <h2 id="gaussian">O sóliton gaussiano</h2>
 
@@ -180,7 +208,11 @@
 </svg>
 </div>
 
-<p>O espaço euclidiano com \(f=\lambda\lvert x\rvert^2/2\), aqui um plano visto em perspectiva. Os conjuntos de nível são esferas concêntricas.</p>
+<p>O espaço euclidiano, aqui um plano visto em perspectiva, com o potencial</p>
+
+\[f(x)=\frac{\lambda}{2}\lvert x\rvert^2.\]
+
+<p>Os conjuntos de nível são esferas concêntricas.</p>
 
 <h2 id="colophon">Colofão</h2>
 
