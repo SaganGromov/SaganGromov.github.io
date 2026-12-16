@@ -16,7 +16,15 @@ The circles, or tori, are level sets $$\Sigma_c=\{f=c\}$$, taken at equal steps 
 
 {% include figure-surface.html id="cigar" %}
 
-The plane with the metric $$g=ds^2+\tanh^2(s)\,d\theta^2$$ and $$f(s)=-2\log\cosh(s)$$. It is steady, that is, $$\lambda=0$$, and the drawing is isometric.
+The plane with the metric
+
+$$g=\mathrm{d}s^2+\tanh^2(s)\,\mathrm{d}\theta^2$$
+
+and the potential
+
+$$f(s)=-2\log(\cosh(s)).$$
+
+It is steady, that is, $$\lambda=0$$, and the drawing is isometric.
 
 ## Ivey’s soliton {#ivey}
 
@@ -24,7 +32,7 @@ The plane with the metric $$g=ds^2+\tanh^2(s)\,d\theta^2$$ and $$f(s)=-2\log\cos
 
 A steady soliton on $$\mathbb{R}^3\times\mathbb{S}^3$$, with the doubly warped metric
 
-$$g=dt^2+a^2(t)\,g_{\mathbb{S}^2}+b^2(t)\,g_{\mathbb{S}^3}.$$
+$$g=\mathrm{d}t^2+a^2(t)\,g_{\mathbb{S}^2}+b^2(t)\,g_{\mathbb{S}^3}.$$
 
 This is a schematic picture, not an embedding. Each level set $$\mathbb{S}^2\times\mathbb{S}^3$$ appears as a torus whose two radii are in the ratio $$a/b$$, cut open to show the ones inside it; the spokes on the cuts are gradient lines. The circle at the core is the sphere $$\mathbb{S}^3$$ left at $$t=0$$, where $$\mathbb{S}^2$$ collapses.
 
@@ -32,7 +40,11 @@ This is a schematic picture, not an embedding. Each level set $$\mathbb{S}^2\tim
 
 {% include figure-surface.html id="bryant" %}
 
-A rotationally symmetric steady soliton, here on $$\mathbb{R}^4$$, with $$g=dt^2+a^2(t)\,g_{\mathbb{S}^3}$$. The drawing is a totally geodesic plane through the origin, embedded isometrically. Since $$a(t)$$ grows like $$\sqrt{t}$$, it opens like a paraboloid, while the cigar approaches a cylinder.
+A rotationally symmetric steady soliton, here on $$\mathbb{R}^4$$, with the metric
+
+$$g=\mathrm{d}t^2+a^2(t)\,g_{\mathbb{S}^3}.$$
+
+The drawing is a totally geodesic plane through the origin, embedded isometrically. Since $$a(t)$$ grows like $$\sqrt{t}$$, it opens like a paraboloid, while the cigar approaches a cylinder.
 
 ## The Koiso–Cao soliton {#koiso-cao}
 
@@ -44,29 +56,49 @@ A shrinking Kähler–Ricci soliton, with $$\lambda>0$$, on the compact manifold
 
 {% include figure-surface.html id="fik" %}
 
-A complete shrinking Kähler–Ricci soliton on $$\mathbb{C}^2$$ blown up at the origin, that is, with the origin replaced by a copy of $$\mathbb{CP}^1$$. Up to scale, the drawing is a fiber of its projection onto $$\mathbb{CP}^1$$, the plane with the metric $$\tfrac{1}{4}\varphi^{-1}dx^2+\varphi\,d\theta^2$$, with
+A complete shrinking Kähler–Ricci soliton on $$\mathbb{C}^2$$ blown up at the origin, that is, with the origin replaced by a copy of $$\mathbb{CP}^1$$. Up to scale, the drawing is a fiber of its projection onto $$\mathbb{CP}^1$$, embedded isometrically. It is the plane with the metric
 
-$$\varphi(x)=\frac{(x-1)(x+\sqrt{2}-1)}{\sqrt{2}\,x},$$
+$$\frac{1}{4\varphi(x)}\,\mathrm{d}x^2+\varphi(x)\,\mathrm{d}\theta^2,$$
 
-where $$x\geq1$$ and $$f=\sqrt{2}\,x$$, embedded isometrically. The tip, at $$x=1$$, lies on that $$\mathbb{CP}^1$$. Far away the fiber approaches a cone, whose lines make an angle of 45° with the axis.
+where
+
+$$\varphi(x)=\frac{(x-1)\left(x+\sqrt{2}-1\right)}{\sqrt{2}\,x}$$
+
+and $$x\geq 1$$. The potential is
+
+$$f(x)=\sqrt{2}\,x.$$
+
+The tip, at $$x=1$$, lies on that $$\mathbb{CP}^1$$. Far away the fiber approaches a cone, whose lines make an angle of 45° with the axis.
 
 ## The round sphere {#sphere}
 
 {% include figure-surface.html id="sphere" %}
 
-The exception. The round sphere is Einstein, so it is a soliton with $$f$$ constant, and then there are no level sets to draw. Here $$f$$ is the height, and the unit sphere $$\mathbb{S}^n$$ is a gradient *almost* Ricci soliton: the same equation holds, but $$\lambda=n-1-f$$ is a function.
+The exception. The round sphere is Einstein, so it is a soliton with $$f$$ constant, and then there are no level sets to draw. Here $$f$$ is the height, and the unit sphere $$\mathbb{S}^n$$ is a gradient *almost* Ricci soliton, since
+
+$$\mathrm{Ric}+\nabla^2 f=(n-1-f)g,$$
+
+that is, the same equation holds with the function $$\lambda=n-1-f$$ in place of a constant.
 
 ## The round cylinder {#cylinder}
 
 {% include figure-surface.html id="cylinder" %}
 
-The product $$\mathbb{S}^{n-1}\times\mathbb{R}$$, a shrinking soliton with $$f=\lambda t^2/2$$, where $$t$$ is the coordinate of the line. It is the simplest rigid soliton that is neither compact nor flat. Each level set has two components, which light up together. The drawing is a great circle times the line.
+The product $$\mathbb{S}^{n-1}\times\mathbb{R}$$, a shrinking soliton with the potential
+
+$$f(t)=\frac{\lambda}{2}t^2,$$
+
+where $$t$$ is the coordinate of the line. It is the simplest rigid soliton that is neither compact nor flat. Each level set has two components, which light up together. The drawing is a great circle times the line.
 
 ## The Gaussian soliton {#gaussian}
 
 {% include figure-surface.html id="gaussian" %}
 
-Euclidean space with $$f=\lambda\lvert x\rvert^2/2$$, here a plane seen at an angle. The level sets are concentric spheres.
+Euclidean space, here a plane seen at an angle, with the potential
+
+$$f(x)=\frac{\lambda}{2}\lvert x\rvert^2.$$
+
+The level sets are concentric spheres.
 
 ## Colophon {#colophon}
 
