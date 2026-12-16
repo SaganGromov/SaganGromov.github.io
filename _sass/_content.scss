@@ -15,7 +15,11 @@
   padding: 1rem 1.5rem 1.1rem;
   background: var(--paper);
 
-  > strong {
+  p:last-child {
+    margin-bottom: 0;
+  }
+
+  strong {
     color: var(--heading);
   }
 }

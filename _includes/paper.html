@@ -7,7 +7,7 @@
 <li class="paper"{% if include.full %} id="{{ p.id }}"{% endif %}>
 <{{ include.h }} class="paper-title" lang="en"><a href="{{ main_url }}">{{ p.title }}</a></{{ include.h }}>
 <p class="byline">{% include authors.html paper=p %}</p>
-<p class="venue">{% if p.journal %}<cite lang="en">{{ p.journal }}</cite> {{ p.volume }} ({{ p.year }}), {{ t.number }} {{ p.number }}, {{ t.article }} {{ p.article }}{% else %}{{ t.preprint }}, {{ p.year }}{% if p.version %}, {{ p.version[lang] }}{% endif %}{% if p.submitted %}, {{ t.submitted }}{% endif %}{% endif %}</p>
+<p class="venue">{% if p.journal %}<cite lang="en">{{ p.journal }}</cite> {{ p.volume }} ({{ p.year }}), {{ t.number }} {{ p.number }}, {{ t.article }} {{ p.article }}{% else %}{{ t.preprint }}, {{ p.year }}{% if p.version %}, {{ p.version[lang] }}{% endif %}{% if p.submitted %}, {{ t.submitted }}{% if p.submitted != true %} {{ t.submitted_to }} <cite lang="en">{{ p.submitted }}</cite>{% endif %}{% endif %}{% endif %}</p>
 {% if include.summary and p.summary %}<div class="summary">{{ p.summary[lang] | markdownify }}</div>
 {% endif -%}
 {% if include.full and p.note %}<div class="note">{{ p.note[lang] | markdownify }}</div>

@@ -23,6 +23,7 @@ en:
   preprints: Preprints
   and: and
   submitted: submitted
+  submitted_to: to
   preprint: Preprint
   article: article
   number: "no."
@@ -80,6 +81,7 @@ pt:
   preprints: Preprints
   and: e
   submitted: submetido
+  submitted_to: à
   preprint: Preprint
   article: artigo
   number: "n."

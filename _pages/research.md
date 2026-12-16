@@ -3,33 +3,38 @@ ref: research
 lang: en
 permalink: /en/research/
 title: Research
-description: Matheus Horácio's proof of Cao's conjecture for Kähler–Ricci solitons in every dimension, and papers on Ricci solitons, harmonic Weyl curvature and quasi-Einstein manifolds.
+description: Matheus Horácio's proof of Huai-Dong Cao's conjecture for Kähler–Ricci solitons in every dimension, and papers on Ricci solitons, harmonic Weyl curvature and quasi-Einstein manifolds.
 math: true
 ---
 {: .jump}
-[Cao’s conjecture](#cao-conjecture) [Harmonic Weyl curvature](#harmonic-weyl) [Published](#published) [Preprints](#preprints)
+[Huai-Dong Cao’s conjecture](#cao-conjecture) [Harmonic Weyl curvature](#harmonic-weyl) [Published](#published) [Preprints](#preprints)
 
 A gradient Ricci soliton is a Riemannian manifold $$(M^n,g)$$ together with a smooth function $$f$$, called the potential, and a constant $$\lambda$$ such that
 
 $$\mathrm{Ric}+\nabla^2 f=\lambda g.$$
 
-It is shrinking if $$\lambda>0$$, steady if $$\lambda=0$$ and expanding if $$\lambda<0$$, and it gives rise to a self-similar solution of the Ricci flow. I study how curvature conditions and the level sets of $$f$$ determine the manifold. My main result is a proof of Cao’s conjecture for Kähler–Ricci solitons, in every dimension.
+It is shrinking if $$\lambda>0$$, steady if $$\lambda=0$$ and expanding if $$\lambda<0$$, and it gives rise to a self-similar solution of the Ricci flow. I study how curvature conditions and the level sets of $$f$$ determine the manifold. My main result is a proof of Huai-Dong Cao’s conjecture for Kähler–Ricci solitons, in every dimension.
 
-## Cao’s conjecture {#cao-conjecture}
+## Huai-Dong Cao’s conjecture {#cao-conjecture}
 
-The simplest solitons are products. If $$N$$ is an Einstein manifold with $$\mathrm{Ric}_N=\lambda g_N$$, then $$N\times\mathbb{R}^k$$ is a gradient Ricci soliton with potential $$\frac{\lambda}{2}\left\lvert x\right\rvert^2$$, where $$x\in\mathbb{R}^k$$. Following Petersen and Wylie, a soliton is called *rigid* if it is a quotient $$N\times_\Gamma\mathbb{R}^k$$ of such a product, where $$\Gamma$$ acts freely on $$N$$ and by orthogonal transformations on $$\mathbb{R}^k$$. Every rigid soliton has constant scalar curvature. Huai-Dong Cao conjectured that the converse holds for shrinking solitons.
+The simplest solitons are products. If $$N$$ is an Einstein manifold with $$\mathrm{Ric}_N=\lambda g_N$$, then $$N\times\mathbb{R}^k$$ is a gradient Ricci soliton with potential $$\frac{\lambda}{2}\lvert x\rvert^2$$, where $$x\in\mathbb{R}^k$$. Following Petersen and Wylie, a soliton is called *rigid* if it is a quotient $$N\times_\Gamma\mathbb{R}^k$$ of such a product, where $$\Gamma$$ acts freely on $$N$$ and by orthogonal transformations on $$\mathbb{R}^k$$. Every rigid soliton has constant scalar curvature. Huai-Dong Cao conjectured that the converse holds for shrinking solitons.
 
 {: .statement}
-**Conjecture** (H.-D. Cao)**.** *Every complete gradient shrinking Ricci soliton with constant scalar curvature is rigid.*
+**Conjecture** (Huai-Dong Cao)**.** *Every complete gradient shrinking Ricci soliton with constant scalar curvature is rigid.*
 
 On a compact manifold this is elementary, since the trace of the soliton equation forces $$f$$ to be constant. The difficulty lies in the noncompact case, where a condition on a single function has to determine the whole metric. Cheng and Zhou proved the conjecture in [dimension four](https://doi.org/10.1515/crelle-2023-0042).
 
 I proved it for Kähler–Ricci solitons, in every dimension and with no further curvature assumption. The result also holds for expanding solitons.
 
-{: .statement}
-**Theorem** ([arXiv:2609.29359](https://arxiv.org/abs/2609.29359))**.** *Every complete gradient Kähler–Ricci soliton with* $$\lambda\neq 0$$ *and constant scalar curvature is rigid. If it has complex dimension* $$m$$*, its universal cover is holomorphically isometric to* $$N^k\times\mathbb{C}^{m-k}$$*, where* $$N^k$$ *is a Kähler–Einstein manifold of complex dimension* $$k$$ *with Einstein constant* $$\lambda$$*.*
+<div class="statement" markdown="1">
+**Theorem** ([arXiv:2609.29359](https://arxiv.org/abs/2609.29359))**.** *Every complete gradient Kähler–Ricci soliton with* $$\lambda\neq 0$$ *and constant scalar curvature is rigid. If it has complex dimension* $$m$$*, its universal cover is holomorphically isometric to*
 
-The proof is short. Constant scalar curvature gives $$\mathrm{Ric}\left(\nabla f\right)=0$$, so the contraction of the Ricci form $$\rho$$ with $$\nabla f$$ vanishes. Since $$\rho$$ is closed, Cartan’s formula gives $$\mathcal{L}_{\nabla f}\rho=0$$, and, since $$\nabla f$$ is real holomorphic, we obtain
+$$N^k\times\mathbb{C}^{m-k},$$
+
+*where* $$N^k$$ *is a Kähler–Einstein manifold of complex dimension* $$k$$ *with Einstein constant* $$\lambda$$*.*
+</div>
+
+The proof is short. Constant scalar curvature gives $$\mathrm{Ric}(\nabla f)=0$$, so the contraction of the Ricci form $$\rho$$ with $$\nabla f$$ vanishes. Since $$\rho$$ is closed, Cartan’s formula gives $$\mathcal{L}_{\nabla f}\rho=0$$, and, since $$\nabla f$$ is real holomorphic, we obtain
 
 $$\mathcal{L}_{\nabla f}\mathrm{Ric}=0.$$
 

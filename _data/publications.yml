@@ -6,6 +6,7 @@
 #   status    published | preprint
 #   title     exactly as on arXiv or in the journal
 #   authors   in the printed order; "me" marks my own name
+#   submitted true, or the name of the journal; leave out if not submitted
 #   featured  1, 2, 3, 4: position on the home page (leave out otherwise)
 #   bib       fields that only BibTeX needs
 #   summary   one sentence per language; note: optional remark
@@ -83,7 +84,7 @@
     - Detang Zhou
   year: 2026
   arxiv: "2610.11935"
-  submitted: true
+  submitted: Calculus of Variations and Partial Differential Equations
   featured: 2
   bib:
     author: "Hor{\\'a}cio, Matheus and Li, Wenqi and Ou, Jianyu and Wu, Guoqiang and Zhou, Detang"
@@ -121,17 +122,16 @@
   authors: [me]
   year: 2026
   arxiv: "2609.29359"
-  submitted: true
   featured: 1
   bib:
     title: "Rigidity of nonsteady gradient K{\\\"a}hler-Ricci solitons with constant scalar curvature"
   summary:
     en: >-
-      Proves Cao’s conjecture for Kähler–Ricci solitons in every dimension: if the scalar
+      Proves Huai-Dong Cao’s conjecture for Kähler–Ricci solitons in every dimension: if the scalar
       curvature is constant, a complete shrinking soliton is rigid. The same holds for
       expanding solitons.
     pt: >-
-      Prova a conjectura de Cao para sólitons de Kähler–Ricci em todas as dimensões: se a
+      Prova a conjectura de Huai-Dong Cao para sólitons de Kähler–Ricci em todas as dimensões: se a
       curvatura escalar é constante, um sóliton completo e encolhedor é rígido. O mesmo vale
       para sólitons expansores.
   note:

@@ -3,33 +3,38 @@ ref: research
 lang: pt
 permalink: /pesquisa/
 title: Pesquisa
-description: A prova de Matheus Horácio da conjectura de Cao para sólitons de Kähler–Ricci em todas as dimensões e trabalhos sobre sólitons de Ricci, curvatura de Weyl harmônica e variedades quasi-Einstein.
+description: A prova de Matheus Horácio da conjectura de Huai-Dong Cao para sólitons de Kähler–Ricci em todas as dimensões e trabalhos sobre sólitons de Ricci, curvatura de Weyl harmônica e variedades quasi-Einstein.
 math: true
 ---
 {: .jump}
-[Conjectura de Cao](#cao-conjecture) [Curvatura de Weyl harmônica](#harmonic-weyl) [Artigos publicados](#published) [Preprints](#preprints)
+[Conjectura de Huai-Dong Cao](#cao-conjecture) [Curvatura de Weyl harmônica](#harmonic-weyl) [Artigos publicados](#published) [Preprints](#preprints)
 
 Um sóliton de Ricci gradiente é uma variedade Riemanniana $$(M^n,g)$$ munida de uma função suave $$f$$, chamada de potencial, e de uma constante $$\lambda$$ tais que
 
 $$\mathrm{Ric}+\nabla^2 f=\lambda g.$$
 
-Ele é encolhedor se $$\lambda>0$$, estacionário se $$\lambda=0$$ e expansor se $$\lambda<0$$, e dá origem a uma solução autossimilar do fluxo de Ricci. Estudo como condições de curvatura e os conjuntos de nível de $$f$$ determinam a variedade. Meu principal resultado é uma prova da conjectura de Cao para sólitons de Kähler–Ricci, em todas as dimensões.
+Ele é encolhedor se $$\lambda>0$$, estacionário se $$\lambda=0$$ e expansor se $$\lambda<0$$, e dá origem a uma solução autossimilar do fluxo de Ricci. Estudo como condições de curvatura e os conjuntos de nível de $$f$$ determinam a variedade. Meu principal resultado é uma prova da conjectura de Huai-Dong Cao para sólitons de Kähler–Ricci, em todas as dimensões.
 
-## A conjectura de Cao {#cao-conjecture}
+## A conjectura de Huai-Dong Cao {#cao-conjecture}
 
-Os sólitons mais simples são produtos. Se $$N$$ é uma variedade de Einstein com $$\mathrm{Ric}_N=\lambda g_N$$, então $$N\times\mathbb{R}^k$$ é um sóliton de Ricci gradiente com potencial $$\frac{\lambda}{2}\left\lvert x\right\rvert^2$$, em que $$x\in\mathbb{R}^k$$. Seguindo Petersen e Wylie, um sóliton é chamado de *rígido* se é um quociente $$N\times_\Gamma\mathbb{R}^k$$ de um produto desse tipo, em que $$\Gamma$$ age livremente em $$N$$ e por transformações ortogonais em $$\mathbb{R}^k$$. Todo sóliton rígido tem curvatura escalar constante. Huai-Dong Cao conjecturou que a recíproca vale para sólitons encolhedores.
+Os sólitons mais simples são produtos. Se $$N$$ é uma variedade de Einstein com $$\mathrm{Ric}_N=\lambda g_N$$, então $$N\times\mathbb{R}^k$$ é um sóliton de Ricci gradiente com potencial $$\frac{\lambda}{2}\lvert x\rvert^2$$, em que $$x\in\mathbb{R}^k$$. Seguindo Petersen e Wylie, um sóliton é chamado de *rígido* se é um quociente $$N\times_\Gamma\mathbb{R}^k$$ de um produto desse tipo, em que $$\Gamma$$ age livremente em $$N$$ e por transformações ortogonais em $$\mathbb{R}^k$$. Todo sóliton rígido tem curvatura escalar constante. Huai-Dong Cao conjecturou que a recíproca vale para sólitons encolhedores.
 
 {: .statement}
-**Conjectura** (H.-D. Cao)**.** *Todo sóliton de Ricci gradiente completo e encolhedor com curvatura escalar constante é rígido.*
+**Conjectura** (Huai-Dong Cao)**.** *Todo sóliton de Ricci gradiente completo e encolhedor com curvatura escalar constante é rígido.*
 
 Em uma variedade compacta, isso é elementar, pois o traço da equação do sóliton obriga $$f$$ a ser constante. A dificuldade está no caso não compacto, em que uma condição sobre uma única função precisa determinar toda a métrica. Cheng e Zhou provaram a conjectura em [dimensão quatro](https://doi.org/10.1515/crelle-2023-0042).
 
 Eu a provei para sólitons de Kähler–Ricci, em todas as dimensões e sem nenhuma outra hipótese de curvatura. O resultado também vale para sólitons expansores.
 
-{: .statement}
-**Teorema** ([arXiv:2609.29359](https://arxiv.org/abs/2609.29359))**.** *Todo sóliton de Kähler–Ricci gradiente completo com* $$\lambda\neq 0$$ *e curvatura escalar constante é rígido. Se sua dimensão complexa é* $$m$$*, seu recobrimento universal é holomorficamente isométrico a* $$N^k\times\mathbb{C}^{m-k}$$*, em que* $$N^k$$ *é uma variedade de Kähler–Einstein de dimensão complexa* $$k$$ *com constante de Einstein* $$\lambda$$*.*
+<div class="statement" markdown="1">
+**Teorema** ([arXiv:2609.29359](https://arxiv.org/abs/2609.29359))**.** *Todo sóliton de Kähler–Ricci gradiente completo com* $$\lambda\neq 0$$ *e curvatura escalar constante é rígido. Se sua dimensão complexa é* $$m$$*, seu recobrimento universal é holomorficamente isométrico a*
 
-A prova é curta. A curvatura escalar constante fornece $$\mathrm{Ric}\left(\nabla f\right)=0$$, de modo que a contração da forma de Ricci $$\rho$$ com $$\nabla f$$ se anula. Como $$\rho$$ é fechada, a fórmula de Cartan fornece $$\mathcal{L}_{\nabla f}\rho=0$$ e, como $$\nabla f$$ é um campo holomorfo real, obtemos
+$$N^k\times\mathbb{C}^{m-k},$$
+
+*em que* $$N^k$$ *é uma variedade de Kähler–Einstein de dimensão complexa* $$k$$ *com constante de Einstein* $$\lambda$$*.*
+</div>
+
+A prova é curta. A curvatura escalar constante fornece $$\mathrm{Ric}(\nabla f)=0$$, de modo que a contração da forma de Ricci $$\rho$$ com $$\nabla f$$ se anula. Como $$\rho$$ é fechada, a fórmula de Cartan fornece $$\mathcal{L}_{\nabla f}\rho=0$$ e, como $$\nabla f$$ é um campo holomorfo real, obtemos
 
 $$\mathcal{L}_{\nabla f}\mathrm{Ric}=0.$$
 
