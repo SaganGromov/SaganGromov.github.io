@@ -7,7 +7,7 @@
 #   title     exactly as on arXiv or in the journal
 #   authors   in the printed order; "me" marks my own name
 #   submitted true, or the name of the journal; leave out if not submitted
-#   featured  1, 2, 3, 4: position on the home page (leave out otherwise)
+#   featured  1, 2, 3, ...: position on the home page (leave out otherwise)
 #   bib       fields that only BibTeX needs
 #   summary   one sentence per language; note: optional remark
 
@@ -144,7 +144,8 @@
   authors: [me]
   year: 2026
   arxiv: "2609.09759"
-  submitted: true
+  featured: 5
+  submitted: manuscripta mathematica
   bib:
     author: "Hor{\\'a}cio, M. A. R. M."
   summary:
