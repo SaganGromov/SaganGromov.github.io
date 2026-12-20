@@ -20,7 +20,8 @@ layout: default
 <li><a href="mailto:{{ me.email }}">{{ me.email }}</a></li>
 <li>{{ t.cv_long }}: <a href="{{ me.cv.en | relative_url }}" hreflang="en">English</a>, <a href="{{ me.cv.pt | relative_url }}" hreflang="pt-BR">Português</a></li>
 <li><a href="https://orcid.org/{{ me.orcid }}">ORCID</a></li>
-</ul>
+{% if me.lattes %}<li><a href="{{ me.lattes }}" aria-label="{{ t.lattes_name }}">Lattes</a></li>
+{% endif %}</ul>
 </div>
 </div>
 <div class="wrap home-sections">

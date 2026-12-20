@@ -20,6 +20,7 @@ en:
   cv: CV
   cv_long: CV
   cv_hint: Curriculum vitae in English (PDF)
+  lattes_name: Lattes CV of Matheus Horácio
   email: Email
   published: Published
   preprints: Preprints
@@ -78,6 +79,7 @@ pt:
   cv: CV
   cv_long: Currículo
   cv_hint: Curriculum vitae em português (PDF)
+  lattes_name: Currículo Lattes de Matheus Horácio
   email: E-mail
   published: Artigos publicados
   preprints: Preprints
