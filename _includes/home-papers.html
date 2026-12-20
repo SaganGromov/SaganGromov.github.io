@@ -2,10 +2,11 @@
 {%- assign n_published = site.data.publications | where: "status", "published" | size -%}
 {%- assign n_preprints = site.data.publications | where: "status", "preprint" | size -%}
 {%- assign nav = site.data.nav | where: "ref", "research" | first -%}
+{%- assign research_url = nav[lang].url | relative_url -%}
 <section aria-labelledby="research">
 <h2 id="research">{{ t.selected_papers }}</h2>
 <ul class="papers">
-{% for item in featured %}{% include paper.html paper=item h="h3" summary=true %}
+{% for item in featured %}{% include paper.html paper=item h="h3" summary=true base=research_url %}
 {% endfor %}</ul>
 <p class="more"><a href="{{ nav[lang].url | append: '#published' | relative_url }}">{{ t.all_papers }}</a> <span class="count">({{ t.all_papers_count | replace: "%p", n_published | replace: "%q", n_preprints }})</span></p>
 </section>

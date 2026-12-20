@@ -58,8 +58,8 @@ lets the language switch stay on the same entry.
 right `lang`, and its own `permalink`. The switch and the hreflang tags follow.
 Set `math: true` if it has formulas, written `$$...$$` both inline and displayed.
 
-**Update the affiliation.** Edit `_data/profile.yml`, then the first sentence and
-the `description` of `_pages/home.md` and `_pages/pt/home.md`.
+**Update the affiliation.** Edit `_data/profile.yml`, then the `description` of
+`_pages/home.md` and `_pages/pt/home.md`.
 
 **Redraw the banner.** Edit `scripts/make_surfaces.py` and run it; it writes
 `_includes/surfaces/*.svg`. It needs only Python, and the site build does not run it.

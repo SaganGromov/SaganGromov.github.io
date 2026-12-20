@@ -1,16 +1,18 @@
 {%- comment -%}
   One entry of a paper list. Parameters: paper; h, the heading level of the
-  title; summary (true to print it); full (true for BibTeX, anchor and notes).
+  title; summary (true to print it); full (true for BibTeX and anchor);
+  base, the page that holds the anchors, when the list is elsewhere (the home page).
+  A preprint says only "Preprint, year" until it is accepted.
 {%- endcomment -%}
 {%- assign p = include.paper -%}
 {%- if p.doi %}{% capture main_url %}https://doi.org/{{ p.doi }}{% endcapture %}{% else %}{% capture main_url %}https://arxiv.org/abs/{{ p.arxiv }}{% endcapture %}{% endif -%}
 <li class="paper"{% if include.full %} id="{{ p.id }}"{% endif %}>
 <{{ include.h }} class="paper-title" lang="en"><a href="{{ main_url }}">{{ p.title }}</a></{{ include.h }}>
 <p class="byline">{% include authors.html paper=p %}</p>
-<p class="venue">{% if p.journal %}<cite lang="en">{{ p.journal }}</cite> {{ p.volume }} ({{ p.year }}), {{ t.number }} {{ p.number }}, {{ t.article }} {{ p.article }}{% else %}{{ t.preprint }}, {{ p.year }}{% if p.version %}, {{ p.version[lang] }}{% endif %}{% if p.submitted %}, {{ t.submitted }}{% if p.submitted != true %} {{ t.submitted_to }} <cite lang="en">{{ p.submitted }}</cite>{% endif %}{% endif %}{% endif %}</p>
+<p class="venue">{% if p.journal %}<cite lang="en">{{ p.journal }}</cite> {{ p.volume }} ({{ p.year }}), {{ t.number }} {{ p.number }}, {{ t.article }} {{ p.article }}{% else %}{{ t.preprint }}, {{ p.year }}{% if p.version %}, {{ p.version[lang] }}{% endif %}{% endif %}</p>
 {% if include.summary and p.summary %}<div class="summary">{{ p.summary[lang] | markdownify }}</div>
 {% endif -%}
-{% if include.full and p.note %}<div class="note">{{ p.note[lang] | markdownify }}</div>
+{% if p.note and include.full or include.base %}{% assign note = p.note[lang] %}{% if include.base %}{% capture anchor %}]({{ include.base }}#{% endcapture %}{% assign note = note | replace: "](#", anchor %}{% endif %}<div class="note">{{ note | markdownify }}</div>
 {% endif -%}
 <div class="links">
 {% if p.doi %}<a href="https://doi.org/{{ p.doi }}" aria-label="{{ t.journal }}: {{ p.title }}">{{ t.journal }}</a>

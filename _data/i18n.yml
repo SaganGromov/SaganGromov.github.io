@@ -22,8 +22,6 @@ en:
   published: Published
   preprints: Preprints
   and: and
-  submitted: submitted
-  submitted_to: to
   preprint: Preprint
   article: article
   number: "no."
@@ -80,8 +78,6 @@ pt:
   published: Artigos publicados
   preprints: Preprints
   and: e
-  submitted: submetido
-  submitted_to: à
   preprint: Preprint
   article: artigo
   number: "n."

@@ -6,10 +6,11 @@
 #   status    published | preprint
 #   title     exactly as on arXiv or in the journal
 #   authors   in the printed order; "me" marks my own name
-#   submitted true, or the name of the journal; leave out if not submitted
 #   featured  1, 2, 3, ...: position on the home page (leave out otherwise)
 #   bib       fields that only BibTeX needs
-#   summary   one sentence per language; note: optional remark
+#   summary   one sentence per language; note: optional remark, also shown on the
+#             home page if the paper is featured
+#   Preprints show only "Preprint, year", submitted or not; add `journal` once accepted.
 
 - id: almost-solitons-harmonic-weyl
   status: published
@@ -25,7 +26,7 @@
   article: 256
   doi: 10.1007/s12220-026-02507-9
   arxiv: "2510.13057"
-  featured: 4
+  featured: 3
   bib:
     author: "Borges, V. and Hor{\\'a}cio, M. A. R. M. and dos Santos, J. P."
   summary:
@@ -44,7 +45,6 @@
   authors: [me]
   year: 2026
   arxiv: "2611.16314"
-  submitted: true
   summary:
     en: >-
       A nontrivial compact *m*-quasi-Einstein manifold with boundary, *m* > 1 and constant
@@ -61,17 +61,18 @@
   authors: [me]
   year: 2026
   arxiv: "2611.02740"
-  submitted: true
-  featured: 3
+  featured: 2
   summary:
     en: >-
       The focal set of a complete gradient shrinking Ricci soliton with constant scalar
       curvature, where the potential attains its minimum, is totally geodesic whenever it has
-      dimension two or three.
+      dimension two or three. The paper also gives another proof that such a soliton is
+      rigid in dimension five, a result first obtained by Li, Ou, Qu and Wu.
     pt: >-
       O conjunto focal de um sóliton de Ricci gradiente completo e encolhedor com curvatura
       escalar constante, onde o potencial atinge seu mínimo, é totalmente geodésico sempre que
-      tem dimensão dois ou três.
+      tem dimensão dois ou três. O artigo também dá outra prova de que um tal sóliton é
+      rígido em dimensão cinco, resultado obtido primeiro por Li, Ou, Qu e Wu.
 
 - id: kahler-ricci-solitons-joint
   status: preprint
@@ -84,8 +85,6 @@
     - Detang Zhou
   year: 2026
   arxiv: "2610.11935"
-  submitted: Calculus of Variations and Partial Differential Equations
-  featured: 2
   bib:
     author: "Hor{\\'a}cio, Matheus and Li, Wenqi and Ou, Jianyu and Wu, Guoqiang and Zhou, Detang"
     title: "Rigidity of K{\\\"a}hler-Ricci Solitons with Constant Scalar Curvature"
@@ -105,7 +104,6 @@
   authors: [me]
   year: 2026
   arxiv: "2610.11209"
-  submitted: true
   summary:
     en: >-
       If the level hypersurfaces of the potential have parallel second fundamental form, the
@@ -135,8 +133,8 @@
       curvatura escalar é constante, um sóliton completo e encolhedor é rígido. O mesmo vale
       para sólitons expansores.
   note:
-    en: The rigidity criterion is strengthened in the [joint paper](#kahler-ricci-solitons-joint).
-    pt: O critério de rigidez é fortalecido no [artigo em colaboração](#kahler-ricci-solitons-joint).
+    en: The rigidity criterion is strengthened in [joint work](#kahler-ricci-solitons-joint) with Wenqi Li, Jianyu Ou, Guoqiang Wu and Detang Zhou.
+    pt: O critério de rigidez é fortalecido no [artigo em colaboração](#kahler-ricci-solitons-joint) com Wenqi Li, Jianyu Ou, Guoqiang Wu e Detang Zhou.
 
 - id: warped-products-harmonic-weyl
   status: preprint
@@ -144,8 +142,6 @@
   authors: [me]
   year: 2026
   arxiv: "2609.09759"
-  featured: 5
-  submitted: manuscripta mathematica
   bib:
     author: "Hor{\\'a}cio, M. A. R. M."
   summary:
@@ -168,7 +164,6 @@
   version:
     en: revised October 2026 (v2)
     pt: revisado em outubro de 2026 (v2)
-  submitted: true
   bib:
     author: "Borges, Valter and Hor{\\'a}cio, Matheus Andrade Ribeiro de Moura and dos Santos, Jo{\\~a}o Paulo"
   summary:

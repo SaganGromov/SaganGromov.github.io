@@ -1,5 +1,5 @@
-# Who I am. Update the affiliation here and, if the sentence changes, in
-# _pages/home.md and _pages/pt/home.md.
+# Who I am. The role and affiliation print under the name on the home page; the
+# `description` of _pages/home.md and _pages/pt/home.md repeats them.
 name: Matheus Horácio
 email: matheus.andrade5488@gmail.com
 role:

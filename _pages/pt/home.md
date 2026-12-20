@@ -7,6 +7,6 @@ title: Matheus Horácio
 description: Doutorando em Matemática na Universidade de Brasília. Trabalho com geometria diferencial e análise geométrica, principalmente com sólitons de Ricci gradiente.
 legacy_anchors: [textos-expositivos, dissertao-e-qualificao, seminrios-e-minicursos, disciplinas]
 ---
-Sou doutorando em Matemática na Universidade de Brasília. Trabalho com geometria diferencial e análise geométrica, principalmente com sólitons de Ricci gradiente. Interessa-me, em particular, entender como as condições de curvatura e a geometria dos conjuntos de nível restringem a estrutura global de uma variedade.
+Trabalho com geometria diferencial e análise geométrica, com interesse particular em sólitons de Ricci gradiente. Minha pesquisa investiga como condições de curvatura e a geometria dos conjuntos de nível restringem a estrutura global de variedades Riemannianas.
 
-Meu principal resultado é uma prova da [conjectura de Huai-Dong Cao]({{ '/pesquisa/#cao-conjecture' | relative_url }}) para sólitons de Kähler–Ricci em todas as dimensões: se a curvatura escalar é constante, um sóliton completo e encolhedor é um quociente do produto de uma variedade de Einstein por um espaço Euclidiano.
+Meu principal resultado estabelece a [conjectura de rigidez de Huai-Dong Cao]({{ '/pesquisa/#cao-conjecture' | relative_url }}) para sólitons de Kähler–Ricci gradiente em dimensão arbitrária. Também estudo variedades com tensor de Weyl harmônico e a rigidez de variedades quasi-Einstein com bordo.
