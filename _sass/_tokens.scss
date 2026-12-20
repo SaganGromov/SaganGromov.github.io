@@ -1,4 +1,4 @@
-// A dark palette, the default, and the palette of the thesis (light).
+// The palette of the thesis (light) and a dark one.
 // The banner keeps its colors in both themes.
 :root {
   --ink: #121b30;
@@ -40,11 +40,18 @@
   --paper: #141d33;
 }
 
-// The site is dark unless the reader asks for the light theme.
+// The site follows the system, light when it says nothing; the theme button
+// overrides it (data-theme, kept in localStorage).
 :root {
-  @include dark;
+  @include light;
 }
 
-:root[data-theme="light"] {
-  @include light;
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    @include dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  @include dark;
 }
