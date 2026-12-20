@@ -3,27 +3,40 @@
   const root = document.documentElement;
   document.querySelectorAll(".needs-js").forEach((el) => (el.hidden = false));
 
-  // Theme: dark unless the reader chose light. The choice is applied in <head>.
+  // Theme: the system's, light when it has none, unless the reader chose the
+  // other one. The choice is applied in <head>; choosing the system's theme
+  // forgets it, so the site follows the system again.
   const toggle = document.querySelector("[data-theme-toggle]");
   if (toggle) {
-    const mode = () => (root.dataset.theme === "light" ? "light" : "dark");
+    const dark = matchMedia("(prefers-color-scheme: dark)");
+    const system = () => (dark.matches ? "dark" : "light");
+    const mode = () => root.dataset.theme || system();
     const showMode = () => {
       const text = `${toggle.dataset.label}: ${toggle.dataset[mode()]}`;
       toggle.setAttribute("aria-label", text);
       toggle.title = text;
     };
     showMode();
+    dark.addEventListener?.("change", showMode);
     toggle.addEventListener("click", () => {
-      if (mode() === "dark") root.dataset.theme = "light";
-      else delete root.dataset.theme;
+      const next = mode() === "dark" ? "light" : "dark";
       try {
-        localStorage.setItem("theme", mode());
+        if (next === system()) localStorage.removeItem("theme");
+        else localStorage.setItem("theme", next);
       } catch {
         // Private browsing: the choice lasts for this page only.
       }
+      if (next === system()) delete root.dataset.theme;
+      else root.dataset.theme = next;
       showMode();
     });
   }
+
+  // The banner keeps one surface for the whole visit; its link goes to that
+  // surface on the figures page.
+  document.querySelectorAll(".band-link").forEach((a) => {
+    if (root.dataset.surface) a.hash = root.dataset.surface;
+  });
 
   // Language switch: section and entry ids are the same in both languages, so
   // keep the fragment; an old fragment resolves to the section around it.

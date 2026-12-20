@@ -14,18 +14,18 @@
 <meta property="og:url" content="https://sagangromov.github.io/en/colophon/">
 <meta property="og:locale" content="en">
 <meta property="og:description" content="The surfaces on this site are drawn from gradient Ricci solitons; the level set that lights up belongs to the potential.">
-<meta name="color-scheme" content="dark light">
-<script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
-<script>(function(){var l,k,s=["cigar","ivey","bryant","koiso-cao","fik","sphere","cylinder","gaussian"];try{l=sessionStorage.getItem("surface")}catch(e){}s=s.filter(function(x){return x!==l});k=s[Math.floor(Math.random()*s.length)];document.documentElement.dataset.surface=k;try{sessionStorage.setItem("surface",k)}catch(e){}})()</script>
+<meta name="color-scheme" content="light dark">
+<script>try{var m=localStorage.getItem("theme");if(m==="light"||m==="dark")document.documentElement.dataset.theme=m}catch(e){}</script>
+<script>(function(){var k,s=["cigar","ivey","bryant","koiso-cao","fik","sphere","cylinder","gaussian"];try{k=sessionStorage.getItem("surface")}catch(e){}if(s.indexOf(k)<0){k=s[Math.floor(Math.random()*s.length)];try{sessionStorage.setItem("surface",k)}catch(e){}}document.documentElement.dataset.surface=k})()</script>
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/lmroman10-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/lmroman12-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/blackboard.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/main.css?v=1797446157">
+<link rel="stylesheet" href="/assets/css/main.css?v=1797785663">
 <link rel="stylesheet" href="/assets/vendor/katex/katex.min.css">
 <script defer src="/assets/vendor/katex/katex.min.js"></script>
 <script defer src="/assets/vendor/katex/auto-render.min.js"></script>
-<script defer src="/assets/js/site.js?v=1797446157"></script>
+<script defer src="/assets/js/site.js?v=1797785663"></script>
 </head>
 <body class="page-page">
 <a class="skip" href="#content">Skip to content</a>
@@ -43,7 +43,7 @@
 </nav>
 <ul class="utilities" aria-label="Utilities">
 <li><a href="/assets/pdf/en/CV_Matheus_Horacio.pdf" title="Curriculum vitae in English (PDF)">CV</a></li>
-<li><a class="lang-switch" href="/sobre-a-figura/" hreflang="pt-BR" lang="pt-BR" title="Esta página em português">Português</a></li>
+<li class="lang"><span aria-hidden="true">EN /&nbsp;</span><a class="lang-switch" href="/sobre-a-figura/" hreflang="pt-BR" lang="pt-BR" title="Esta página em português">PT<span class="visually-hidden"> (Português)</span></a></li>
 <li class="needs-js" hidden><button type="button" class="icon" data-search-open aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" aria-label="Search" title="Search (Ctrl K)"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m12.7 12.7 4.8 4.8"/></svg></button></li>
 <li class="needs-js" hidden><button type="button" class="icon" data-theme-toggle data-label="Theme" data-light="light" data-dark="dark"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path class="half" d="M10 3a7 7 0 0 1 0 14Z"/></svg></button></li>
 </ul>
@@ -53,7 +53,7 @@
 
 <header class="page-title"><div class="wrap"><h1>About the figures</h1></div></header>
 <div class="wrap page-body">
-<p>Each time a page opens, the surface at the top is drawn at random from eight examples. All but one are gradient Ricci solitons, that is, Riemannian manifolds with a function \(f\) and a constant \(\lambda\) such that</p>
+<p>On the first page of a visit, the surface at the top is drawn at random from eight examples, and it stays for the rest of the visit. All but one are gradient Ricci solitons, that is, Riemannian manifolds with a function \(f\) and a constant \(\lambda\) such that</p>
 
 \[\mathrm{Ric}+\nabla^2 f=\lambda g.\]
 

@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lembretes · Matheus Horácio</title>
 <meta name="robots" content="noindex">
-<meta name="color-scheme" content="dark light">
-<script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
-<script>(function(){var l,k,s=["cigar","ivey","bryant","koiso-cao","fik","sphere","cylinder","gaussian"];try{l=sessionStorage.getItem("surface")}catch(e){}s=s.filter(function(x){return x!==l});k=s[Math.floor(Math.random()*s.length)];document.documentElement.dataset.surface=k;try{sessionStorage.setItem("surface",k)}catch(e){}})()</script>
+<meta name="color-scheme" content="light dark">
+<script>try{var m=localStorage.getItem("theme");if(m==="light"||m==="dark")document.documentElement.dataset.theme=m}catch(e){}</script>
+<script>(function(){var k,s=["cigar","ivey","bryant","koiso-cao","fik","sphere","cylinder","gaussian"];try{k=sessionStorage.getItem("surface")}catch(e){}if(s.indexOf(k)<0){k=s[Math.floor(Math.random()*s.length)];try{sessionStorage.setItem("surface",k)}catch(e){}}document.documentElement.dataset.surface=k})()</script>
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/lmroman10-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/lmroman12-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/blackboard.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/main.css?v=1797446157">
-<script defer src="/assets/js/site.js?v=1797446157"></script>
+<link rel="stylesheet" href="/assets/css/main.css?v=1797785663">
+<script defer src="/assets/js/site.js?v=1797785663"></script>
 </head>
 <body class="page-page">
 <a class="skip" href="#content">Ir para o conteúdo</a>
@@ -31,7 +31,7 @@
 </nav>
 <ul class="utilities" aria-label="Utilidades do site">
 <li><a href="/assets/pdf/CV_Matheus_Horacio.pdf" title="Curriculum vitae em português (PDF)">CV</a></li>
-<li><a class="lang-switch" href="/404.html" hreflang="en" lang="en" title="This page in English">English</a></li>
+<li class="lang"><span aria-hidden="true">PT /&nbsp;</span><a class="lang-switch" href="/404.html" hreflang="en" lang="en" title="This page in English">EN<span class="visually-hidden"> (English)</span></a></li>
 <li class="needs-js" hidden><button type="button" class="icon" data-search-open aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" aria-label="Buscar" title="Buscar (Ctrl K)"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m12.7 12.7 4.8 4.8"/></svg></button></li>
 <li class="needs-js" hidden><button type="button" class="icon" data-theme-toggle data-label="Tema" data-light="claro" data-dark="escuro"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path class="half" d="M10 3a7 7 0 0 1 0 14Z"/></svg></button></li>
 </ul>

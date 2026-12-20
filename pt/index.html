@@ -14,15 +14,15 @@
 <meta property="og:url" content="https://sagangromov.github.io/pt/">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:description" content="Doutorando em Matemática na Universidade de Brasília. Trabalho com geometria diferencial e análise geométrica, principalmente com sólitons de Ricci gradiente.">
-<meta name="color-scheme" content="dark light">
-<script>try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
-<script>(function(){var l,k,s=["cigar","ivey","bryant","koiso-cao","fik","sphere","cylinder","gaussian"];try{l=sessionStorage.getItem("surface")}catch(e){}s=s.filter(function(x){return x!==l});k=s[Math.floor(Math.random()*s.length)];document.documentElement.dataset.surface=k;try{sessionStorage.setItem("surface",k)}catch(e){}})()</script>
+<meta name="color-scheme" content="light dark">
+<script>try{var m=localStorage.getItem("theme");if(m==="light"||m==="dark")document.documentElement.dataset.theme=m}catch(e){}</script>
+<script>(function(){var k,s=["cigar","ivey","bryant","koiso-cao","fik","sphere","cylinder","gaussian"];try{k=sessionStorage.getItem("surface")}catch(e){}if(s.indexOf(k)<0){k=s[Math.floor(Math.random()*s.length)];try{sessionStorage.setItem("surface",k)}catch(e){}}document.documentElement.dataset.surface=k})()</script>
 <link rel="icon" href="/assets/img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/lmroman10-regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/lmroman12-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/blackboard.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/main.css?v=1797446157">
-<script defer src="/assets/js/site.js?v=1797446157"></script>
+<link rel="stylesheet" href="/assets/css/main.css?v=1797785663">
+<script defer src="/assets/js/site.js?v=1797785663"></script>
 </head>
 <body class="home-page">
 <a class="skip" href="#content">Ir para o conteúdo</a>
@@ -40,14 +40,15 @@
 </nav>
 <ul class="utilities" aria-label="Utilidades do site">
 <li><a href="/assets/pdf/CV_Matheus_Horacio.pdf" title="Curriculum vitae em português (PDF)">CV</a></li>
-<li><a class="lang-switch" href="/" hreflang="en" lang="en" title="This page in English">English</a></li>
+<li class="lang"><span aria-hidden="true">PT /&nbsp;</span><a class="lang-switch" href="/" hreflang="en" lang="en" title="This page in English">EN<span class="visually-hidden"> (English)</span></a></li>
 <li class="needs-js" hidden><button type="button" class="icon" data-search-open aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" aria-label="Buscar" title="Buscar (Ctrl K)"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m12.7 12.7 4.8 4.8"/></svg></button></li>
 <li class="needs-js" hidden><button type="button" class="icon" data-theme-toggle data-label="Tema" data-light="claro" data-dark="escuro"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path class="half" d="M10 3a7 7 0 0 1 0 14Z"/></svg></button></li>
 </ul>
 </div>
 </header>
 <main id="content" tabindex="-1">
-<div class="band frieze" aria-hidden="true"><div class="wrap"><svg class="surface surface-cigar is-open" viewBox="-10 -175 2400 335" fill="none" stroke="none" aria-hidden="true" focusable="false">
+<div class="band frieze"><div class="wrap"><a class="band-link" href="/sobre-a-figura/#cigar" title="Sobre as figuras" aria-label="Sobre as figuras">
+<svg class="surface surface-cigar is-open" viewBox="-10 -175 2400 335" fill="none" stroke="none" aria-hidden="true" focusable="false">
 <defs><linearGradient id="banner-cigar" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="2400" y2="0"><stop offset="0.0000" stop-color="currentColor" stop-opacity="1.000"/><stop offset="0.1867" stop-color="currentColor" stop-opacity="1.000"/><stop offset="0.1957" stop-color="currentColor" stop-opacity="0.942"/><stop offset="0.2140" stop-color="currentColor" stop-opacity="0.874"/><stop offset="0.2389" stop-color="currentColor" stop-opacity="0.801"/><stop offset="0.2694" stop-color="currentColor" stop-opacity="0.725"/><stop offset="0.3049" stop-color="currentColor" stop-opacity="0.647"/><stop offset="0.3450" stop-color="currentColor" stop-opacity="0.568"/><stop offset="0.3893" stop-color="currentColor" stop-opacity="0.486"/><stop offset="0.4376" stop-color="currentColor" stop-opacity="0.403"/><stop offset="0.4896" stop-color="currentColor" stop-opacity="0.319"/><stop offset="0.5452" stop-color="currentColor" stop-opacity="0.234"/><stop offset="0.6043" stop-color="currentColor" stop-opacity="0.147"/><stop offset="0.6667" stop-color="currentColor" stop-opacity="0.060"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></linearGradient></defs>
 <g class="s-rear" stroke="url(#banner-cigar)" stroke-opacity=".13"><path d="M0 0C0.7 -4.33 1.91 -8.66 3.6 -12.89C5.29 -17.13 7.46 -21.27 10.03 -25.23C13.47 -30.51 17.63 -35.48 22.32 -40.02C27 -44.56 32.21 -48.68 37.75 -52.34C43.29 -56 49.15 -59.22 55.2 -62.03C62.75 -65.55 70.59 -68.43 78.52 -70.82C86.46 -73.21 94.49 -75.11 102.56 -76.67C112.23 -78.55 121.94 -79.93 131.64 -81.01C144.58 -82.45 157.49 -83.37 170.38 -84.04C186.49 -84.88 202.56 -85.34 218.6 -85.65C241.07 -86.09 263.5 -86.26 285.91 -86.37C324.34 -86.56 362.75 -86.56 401.15 -86.58C465.15 -86.61 529.15 -86.6 593.15 -86.6H2400"/><path d="M0 0C1.21 -2.5 2.94 -5 5.13 -7.44C7.32 -9.89 9.97 -12.28 13.02 -14.57C17.08 -17.62 21.83 -20.48 27.05 -23.11C32.28 -25.73 37.97 -28.1 43.94 -30.22C49.92 -32.33 56.16 -34.19 62.54 -35.81C70.51 -37.84 78.68 -39.51 86.9 -40.89C95.12 -42.27 103.38 -43.37 111.63 -44.27C121.53 -45.35 131.4 -46.15 141.23 -46.77C154.34 -47.6 167.36 -48.13 180.33 -48.52C196.53 -49.01 212.66 -49.27 228.74 -49.45C251.26 -49.71 273.71 -49.8 296.14 -49.86C334.59 -49.97 372.99 -49.98 411.4 -49.99C475.4 -50 539.4 -50 603.4 -50H2400"/><path d="M0 0C1.4 0 3.31 0 5.69 0C8.06 0 10.9 0 14.11 0C18.4 0 23.36 0 28.79 0C34.21 0 40.08 0 46.21 0C52.34 0 58.73 0 65.23 0C73.35 0 81.65 0 89.97 0C98.29 0 106.64 0 114.95 0C124.93 0 134.87 0 144.74 0C157.91 0 170.97 0 183.97 0C200.21 0 216.35 0 232.45 0C254.99 0 277.44 0 299.88 0C338.34 0 376.74 0 415.15 0C479.15 0 543.15 0 607.15 0H2400"/><path d="M0 0C1.21 2.5 2.94 5 5.13 7.44C7.32 9.89 9.97 12.28 13.02 14.57C17.08 17.62 21.83 20.48 27.05 23.11C32.28 25.73 37.97 28.1 43.94 30.22C49.92 32.33 56.16 34.19 62.54 35.81C70.51 37.84 78.68 39.51 86.9 40.89C95.12 42.27 103.38 43.37 111.63 44.27C121.53 45.35 131.4 46.15 141.23 46.77C154.34 47.6 167.36 48.13 180.33 48.52C196.53 49.01 212.66 49.27 228.74 49.45C251.26 49.71 273.71 49.8 296.14 49.86C334.59 49.97 372.99 49.98 411.4 49.99C475.4 50 539.4 50 603.4 50H2400"/><path d="M0 0C0.7 4.33 1.91 8.66 3.6 12.89C5.29 17.13 7.46 21.27 10.03 25.23C13.47 30.51 17.63 35.48 22.32 40.02C27 44.56 32.21 48.68 37.75 52.34C43.29 56 49.15 59.22 55.2 62.03C62.75 65.55 70.59 68.43 78.52 70.82C86.46 73.21 94.49 75.11 102.56 76.67C112.23 78.55 121.94 79.93 131.64 81.01C144.58 82.45 157.49 83.37 170.38 84.04C186.49 84.88 202.56 85.34 218.6 85.65C241.07 86.09 263.5 86.26 285.91 86.37C324.34 86.56 362.75 86.56 401.15 86.58C465.15 86.61 529.15 86.6 593.15 86.6H2400"/></g>
 <g stroke="currentColor"><path class="s-back is-marked" stroke-opacity=".4" d="M93.76 -89.34A25.01 89.34 0 0 1 93.76 89.34"/><path class="s-back" stroke-opacity="0.183" d="M174.32 -97.94A27.42 97.94 0 0 1 174.32 97.94"/><path class="s-back" stroke-opacity="0.139" d="M251.9 -99.59A27.88 99.59 0 0 1 251.9 99.59"/><path class="s-back" stroke-opacity="0.108" d="M328.85 -99.92A27.98 99.92 0 0 1 328.85 99.92"/><path class="s-back" stroke-opacity="0.085" d="M405.69 -99.98A28 99.98 0 0 1 405.69 99.98"/><path class="s-back" stroke-opacity="0.069" d="M482.49 -100A28 100 0 0 1 482.49 100"/><path class="s-back" stroke-opacity="0.057" d="M559.29 -100A28 100 0 0 1 559.29 100"/><path class="s-back" stroke-opacity="0.049" d="M636.09 -100A28 100 0 0 1 636.09 100"/><path class="s-back" stroke-opacity="0.043" d="M712.89 -100A28 100 0 0 1 712.89 100"/><path class="s-back" stroke-opacity="0.039" d="M789.69 -100A28 100 0 0 1 789.69 100"/></g>
@@ -114,6 +115,8 @@
 <g stroke="currentColor"><path class="s-front is-marked" stroke-opacity=".95" d="M-72.36 0A72.36 36.18 0 0 0 72.36 0"/><path class="s-front" stroke-opacity="0.429" d="M-102.34 0A102.34 51.17 0 0 0 102.34 0"/><path class="s-front" stroke-opacity="0.348" d="M-125.34 0A125.34 62.67 0 0 0 125.34 0"/><path class="s-front" stroke-opacity="0.287" d="M-144.73 0A144.73 72.36 0 0 0 144.73 0"/><path class="s-front" stroke-opacity="0.238" d="M-161.81 0A161.81 80.9 0 0 0 161.81 0"/><path class="s-front" stroke-opacity="0.195" d="M-177.25 0A177.25 88.63 0 0 0 177.25 0"/><path class="s-front" stroke-opacity="0.157" d="M-191.45 0A191.45 95.73 0 0 0 191.45 0"/><path class="s-front" stroke-opacity="0.123" d="M-204.67 0A204.67 102.34 0 0 0 204.67 0"/><path class="s-front" stroke-opacity="0.092" d="M-217.09 0A217.09 108.54 0 0 0 217.09 0"/><path class="s-front" stroke-opacity="0.064" d="M-228.83 0A228.83 114.42 0 0 0 228.83 0"/></g>
 
 </svg>
+
+</a>
 </div></div>
 <div class="wrap profile">
 <header>
@@ -126,9 +129,9 @@
 <img src="/assets/img/portrait/matheus-horacio-440.jpg" width="440" height="550" alt="Retrato de Matheus Horácio">
 </picture>
 <div class="bio">
-<p>Sou doutorando em Matemática na Universidade de Brasília. Trabalho com geometria diferencial e análise geométrica, principalmente com sólitons de Ricci gradiente. Interessa-me, em particular, entender como as condições de curvatura e a geometria dos conjuntos de nível restringem a estrutura global de uma variedade.</p>
+<p>Trabalho com geometria diferencial e análise geométrica, com interesse particular em sólitons de Ricci gradiente. Minha pesquisa investiga como condições de curvatura e a geometria dos conjuntos de nível restringem a estrutura global de variedades Riemannianas.</p>
 
-<p>Meu principal resultado é uma prova da <a href="/pesquisa/#cao-conjecture">conjectura de Huai-Dong Cao</a> para sólitons de Kähler–Ricci em todas as dimensões: se a curvatura escalar é constante, um sóliton completo e encolhedor é um quociente do produto de uma variedade de Einstein por um espaço Euclidiano.</p>
+<p>Meu principal resultado estabelece a <a href="/pesquisa/#cao-conjecture">conjectura de rigidez de Huai-Dong Cao</a> para sólitons de Kähler–Ricci gradiente em dimensão arbitrária. Também estudo variedades com tensor de Weyl harmônico e a rigidez de variedades quasi-Einstein com bordo.</p>
 
 <ul class="contact">
 <li><a href="mailto:matheus.andrade5488@gmail.com">matheus.andrade5488@gmail.com</a></li>
@@ -147,6 +150,8 @@
 <p class="venue">Preprint, 2026</p>
 <div class="summary"><p>Prova a conjectura de Huai-Dong Cao para sólitons de Kähler–Ricci em todas as dimensões: se a curvatura escalar é constante, um sóliton completo e encolhedor é rígido. O mesmo vale para sólitons expansores.</p>
 </div>
+<div class="note"><p>O critério de rigidez é fortalecido no <a href="/pesquisa/#kahler-ricci-solitons-joint">artigo em colaboração</a> com Wenqi Li, Jianyu Ou, Guoqiang Wu e Detang Zhou.</p>
+</div>
 <div class="links">
 <a href="https://arxiv.org/abs/2609.29359">arXiv:2609.29359</a>
 <a href="https://arxiv.org/pdf/2609.29359" aria-label="PDF: Rigidity of nonsteady gradient Kähler-Ricci solitons with constant scalar curvature">PDF</a>
@@ -154,22 +159,10 @@
 </li>
 
 <li class="paper">
-<h3 class="paper-title" lang="en"><a href="https://arxiv.org/abs/2610.11935">Rigidity of Kähler-Ricci Solitons with Constant Scalar Curvature</a></h3>
-<p class="byline"><span class="me">Matheus Horácio</span>, <span>Wenqi Li</span>, <span>Jianyu Ou</span>, <span>Guoqiang Wu</span> e <span>Detang Zhou</span></p>
-<p class="venue">Preprint, 2026, submetido à <cite lang="en">Calculus of Variations and Partial Differential Equations</cite></p>
-<div class="summary"><p>Sólitons de Kähler–Ricci gradiente completos, encolhedores ou expansores, com curvatura escalar constante são rígidos. A prova se apoia em um critério para sólitons de Ricci gradiente que nada supõe sobre a curvatura escalar.</p>
-</div>
-<div class="links">
-<a href="https://arxiv.org/abs/2610.11935">arXiv:2610.11935</a>
-<a href="https://arxiv.org/pdf/2610.11935" aria-label="PDF: Rigidity of Kähler-Ricci Solitons with Constant Scalar Curvature">PDF</a>
-</div>
-</li>
-
-<li class="paper">
 <h3 class="paper-title" lang="en"><a href="https://arxiv.org/abs/2611.02740">Rigidity of shrinking Ricci solitons with low-dimensional focal sets</a></h3>
 <p class="byline"><span class="me">Matheus Horácio</span></p>
-<p class="venue">Preprint, 2026, submetido</p>
-<div class="summary"><p>O conjunto focal de um sóliton de Ricci gradiente completo e encolhedor com curvatura escalar constante, onde o potencial atinge seu mínimo, é totalmente geodésico sempre que tem dimensão dois ou três.</p>
+<p class="venue">Preprint, 2026</p>
+<div class="summary"><p>O conjunto focal de um sóliton de Ricci gradiente completo e encolhedor com curvatura escalar constante, onde o potencial atinge seu mínimo, é totalmente geodésico sempre que tem dimensão dois ou três. O artigo também dá outra prova de que um tal sóliton é rígido em dimensão cinco, resultado obtido primeiro por Li, Ou, Qu e Wu.</p>
 </div>
 <div class="links">
 <a href="https://arxiv.org/abs/2611.02740">arXiv:2611.02740</a>
@@ -187,18 +180,6 @@
 <a href="https://doi.org/10.1007/s12220-026-02507-9" aria-label="Periódico: Local structure of gradient almost Ricci solitons with harmonic Weyl tensor">Periódico</a>
 <a href="https://arxiv.org/abs/2510.13057">arXiv:2510.13057</a>
 <a href="https://arxiv.org/pdf/2510.13057" aria-label="PDF: Local structure of gradient almost Ricci solitons with harmonic Weyl tensor">PDF (arXiv)</a>
-</div>
-</li>
-
-<li class="paper">
-<h3 class="paper-title" lang="en"><a href="https://arxiv.org/abs/2609.09759">Multiply warped products with harmonic Weyl tensor and zero radial Weyl curvature</a></h3>
-<p class="byline"><span class="me">Matheus Horácio</span></p>
-<p class="venue">Preprint, 2026, submetido à <cite lang="en">manuscripta mathematica</cite></p>
-<div class="summary"><p>Produtos warped múltiplos sobre um intervalo com tensor de Weyl harmônico e curvatura de Weyl radial nula têm no máximo três fibras, e essa cota é ótima.</p>
-</div>
-<div class="links">
-<a href="https://arxiv.org/abs/2609.09759">arXiv:2609.09759</a>
-<a href="https://arxiv.org/pdf/2609.09759" aria-label="PDF: Multiply warped products with harmonic Weyl tensor and zero radial Weyl curvature">PDF</a>
 </div>
 </li>
 
