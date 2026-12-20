@@ -8,8 +8,9 @@
 #   authors   in the printed order; "me" marks my own name
 #   featured  1, 2, 3, ...: position on the home page (leave out otherwise)
 #   bib       fields that only BibTeX needs
-#   summary   one sentence per language; note: optional remark, also shown on the
-#             home page if the paper is featured
+#   summary   a few sentences per language, plain prose (it is also indexed for
+#             search); note: optional remark, also shown on the home page if the
+#             paper is featured
 #   Preprints show only "Preprint, year", submitted or not; add `journal` once accepted.
 
 - id: almost-solitons-harmonic-weyl
@@ -31,13 +32,17 @@
     author: "Borges, V. and Hor{\\'a}cio, M. A. R. M. and dos Santos, J. P."
   summary:
     en: >-
-      In dimension at least four, the Ricci tensor of a nontrivial gradient almost Ricci
-      soliton with harmonic Weyl tensor has at most three distinct eigenvalues, and the
-      metric is locally a multiply warped product with at most two fibers.
+      For a nontrivial gradient almost Ricci soliton with harmonic Weyl tensor in dimension
+      at least four, a polynomial relation involving the warping functions bounds the
+      number of distinct Ricci eigenvalues by three. Near each regular point of the
+      potential, the metric is a multiply warped product over an interval with at most
+      two fibers.
     pt: >-
-      Em dimensão maior ou igual a quatro, o tensor de Ricci de um quase sóliton de Ricci
-      gradiente não trivial com tensor de Weyl harmônico tem no máximo três autovalores
-      distintos, e a métrica é localmente um produto warped múltiplo com no máximo duas fibras.
+      Para um quase sóliton de Ricci gradiente não trivial com tensor de Weyl harmônico em
+      dimensão maior ou igual a quatro, uma relação polinomial envolvendo as funções de
+      warping limita a três o número de autovalores distintos do tensor de Ricci. Perto de
+      cada ponto regular do potencial, a métrica é a de um produto warped múltiplo sobre um
+      intervalo com no máximo duas fibras.
 
 - id: quasi-einstein-focal-sets
   status: preprint
@@ -64,15 +69,17 @@
   featured: 2
   summary:
     en: >-
-      The focal set of a complete gradient shrinking Ricci soliton with constant scalar
-      curvature, where the potential attains its minimum, is totally geodesic whenever it has
-      dimension two or three. The paper also gives another proof that such a soliton is
-      rigid in dimension five, a result first obtained by Li, Ou, Qu and Wu.
+      For a complete gradient shrinking Ricci soliton with constant scalar curvature, a
+      Bochner identity for the covariant derivative of the Ricci tensor shows that the
+      focal set is totally geodesic whenever it has dimension two or three. The paper also
+      proves rigidity in ambient dimension five. Li, Ou, Qu and Wu give a different proof
+      of the five-dimensional result.
     pt: >-
-      O conjunto focal de um sóliton de Ricci gradiente completo e encolhedor com curvatura
-      escalar constante, onde o potencial atinge seu mínimo, é totalmente geodésico sempre que
-      tem dimensão dois ou três. O artigo também dá outra prova de que um tal sóliton é
-      rígido em dimensão cinco, resultado obtido primeiro por Li, Ou, Qu e Wu.
+      Em um sóliton de Ricci gradiente completo e encolhedor com curvatura escalar
+      constante, uma identidade de Bochner para a derivada covariante do tensor de Ricci
+      mostra que o conjunto focal é totalmente geodésico quando tem dimensão dois ou três.
+      O artigo também prova a rigidez em dimensão ambiente cinco. Li, Ou, Qu e Wu
+      apresentam uma demonstração diferente desse último resultado.
 
 - id: kahler-ricci-solitons-joint
   status: preprint
@@ -125,13 +132,15 @@
     title: "Rigidity of nonsteady gradient K{\\\"a}hler-Ricci solitons with constant scalar curvature"
   summary:
     en: >-
-      Proves Huai-Dong Cao’s conjecture for Kähler–Ricci solitons in every dimension: if the scalar
-      curvature is constant, a complete shrinking soliton is rigid. The same holds for
-      expanding solitons.
+      On a gradient Kähler–Ricci soliton with constant scalar curvature, the flow of the
+      potential gradient preserves the Ricci tensor. The key ingredients are Cartan’s
+      formula for the Ricci form and the holomorphicity of the flow. A rigidity criterion
+      then applies to both complete shrinkers and complete expanders.
     pt: >-
-      Prova a conjectura de Huai-Dong Cao para sólitons de Kähler–Ricci em todas as dimensões: se a
-      curvatura escalar é constante, um sóliton completo e encolhedor é rígido. O mesmo vale
-      para sólitons expansores.
+      Em um sóliton de Kähler–Ricci gradiente com curvatura escalar constante, o fluxo do
+      gradiente do potencial preserva o tensor de Ricci. A prova usa a fórmula de Cartan
+      para a forma de Ricci e o fato de que o fluxo é holomorfo. Um critério de rigidez se
+      aplica então aos sólitons completos, tanto encolhedores quanto expansores.
   note:
     en: The rigidity criterion is strengthened in [joint work](#kahler-ricci-solitons-joint) with Wenqi Li, Jianyu Ou, Guoqiang Wu and Detang Zhou.
     pt: O critério de rigidez é fortalecido no [artigo em colaboração](#kahler-ricci-solitons-joint) com Wenqi Li, Jianyu Ou, Guoqiang Wu e Detang Zhou.
