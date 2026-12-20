@@ -1,2 +1,6 @@
-{%- comment -%} Every surface of the banner; the style sheet shows the one drawn in the head. {%- endcomment -%}
+{%- comment -%} Every surface of the banner; the style sheet shows the one drawn in the head.
+  The banner links to its paragraph on the figures page; site.js adds the fragment. {%- endcomment -%}
+{%- assign colophon = site.pages | where: "ref", "colophon" | where: "lang", lang | first -%}
+<a class="band-link" href="{{ colophon.url | relative_url }}#cigar" title="{{ t.figure_link }}" aria-label="{{ t.figure_link }}">
 {% for id in site.data.surfaces %}{% capture file %}surfaces/{{ id }}.svg{% endcapture %}{% include {{ file }} ring=include.ring label=include.label %}{% endfor %}
+</a>

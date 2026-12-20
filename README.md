@@ -1,9 +1,9 @@
 # sagangromov.github.io
 
 The bilingual academic website of Matheus Horácio: a small custom design on
-Jekyll, published on GitHub Pages. The banner is drawn at random, each time a
-page opens, from eight solitons; each numbered section lights up a
-different level set of the potential.
+Jekyll, published on GitHub Pages. The banner is drawn at random from eight solitons
+once per visit, and each numbered section lights up the next level set of the
+potential; it links to the figures page.
 
 ## Build and preview
 

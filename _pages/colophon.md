@@ -6,7 +6,7 @@ title: About the figures
 description: The surfaces on this site are drawn from gradient Ricci solitons; the level set that lights up belongs to the potential.
 math: true
 ---
-Each time a page opens, the surface at the top is drawn at random from eight examples. All but one are gradient Ricci solitons, that is, Riemannian manifolds with a function $$f$$ and a constant $$\lambda$$ such that
+On the first page of a visit, the surface at the top is drawn at random from eight examples, and it stays for the rest of the visit. All but one are gradient Ricci solitons, that is, Riemannian manifolds with a function $$f$$ and a constant $$\lambda$$ such that
 
 $$\mathrm{Ric}+\nabla^2 f=\lambda g.$$
 

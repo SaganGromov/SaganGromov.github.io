@@ -32,6 +32,12 @@
     });
   }
 
+  // The banner keeps one surface for the whole visit; its link goes to that
+  // surface on the figures page.
+  document.querySelectorAll(".band-link").forEach((a) => {
+    if (root.dataset.surface) a.hash = root.dataset.surface;
+  });
+
   // Language switch: section and entry ids are the same in both languages, so
   // keep the fragment; an old fragment resolves to the section around it.
   const lang = document.querySelector(".lang-switch");

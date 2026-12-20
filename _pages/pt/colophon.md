@@ -6,7 +6,7 @@ title: Sobre as figuras
 description: As superfícies deste site vêm de sólitons de Ricci gradientes; o conjunto em destaque é um nível do potencial.
 math: true
 ---
-Cada vez que uma página é aberta, a superfície do topo é sorteada entre oito exemplos. Todos, menos um, são sólitons de Ricci gradientes, isto é, variedades Riemannianas com uma função $$f$$ e uma constante $$\lambda$$ tais que
+Na primeira página de uma visita, a superfície do topo é sorteada entre oito exemplos, e ela permanece até o fim da visita. Todos, menos um, são sólitons de Ricci gradientes, isto é, variedades Riemannianas com uma função $$f$$ e uma constante $$\lambda$$ tais que
 
 $$\mathrm{Ric}+\nabla^2 f=\lambda g.$$
 
