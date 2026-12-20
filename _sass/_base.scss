@@ -148,6 +148,12 @@ ol {
   a {
     color: var(--muted) !important;
   }
+
+  // The current language, then a link to the other one: "EN / PT".
+  .lang {
+    display: flex;
+    align-items: center;
+  }
 }
 
 button.icon {
@@ -188,6 +194,44 @@ button.icon {
       justify-content: space-between;
       max-width: 26rem;
     }
+
+    .utilities {
+      column-gap: 0.6rem;
+    }
+
+    .sections a {
+      min-height: 2.5rem;
+    }
+  }
+}
+
+// The narrowest phones: name and utilities still share the first line.
+@media (max-width: 24rem) {
+  .site-header {
+    font-size: 0.95rem;
+
+    .wrap {
+      column-gap: 0.5rem;
+    }
+
+    .utilities {
+      column-gap: 0.45rem;
+    }
+  }
+
+  .site-name {
+    font-size: 1.05rem;
+  }
+
+  button.icon {
+    width: 2.5rem;
+  }
+}
+
+// Below 336 px the switch shows only the other language.
+@media (max-width: 21rem) {
+  .utilities .lang > span {
+    display: none;
   }
 }
 

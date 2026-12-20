@@ -51,7 +51,7 @@
 </nav>
 <ul class="utilities" aria-label="{{ t.utilities }}">
 <li><a href="{{ me.cv[lang] | relative_url }}" title="{{ t.cv_hint }}">{{ t.cv }}</a></li>
-{% if other %}<li><a class="lang-switch" href="{{ other.url | relative_url }}" hreflang="{% if lang == 'pt' %}en{% else %}pt-BR{% endif %}" lang="{% if lang == 'pt' %}en{% else %}pt-BR{% endif %}" title="{{ t.other_language_hint }}">{{ t.other_language }}</a></li>
+{% if other %}<li class="lang"><span aria-hidden="true">{{ t.lang_short }} /&nbsp;</span><a class="lang-switch" href="{{ other.url | relative_url }}" hreflang="{% if lang == 'pt' %}en{% else %}pt-BR{% endif %}" lang="{% if lang == 'pt' %}en{% else %}pt-BR{% endif %}" title="{{ t.other_language_hint }}">{{ t.other_language_short }}<span class="visually-hidden"> ({{ t.other_language }})</span></a></li>
 {% endif %}<li class="needs-js" hidden><button type="button" class="icon" data-search-open aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K" aria-label="{{ t.search }}" title="{{ t.search }} (Ctrl K)"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m12.7 12.7 4.8 4.8"/></svg></button></li>
 <li class="needs-js" hidden><button type="button" class="icon" data-theme-toggle data-label="{{ t.theme }}" data-light="{{ t.theme_light }}" data-dark="{{ t.theme_dark }}"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path class="half" d="M10 3a7 7 0 0 1 0 14Z"/></svg></button></li>
 </ul>

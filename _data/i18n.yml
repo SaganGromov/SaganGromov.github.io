@@ -7,6 +7,8 @@ en:
   utilities: Utilities
   section: Section
   other_language: Português
+  lang_short: EN
+  other_language_short: PT
   other_language_hint: Esta página em português
   search: Search
   search_hint: Search papers, notes and pages
@@ -63,6 +65,8 @@ pt:
   utilities: Utilidades do site
   section: Seção
   other_language: English
+  lang_short: PT
+  other_language_short: EN
   other_language_hint: This page in English
   search: Buscar
   search_hint: Buscar artigos, notas e páginas
