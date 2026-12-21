@@ -43,6 +43,7 @@ books:
   - label: Geometria Riemanniana
     by: Manfredo P. do Carmo
     url: /assets/pdf/Manfredo.pdf
+    transcription: /assets/pdf/DoCarmo_Geometria_Riemanniana_LaTeX.pdf
     lang: pt-BR
   - {label: Riemannian Geometry, by: Peter Petersen, url: /assets/pdf/PetR.pdf}
   - label: A Panoramic View of Riemannian Geometry
