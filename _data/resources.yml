@@ -35,6 +35,11 @@ books:
   - {label: An Introduction to Manifolds, by: Loring W. Tu, url: /assets/pdf/ManTu.pdf}
   - {label: Introduction to Smooth Manifolds, by: John M. Lee, url: /assets/pdf/SmoothLee.pdf}
   - {label: Introduction to Riemannian Manifolds, by: John M. Lee, url: /assets/pdf/RiemLee.pdf}
+  - label: Geometria Diferencial de Curvas e Superfícies
+    by: Manfredo P. do Carmo
+    url: /assets/pdf/DoCarmo_Curvas_Superficies_LaTeX.pdf
+    transcription_only: true
+    lang: pt-BR
   - label: Geometria Riemanniana
     by: Manfredo P. do Carmo
     url: /assets/pdf/Manfredo.pdf
@@ -67,5 +72,6 @@ books:
   - label: Foundations of Differential Geometry, Volume 1
     by: {en: Shoshichi Kobayashi and Katsumi Nomizu, pt: Shoshichi Kobayashi e Katsumi Nomizu}
     url: https://horatiomarm.com/utilidades/FOUNDATIONS_VOL1.pdf
+    transcription: /assets/pdf/Kobayashi_Nomizu_Vol1_LaTeX.pdf
   - {label: Introduction to Complex Manifolds, by: John M. Lee, url: /assets/pdf/ComplexLee.pdf}
   - {label: Geometry with an Introduction to Cosmic Topology, by: Michael P. Hitchman, url: /assets/pdf/GCTscreen.pdf}

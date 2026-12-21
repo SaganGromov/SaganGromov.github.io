@@ -2,5 +2,6 @@
 {%- assign lang = page.lang -%}{%- assign t = site.data.i18n[lang] -%}
 <ul class="documents resources">
 {% for r in site.data.resources[include.list] %}{% if r.listed == false %}{% continue %}{% endif %}{% assign label = r.label[lang] | default: r.label %}{% assign by = r.by[lang] | default: r.by %}{% assign start = r.url | slice: 0, 1 %}<li class="document"><p class="document-title"{% unless r.label[lang] %} lang="{{ r.lang | default: 'en' }}"{% endunless %}><a href="{{ r.url | relative_url }}">{{ label }}</a>{% if by %}<span class="by">, {{ by }}</span>{% endif %}{% if start == "/" %} <span class="format">PDF</span>{% endif %}</p>
-{% if r.transcription %}<p class="files"><a href="{{ r.transcription | relative_url }}" aria-label="{{ t.transcription }}: {{ label }}">{{ t.transcription }} (PDF)</a></p>{% endif %}</li>
+{% if r.transcription_only %}<p class="files">{{ t.transcription }}</p>
+{% elsif r.transcription %}<p class="files"><a href="{{ r.transcription | relative_url }}" aria-label="{{ t.transcription }}: {{ label }}">{{ t.transcription }} (PDF)</a></p>{% endif %}</li>
 {% endfor %}</ul>
