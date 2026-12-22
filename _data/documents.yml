@@ -101,7 +101,8 @@
     pages: 2
   en:
     title: Syllabus for the PhD qualifying exam in Analysis (second area)
-    about: In Portuguese.
+    file: /assets/pdf/en/ementa_exame_analise.pdf
+    pages: 2
 
 - id: differential-forms-problems
   group: coursework
